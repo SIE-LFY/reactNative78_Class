@@ -149,7 +149,6 @@ export default class App extends Component<Props> {
                     <Text>999sdahfjf</Text>
                     <SvgIcon name="expressDelivery" size={30} color="#1890ff" />
                     <Text>999sdahfjf</Text>
-                    <AppGuideManager></AppGuideManager>
                 </ThemeProvider>
             </SafeAreaProvider>
         )
