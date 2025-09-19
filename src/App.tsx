@@ -156,44 +156,25 @@
 // }
 // App.js - 主应用组件
 import React, { Component } from 'react';
-import { View, Text, StyleSheet } from 'react-native';
 import { Provider } from 'react-redux';
 import { PersistGate } from 'redux-persist/integration/react';
 import { store, persistor } from './store';
-// import Counter from './components/Counter';
-import UserProfile from './pages/base/userProfile/UserProfile';
-import Settings from './pages/base/system/Settings';
+import AppNavigator from './pages/AppNavigation';
 
 class App extends Component {
     render() {
         return (
             <Provider store={store}>
                 <PersistGate loading={null} persistor={persistor}>
-                    <View style={styles.container}>
+                    {/* <View style={styles.container}>
                         <Text style={styles.title}>Redux Toolkit + Redux-Persist 示例</Text>
-                        {/* <Counter /> */}
-                        <UserProfile />
-                        <Settings />
-                    </View>
+                        <AppNavigator />
+                    </View> */}
+                    <AppNavigator />
                 </PersistGate>
             </Provider>
         );
     }
 }
-
-const styles = StyleSheet.create({
-    container: {
-        flex: 1,
-        padding: 20,
-        backgroundColor: '#f5f6fa',
-    },
-    title: {
-        fontSize: 24,
-        fontWeight: 'bold',
-        textAlign: 'center',
-        marginVertical: 20,
-        color: '#2c3e50',
-    },
-});
 
 export default App;
