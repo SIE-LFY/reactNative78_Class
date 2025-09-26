@@ -6,13 +6,13 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import autoMergeLevel2 from 'redux-persist/lib/stateReconciler/autoMergeLevel2';
 
 // 导入您的slice reducers
-import counterReducer from './slices/counterSlice';
+// import counterReducer from './slices/counterSlice';
 import userReducer from './slices/userSlice';
 import settingsReducer from './slices/settingsSlice';
 
 // 根reducer
 const rootReducer:any = combineReducers({
-    counter: counterReducer,
+    // counter: counterReducer,
     user: userReducer,
     settings: settingsReducer,
 });
@@ -44,4 +44,4 @@ export const store = configureStore({
 });
 
 // 创建持久化存储
-export const persistor = persistStore(store);
+export const persistentStorage = persistStore(store);

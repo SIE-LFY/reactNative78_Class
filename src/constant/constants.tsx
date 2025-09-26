@@ -1,0 +1,122 @@
+// 定义主题
+export const THEMES:any = {
+    light: {
+        colors: {
+            primary: '#397afc',
+            background: '#ffffff',
+            text: '#000000',
+            cardBackground: '#ffffff',
+            headerText: '#ffffff',
+            statusBarStyle: 'light-content',
+        },
+        fonts: {
+            regular: {
+                fontFamily: 'System',
+                fontWeight: '400',
+            },
+            medium: {
+                fontFamily: 'System',
+                fontWeight: '500',
+            },
+            bold: {
+                fontFamily: 'System',
+                fontWeight: '600',
+            },
+            heavy: {
+                fontFamily: 'System',
+                fontWeight: '700',
+            }
+        },
+        name: '浅色主题',
+    },
+    dark: {
+        colors: {
+            primary: '#000000',
+            background: '#121212',
+            footBackground: '#1e1e1e',
+            text: '#ffffff',
+            cardBackground: '#1e1e1e',
+            headerText: '#ffffff',
+            statusBarStyle: 'dark-content',
+        },
+        fonts: {
+            regular: {
+                fontFamily: 'System',
+                fontWeight: '400',
+            },
+            medium: {
+                fontFamily: 'System',
+                fontWeight: '500',
+            },
+            bold: {
+                fontFamily: 'System',
+                fontWeight: '600',
+            },
+            heavy: {
+                fontFamily: 'System',
+                fontWeight: '700',
+            }
+        },
+        name: '深色主题',
+    },
+    blue: {
+        colors: {
+            primary: '#2196f3',
+            background: '#e3f2fd',
+            footBackground: '#bbdefb',
+            text: '#0d47a1',
+            cardBackground: '#bbdefb',
+            headerText: '#ffffff',
+            statusBarStyle: 'light-content',
+        },
+        fonts: {
+            regular: {
+                fontFamily: 'System',
+                fontWeight: '400',
+            },
+            medium: {
+                fontFamily: 'System',
+                fontWeight: '500',
+            },
+            bold: {
+                fontFamily: 'System',
+                fontWeight: '600',
+            },
+            heavy: {
+                fontFamily: 'System',
+                fontWeight: '700',
+            }
+        },
+        name: '蓝色主题',
+    },
+    green: {
+        colors: {
+            primary: '#4caf50',
+            background: '#e8f5e9',
+            footBackground: '#c8e6c9',
+            text: '#1b5e20',
+            cardBackground: '#c8e6c9',
+            headerText: '#ffffff',
+            statusBarStyle: 'light-content',
+        },
+        fonts: {
+            regular: {
+                fontFamily: 'System',
+                fontWeight: '400',
+            },
+            medium: {
+                fontFamily: 'System',
+                fontWeight: '500',
+            },
+            bold: {
+                fontFamily: 'System',
+                fontWeight: '600',
+            },
+            heavy: {
+                fontFamily: 'System',
+                fontWeight: '700',
+            }
+        },
+        name: '绿色主题',
+    },
+};
