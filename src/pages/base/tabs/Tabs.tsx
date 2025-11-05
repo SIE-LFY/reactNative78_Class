@@ -3,10 +3,13 @@ import { View, TouchableOpacity, Text, StyleSheet } from 'react-native';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import i18next from 'i18next';
 import { connect } from 'react-redux';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import LinearGradient from 'react-native-linear-gradient';
 import SvgIcon from '../../../common/SvgIcon';
 import Home from '../home/Home';
 import MyProfile from '../my/MyProfile';
 import AllCategoryList from '../category/AllCategoryList';
+
 
 const Tab = createBottomTabNavigator();
 
@@ -29,54 +32,61 @@ class Tabs extends React.Component<Props, States> {
 
     render() {
         return (
-            <Tab.Navigator
-                screenOptions={{
-                    headerShown: false,
-                    tabBarActiveTintColor: '#7ECB8C',
-                    tabBarInactiveTintColor: '#344054',
-                    tabBarLabelStyle: {
-                        fontSize: 11,
-                        marginTop: 29,
-                        marginBottom: 1,
-                    },
-                    tabBarStyle: {
-                        paddingTop: 13,
-                        paddingBottom: 7,
-                    },
-                }}
-                tabBar={(props) => <CustomTabBar {...props} />}
+            <LinearGradient
+                colors={['#8B4513', '#efd4b9']}
+                style={styles.container}
             >
-                <Tab.Screen
-                    name="Home"
-                    component={Home}
-                    options={{
-                        tabBarLabel: i18next.t('home'),
-                        tabBarIcon: ({ color }) => (
-                            <SvgIcon name={'home'} size={22} color={color} />
-                        ),
-                    }}
-                />
-                <Tab.Screen
-                    name="AllCategoryList"
-                    component={AllCategoryList}
-                    options={{
-                        tabBarLabel: i18next.t('category'),
-                        tabBarIcon: ({ color }) => (
-                            <SvgIcon name={'category'} size={22} color={color} />
-                        ),
-                    }}
-                />
-                <Tab.Screen
-                    name="MyProfile"
-                    component={MyProfile}
-                    options={{
-                        tabBarLabel: i18next.t('profile'),
-                        tabBarIcon: ({ color }) => (
-                            <SvgIcon name={'my'} size={22} color={color} />
-                        ),
-                    }}
-                />
-            </Tab.Navigator>
+                <SafeAreaView style={[styles.container,]}>
+                    <Tab.Navigator
+                        screenOptions={{
+                            headerShown: false,
+                            tabBarActiveTintColor: '#7ECB8C',
+                            tabBarInactiveTintColor: '#344054',
+                            tabBarLabelStyle: {
+                                fontSize: 11,
+                                marginTop: 29,
+                                marginBottom: 1,
+                            },
+                            tabBarStyle: {
+                                paddingTop: 13,
+                                paddingBottom: 7,
+                            },
+                        }}
+                        tabBar={(props) => <CustomTabBar {...props} />}
+                    >
+                        <Tab.Screen
+                            name="Home"
+                            component={Home}
+                            options={{
+                                tabBarLabel: i18next.t('home'),
+                                tabBarIcon: ({ color }) => (
+                                    <SvgIcon name={'my'} size={22} color={color} />
+                                ),
+                            }}
+                        />
+                        <Tab.Screen
+                            name="AllCategoryList"
+                            component={AllCategoryList}
+                            options={{
+                                tabBarLabel: i18next.t('category'),
+                                tabBarIcon: ({ color }) => (
+                                    <SvgIcon name={'my'} size={22} color={color} />
+                                ),
+                            }}
+                        />
+                        <Tab.Screen
+                            name="MyProfile"
+                            component={MyProfile}
+                            options={{
+                                tabBarLabel: i18next.t('profile'),
+                                tabBarIcon: ({ color }) => (
+                                    <SvgIcon name={'my'} size={22} color={color} />
+                                ),
+                            }}
+                        />
+                    </Tab.Navigator>
+                </SafeAreaView>
+            </LinearGradient>
         );
     }
 }
@@ -114,15 +124,15 @@ function CustomTabBar({ state, descriptors, navigation }:any) {
                         onPress={onPress}
                         style={[
                             styles.tabItem,
-                            {
-                                borderTopWidth: isFocused ? 4 : 1,
-                                borderTopColor: isFocused ? '#7ECB8C' : '#CCCCCC',
-                            },
+                            // {
+                            //     borderTopWidth: isFocused ? 4 : 1,
+                            //     borderTopColor: isFocused ? '#7ECB8C' : '#CCCCCC',
+                            // },
                         ]}
                     >
                         <View style={styles.tabContent}>
-                            {tabBarIcon && tabBarIcon({ color: isFocused ? '#7ECB8C' : '#344054', size: 20 })}
-                            <Text style={{ color: isFocused ? '#7ECB8C' : '#344054', fontSize: 10, fontWeight: '600', marginTop: 7 }}>
+                            {tabBarIcon && tabBarIcon({ color: isFocused ? '#222' : '#aaa', size: 22 })}
+                            <Text style={{ color: isFocused ? '#222' : '#aaa', fontSize: 14, fontWeight: '600', marginTop: 7 }}>
                                 {label}
                             </Text>
                         </View>
@@ -134,9 +144,12 @@ function CustomTabBar({ state, descriptors, navigation }:any) {
 }
 
 const styles = StyleSheet.create({
+    container: {
+        flex: 1,
+    },
     tabBar: {
         flexDirection: 'row',
-        backgroundColor: '#fff',
+        backgroundColor: '#efd4b9',
     },
     tabItem: {
         flex: 1,

@@ -1,7 +1,6 @@
 import React, { Component } from 'react';
 import { View, StatusBar, StyleSheet } from 'react-native';
 import { ThemeProvider  } from 'react-native-elements';
-import { SafeAreaView } from 'react-native-safe-area-context';
 import { NavigationContainer } from '@react-navigation/native';
 import { createStackNavigator } from '@react-navigation/stack';
 import { connect } from 'react-redux';
@@ -40,93 +39,82 @@ class AppNavigation extends Component<Props, State>  {
 
     render() {
         const currentTheme = this.getCurrentTheme();
-        console.log("=======")
-        console.log(currentTheme)
-        console.log("=======")
-
-
         return (
             <ThemeProvider theme={currentTheme}>
                 <StatusBar
                     backgroundColor={currentTheme.colors.primary}
                     barStyle={currentTheme.colors.statusBarStyle || 'light-content'}
-                />
-                <LinearGradient
-                    colors={[currentTheme.colors.backgroundColor || '#667eea', currentTheme.colors.footBackground || '#764ba2']}
-                    style={styles.container}
-                >    
-                    <SafeAreaView style={[styles.container, { backgroundColor: currentTheme.colors.backgroundColor }]}>
-                        
-                        <NavigationContainer
-                            ref={navigatorRef => {
-                                NavigationService.setTopLevelNavigator(navigatorRef);
-                            }}
-                            theme={{
-                                fonts: {
-                                    regular: {
-                                        fontFamily: currentTheme.fonts.regular.fontFamily,
-                                        fontWeight: currentTheme.fonts.regular.fontWeight,
-                                    },
-                                    medium: {
-                                        fontFamily: currentTheme.fonts.medium.fontFamily,
-                                        fontWeight: currentTheme.fonts.medium.fontWeight,
-                                    },
-                                    bold: {
-                                        fontFamily: currentTheme.fonts.bold.fontFamily,
-                                        fontWeight: currentTheme.fonts.bold.fontWeight,
-                                    },
-                                    heavy: {
-                                        fontFamily: currentTheme.fonts.heavy.fontFamily,
-                                        fontWeight: currentTheme.fonts.heavy.fontWeight,
-                                    }   
+                /> 
+                <View style={[styles.container]}>
+                    <NavigationContainer
+                        ref={navigatorRef => {
+                            NavigationService.setTopLevelNavigator(navigatorRef);
+                        }}
+                        theme={{
+                            fonts: {
+                                regular: {
+                                    fontFamily: currentTheme.fonts.regular.fontFamily,
+                                    fontWeight: currentTheme.fonts.regular.fontWeight,
                                 },
-                                colors: {
-                                    background: currentTheme.colors.background,
-                                    card: currentTheme.colors.cardBackground,
-                                    text: currentTheme.colors.text,
-                                    border: currentTheme.colors.border || '#ccc',
-                                    primary: currentTheme.colors.primary,
-                                    notification: currentTheme.colors.primary,
+                                medium: {
+                                    fontFamily: currentTheme.fonts.medium.fontFamily,
+                                    fontWeight: currentTheme.fonts.medium.fontWeight,
                                 },
-                                dark: currentTheme.dark || false,
+                                bold: {
+                                    fontFamily: currentTheme.fonts.bold.fontFamily,
+                                    fontWeight: currentTheme.fonts.bold.fontWeight,
+                                },
+                                heavy: {
+                                    fontFamily: currentTheme.fonts.heavy.fontFamily,
+                                    fontWeight: currentTheme.fonts.heavy.fontWeight,
+                                }   
+                            },
+                            colors: {
+                                background: currentTheme.colors.background,
+                                card: currentTheme.colors.cardBackground,
+                                text: currentTheme.colors.text,
+                                border: currentTheme.colors.border || '#ccc',
+                                primary: currentTheme.colors.primary,
+                                notification: currentTheme.colors.primary,
+                            },
+                            dark: currentTheme.dark || false,
+                        }}
+                    >
+                        <Stack.Navigator
+                            initialRouteName="Tabs"
+                            screenOptions={{
+                                headerTintColor: currentTheme.colors.headerText || '#344054',
+                                headerTitleStyle: {
+                                    fontWeight: currentTheme.fonts.bold.fontWeight,
+                                    color: currentTheme.colors.headerText || '#344054',
+                                },
+                                headerStyle: {
+                                    backgroundColor: currentTheme.colors.primary,
+                                },
+                                headerBackTitle: '',
+                                cardStyle: {
+                                    backgroundColor: currentTheme.colors.background,
+                                },
                             }}
                         >
-                            <Stack.Navigator
-                                initialRouteName="Tabs"
-                                screenOptions={{
-                                    headerTintColor: currentTheme.colors.headerText || '#344054',
-                                    headerTitleStyle: {
-                                        fontWeight: currentTheme.fonts.bold.fontWeight,
-                                        color: currentTheme.colors.headerText || '#344054',
-                                    },
-                                    headerStyle: {
-                                        backgroundColor: currentTheme.colors.primary,
-                                    },
-                                    headerBackTitle: '',
-                                    cardStyle: {
-                                        backgroundColor: currentTheme.colors.background,
-                                    },
-                                }}
-                            >
-                                {router.routes && router.routes.map((route: any) => route.component ? (
-                                    <Stack.Screen
-                                        name={route.name}
-                                        component={route.component}
-                                        options={route.options}
-                                        key={route.name}
-                                    />
-                                ) : (
-                                    <Stack.Screen
-                                        name={route.name}
-                                        getComponent={route.getComponent!}
-                                        options={route.options}
-                                        key={route.name}
-                                    />
-                                ))}
-                            </Stack.Navigator>
-                        </NavigationContainer>
-                    </SafeAreaView>
-                </LinearGradient>
+                            {router.routes && router.routes.map((route: any) => route.component ? (
+                                <Stack.Screen
+                                    name={route.name}
+                                    component={route.component}
+                                    options={route.options}
+                                    key={route.name}
+                                />
+                            ) : (
+                                <Stack.Screen
+                                    name={route.name}
+                                    getComponent={route.getComponent!}
+                                    options={route.options}
+                                    key={route.name}
+                                />
+                            ))}
+                        </Stack.Navigator>
+                    </NavigationContainer>
+                </View>
             </ThemeProvider>
         );
     }

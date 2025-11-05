@@ -120,3 +120,9 @@ export const THEMES:any = {
         name: '绿色主题',
     },
 };
+
+// 74首唐诗的 JSON 数据（五言、七言律诗，含翻译）
+export const TANG_POETRY: any = require('../data/TangPoetry.json');
+
+//
+export const DYNASTIES_MAJOR_EVENTS: any = require('../data/DynastiesAndMajorEvents.json');
