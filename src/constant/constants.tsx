@@ -124,5 +124,8 @@ export const THEMES:any = {
 // 74首唐诗的 JSON 数据（五言、七言律诗，含翻译）
 export const TANG_POETRY: any = require('../data/TangPoetry.json');
 
-//
+// 中国历代年表
 export const DYNASTIES_MAJOR_EVENTS: any = require('../data/DynastiesAndMajorEvents.json');
+
+// 词牌名列表
+export const CI_PAI_LIST: any = require('../data/CiPaiList.json');
