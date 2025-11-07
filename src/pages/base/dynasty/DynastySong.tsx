@@ -19,7 +19,7 @@ interface State {
 
 const { width, height } = Dimensions.get('window');
 
-export default class DynastySong extends React.Component<Props, State> {
+class DynastySong extends React.Component<Props, State> {
     constructor(props: Props) {
         super(props);
         this.state = {
@@ -78,3 +78,5 @@ const styles = StyleSheet.create({
         width: width,
     },
 });
+
+export default DynastySong

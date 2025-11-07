@@ -48,7 +48,7 @@ class HomeScreen extends Component<Props,State> {
                 { id: 1, name: '中国历史年表', icon: 'book-reader', color: '#7cba59', url: 'DynastyList' },
                 { id: 2, name: '中国朝代歌', icon: 'laptop', color: '#ff7675', url: 'DynastySong' },
                 { id: 3, name: '词牌名大全', icon: 'utensils', color: '#55efc4', url: 'LyricPoetryList' },
-                { id: 4, name: '诗经', icon: 'home', color: '#a29bfe' },
+                { id: 4, name: '诗人大全', icon: 'home', color: '#a29bfe', url: 'PoetList' },
             ],
             featuredPoetry: {
                 title: '春晓',

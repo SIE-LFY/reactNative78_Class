@@ -25,7 +25,7 @@ interface State {
 
 const { width, height } = Dimensions.get('window');
 
-export default class DynastyList extends React.Component<Props, State> {
+class DynastyList extends React.Component<Props, State> {
     constructor(props:Props) {
         super(props);
         this.state = {
@@ -332,3 +332,5 @@ const styles = StyleSheet.create({
         color: '#555',
     },
 });
+
+export default DynastyList

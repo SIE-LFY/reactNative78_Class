@@ -6,6 +6,7 @@ import {
     ScrollView,
     Dimensions,
     SectionList,
+    TouchableOpacity,
 } from 'react-native';
 import { Header, Image, ListItem, Avatar, SearchBar, Icon } from 'react-native-elements';
 import CommonService from '../../../common/CommonService';
@@ -27,7 +28,7 @@ interface State {
 
 const { width, height } = Dimensions.get('window');
 
-export default class LyricPoetryList extends React.Component<Props, State> {
+class LyricPoetryList extends React.Component<Props, State> {
     constructor(props: Props) {
         super(props);
         this.state = {
@@ -108,9 +109,13 @@ export default class LyricPoetryList extends React.Component<Props, State> {
                 <Text style={styles.sectionTitle}>常用词牌名</Text>
                 <View style={styles.commonContainer}>
                     {this.state.commonCiPai.map((name:any, index:number) => (
-                        <View key={index} style={styles.commonItem}>
+                        <TouchableOpacity onPress={()=>{
+                            this.props.navigation.navigate('SearchPoetryList', {
+                                content: name,
+                            })
+                        }} key={index} style={styles.commonItem}>
                             <Text style={styles.commonText}>{name}</Text>
-                        </View>
+                        </TouchableOpacity>
                     ))}
                 </View>
             </View>
@@ -170,8 +175,9 @@ export default class LyricPoetryList extends React.Component<Props, State> {
 
     // 处理词牌名点击
     handleCiPaiPress = (ciPai:any) => {
-        console.log('选中词牌:', ciPai.name);
-        // 这里可以添加导航到详情页的逻辑
+        this.props.navigation.navigate('SearchPoetryList', {
+            content: ciPai.name,
+        })
     };
 
     // 渲染列表头部
@@ -222,6 +228,7 @@ export default class LyricPoetryList extends React.Component<Props, State> {
                         platform="default"
                         containerStyle={styles.searchContainer}
                         inputContainerStyle={styles.searchInput}
+                        inputStyle={{ color: '#333' }}
                         onClear={this.clearSearch}
                         lightTheme
                         round
@@ -238,6 +245,7 @@ export default class LyricPoetryList extends React.Component<Props, State> {
                         maxToRenderPerBatch={20}
                         windowSize={10}
                         style={styles.list}
+                        showsVerticalScrollIndicator={false} // 隐藏主列表的垂直滚动条
                     />
                     <View style={{ height: 40 }}></View>
                 </View>
@@ -356,3 +364,5 @@ const styles = StyleSheet.create({
         lineHeight: 14,
     },
 });
+
+export default LyricPoetryList
