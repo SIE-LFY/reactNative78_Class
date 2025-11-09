@@ -131,4 +131,6 @@ export const DYNASTIES_MAJOR_EVENTS: any = require('../data/DynastiesAndMajorEve
 export const CI_PAI_LIST: any = require('../data/CiPaiList.json');
 
 // 唐朝诗人
-export const CELEBRITY_NAME_ACHIEVE: any = require('../data/CelebrityNameAndAchievement.json');
+export const CELEBRITY_NAME_ACHIEVE_TANG: any = require('../data/CelebrityNameAndAchievementTang.json');
+// 五代十国诗人
+export const CELEBRITY_NAME_ACHIEVE_WU_DAI: any = require('../data/CelebrityNameAndAchievementWuDai.json');

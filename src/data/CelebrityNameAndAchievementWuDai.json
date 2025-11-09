@@ -1,0 +1,2393 @@
+[
+    {
+        "name": "李璟",
+        "dynasty": "五代南唐",
+        "courtesyName": "伯玉",
+        "birthAndDeath": "916年-961年",
+        "placeOfOrigin": "徐州（今江苏徐州）人",
+        "officialPosition": [
+            "南唐皇帝"
+        ],
+        "numberOfArticlesAndPoems": "作品数5首",
+        "historicalEvaluation": "南唐中主，五代著名词人",
+        "lifeStory": "南唐开国皇帝李昪长子，943年继位。在位期间南唐国力强盛，文学艺术繁荣。后周世宗南征，割让江北之地，去帝号改称国主。其词感情真挚，风格凄婉",
+        "representativePoetry": [
+            "《摊破浣溪沙》",
+            "《应天长》",
+            "《望远行》"
+        ]
+    },
+    {
+        "name": "李煜",
+        "dynasty": "五代南唐",
+        "courtesyName": "重光",
+        "birthAndDeath": "937年-978年",
+        "placeOfOrigin": "徐州（今江苏徐州）人",
+        "officialPosition": [
+            "南唐后主"
+        ],
+        "numberOfArticlesAndPoems": "作品数44首",
+        "historicalEvaluation": "南唐后主，千古词帝",
+        "lifeStory": "李璟第六子，961年继位。975年宋军攻破金陵，降宋被俘至汴京。978年被毒死。其词前期描写宫廷享乐生活，后期抒发亡国之痛，艺术成就极高",
+        "representativePoetry": [
+            "《虞美人》",
+            "《浪淘沙》",
+            "《相见欢》",
+            "《破阵子》"
+        ]
+    },
+    {
+        "name": "冯延巳",
+        "dynasty": "五代南唐",
+        "courtesyName": "正中",
+        "birthAndDeath": "903年-960年",
+        "placeOfOrigin": "广陵（今江苏扬州）人",
+        "officialPosition": [
+            "宰相"
+        ],
+        "numberOfArticlesAndPoems": "作品数112首",
+        "historicalEvaluation": "南唐著名词人",
+        "lifeStory": "历事李昪、李璟二主，三度拜相。工诗，尤擅词，开北宋一代风气。其词多写离情别恨，语言清丽，感情深婉",
+        "representativePoetry": [
+            "《鹊踏枝》",
+            "《谒金门》",
+            "《长命女》"
+        ]
+    },
+    {
+        "name": "徐铉",
+        "dynasty": "五代南唐",
+        "courtesyName": "鼎臣",
+        "birthAndDeath": "916年-991年",
+        "placeOfOrigin": "会稽（今浙江绍兴）人",
+        "officialPosition": [
+            "吏部尚书"
+        ],
+        "numberOfArticlesAndPoems": "作品数306首",
+        "historicalEvaluation": "南唐至北宋文学家、书法家",
+        "lifeStory": "早年仕南唐，官至吏部尚书。后随李煜降宋，官至散骑常侍。与弟徐锴齐名，号称'二徐'。精通文字学，曾校订《说文解字》",
+        "representativePoetry": [
+            "《送王四十五归东都》",
+            "《梦游三首》"
+        ]
+    },
+    {
+        "name": "徐锴",
+        "dynasty": "五代南唐",
+        "courtesyName": "楚金",
+        "birthAndDeath": "920年-974年",
+        "placeOfOrigin": "会稽（今浙江绍兴）人",
+        "officialPosition": [
+            "集贤殿学士"
+        ],
+        "numberOfArticlesAndPoems": "作品数5首",
+        "historicalEvaluation": "南唐文学家、文字学家",
+        "lifeStory": "徐铉之弟。仕南唐，官至集贤殿学士。博闻强记，精于小学，著有《说文解字系传》。南唐亡前一年卒",
+        "representativePoetry": [
+            "《太傅相公以东观庭梅西垣旧植昔陪盛赏今独家兄唱和之馀俾令攀和》"
+        ]
+    },
+    {
+        "name": "成彦雄",
+        "dynasty": "五代南唐",
+        "courtesyName": "文干",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "江南人",
+        "officialPosition": [
+            "进士"
+        ],
+        "numberOfArticlesAndPoems": "作品数27首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "南唐进士。有《梅岭集》五卷，今存诗一卷",
+        "representativePoetry": [
+            "《杜鹃花》",
+            "《柳枝辞》"
+        ]
+    },
+    {
+        "name": "伍乔",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "庐江（今安徽庐江）人",
+        "officialPosition": [
+            "考功员外郎"
+        ],
+        "numberOfArticlesAndPoems": "作品数21首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "南唐进士第一。官至考功员外郎。诗调寒苦",
+        "representativePoetry": [
+            "《寄史处士》",
+            "《观华夷图》"
+        ]
+    },
+    {
+        "name": "陈贶",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "闽中人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南唐隐士诗人",
+        "lifeStory": "性沉澹，志操古朴。隐于庐山四十年，学者多师事之。元宗以币征至金陵，馆于百尺楼。欲授官，固辞，赐粟帛遣还",
+        "representativePoetry": [
+            "《景阳台怀古》"
+        ]
+    },
+    {
+        "name": "刘洞",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "庐陵（今江西吉安）人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "学诗于陈贶，隐居庐山。后主即位，献诗百篇，后主览其《石城怀古》诗，感怆不怡者久之",
+        "representativePoetry": [
+            "《石城怀古》"
+        ]
+    },
+    {
+        "name": "江为",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "？-960年",
+        "placeOfOrigin": "宋州考城（今河南民权）人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数8首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "游庐山，师陈贶为诗。南唐元宗时，献诗不得用。后欲奔吴越，为同谋者告发，被杀",
+        "representativePoetry": [
+            "《登润州城》",
+            "《塞下曲》"
+        ]
+    },
+    {
+        "name": "高越",
+        "dynasty": "五代南唐",
+        "courtesyName": "冲远",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "幽州（今北京西南）人",
+        "officialPosition": [
+            "左谏议大夫"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南唐文学家",
+        "lifeStory": "初仕吴，授秘书郎。李昇代吴，迁水部员外郎，历祠部、浙西营田判官、左谏议大夫。与江文蔚俱以词赋知名，时人谓之'江高'",
+        "representativePoetry": [
+            "《咏鹰》"
+        ]
+    },
+    {
+        "name": "张泌",
+        "dynasty": "五代南唐",
+        "courtesyName": "子澄",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "淮南人",
+        "officialPosition": [
+            "句容县尉",
+            "内史舍人"
+        ],
+        "numberOfArticlesAndPoems": "作品数20首",
+        "historicalEvaluation": "南唐词人",
+        "lifeStory": "仕南唐为句容县尉，累官至内史舍人。工词，风格婉约",
+        "representativePoetry": [
+            "《浣溪沙》",
+            "《蝴蝶儿》"
+        ]
+    },
+    {
+        "name": "孙鲂",
+        "dynasty": "五代南唐",
+        "courtesyName": "伯鱼",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "南昌（今江西南昌）人",
+        "officialPosition": [
+            "宗正郎"
+        ],
+        "numberOfArticlesAndPoems": "作品数7首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "唐末郑谷避乱归宜春，鲂从之游，尽得其诗歌体法。后仕吴为宗正郎。与沈彬、李建勋友善",
+        "representativePoetry": [
+            "《杨柳枝词》",
+            "《题金山寺》"
+        ]
+    },
+    {
+        "name": "沈彬",
+        "dynasty": "五代南唐",
+        "courtesyName": "子文",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "洪州高安（今江西高安）人",
+        "officialPosition": [
+            "吏部郎中"
+        ],
+        "numberOfArticlesAndPoems": "作品数19首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "唐末应进士不第，浪迹湖湘。与僧虚中、齐己为诗友。事吴为秘书郎，以吏部郎中致仕",
+        "representativePoetry": [
+            "《入塞曲》",
+            "《阳朔碧莲峰》"
+        ]
+    },
+    {
+        "name": "陈陶",
+        "dynasty": "五代南唐",
+        "courtesyName": "嵩伯",
+        "birthAndDeath": "约812年-约885年",
+        "placeOfOrigin": "岭南人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数106首",
+        "historicalEvaluation": "晚唐至南唐诗人",
+        "lifeStory": "举进士不第。游学长安，南唐升元中隐居洪州西山。工诗，兼通释老，善天文历象",
+        "representativePoetry": [
+            "《陇西行》",
+            "《水调词》"
+        ]
+    },
+    {
+        "name": "李建勋",
+        "dynasty": "五代南唐",
+        "courtesyName": "致尧",
+        "birthAndDeath": "？-952年",
+        "placeOfOrigin": "陇西（今甘肃临洮）人",
+        "officialPosition": [
+            "宰相"
+        ],
+        "numberOfArticlesAndPoems": "作品数90余首",
+        "historicalEvaluation": "南唐政治家、诗人",
+        "lifeStory": "南唐开国功臣，官至宰相。后以司徒致仕，赐号钟山公。诗风清丽淡雅",
+        "representativePoetry": [
+            "《宫词》",
+            "《踏青樽前》"
+        ]
+    },
+    {
+        "name": "孟宾于",
+        "dynasty": "五代南唐",
+        "courtesyName": "国仪",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "连州（今广东连县）人",
+        "officialPosition": [
+            "水部郎中"
+        ],
+        "numberOfArticlesAndPoems": "作品数8首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "后晋天福九年进士。后归南唐，为滏阳令。因赃罪当死，李昪怜其才，赦之。迁水部郎中，致仕",
+        "representativePoetry": [
+            "《公子行》",
+            "《献主司》"
+        ]
+    },
+    {
+        "name": "廖凝",
+        "dynasty": "五代南唐",
+        "courtesyName": "熙绩",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "衡山（今湖南衡山）人",
+        "officialPosition": [
+            "彭泽令"
+        ],
+        "numberOfArticlesAndPoems": "作品数3首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "初归湖南，为马殷从事。后归南唐，为彭泽令。终江州团练副使",
+        "representativePoetry": [
+            "《中秋月》",
+            "《闻蝉》"
+        ]
+    },
+    {
+        "name": "韦鼎",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "京兆（今陕西西安）人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "南唐时人。生平事迹不详",
+        "representativePoetry": [
+            "《赠廖凝》"
+        ]
+    },
+    {
+        "name": "左偃",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "金陵（今江苏南京）人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数10首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "居金陵，不仕。能诗，有《钟山集》一卷",
+        "representativePoetry": [
+            "《寄韩侍郎》",
+            "《言怀别同志》"
+        ]
+    },
+    {
+        "name": "陈抟",
+        "dynasty": "唐末宋初",
+        "courtesyName": "图南",
+        "birthAndDeath": "871年-989年",
+        "placeOfOrigin": "亳州真源（今河南鹿邑）人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数16首",
+        "historicalEvaluation": "著名道教学者、诗人，被尊为陈抟老祖",
+        "lifeStory": "五代宋初著名道教学者。后唐长兴中举进士不第，遂隐居武当山，后移居华山。精于易学，创绘太极图、先天图等。宋太宗赐号希夷先生",
+        "representativePoetry": [
+            "《归隐》",
+            "《睡歌》",
+            "《赠张乖崖》"
+        ]
+    },
+    {
+        "name": "谭峭",
+        "dynasty": "唐末五代",
+        "courtesyName": "景升",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "泉州（今福建泉州）人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代著名道教学者",
+        "lifeStory": "唐国子司业谭洙之子。博涉经史，属文清丽。后弃家学道，游历终南、太白、太行、王屋、嵩、华、泰岳诸名山。师嵩山道士十余年，得辟谷养气之术。著有《化书》",
+        "representativePoetry": [
+            "《大言诗》"
+        ]
+    },
+    {
+        "name": "张白",
+        "dynasty": "唐末五代",
+        "courtesyName": "虚白",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "邢州（今河北邢台）人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数3首",
+        "historicalEvaluation": "五代道士诗人",
+        "lifeStory": "少应举不第，遂为道士。自称白云子。常挑一铁葫芦，得钱便饮酒。宋太祖开宝间南游荆渚，后至武陵，居龙兴观",
+        "representativePoetry": [
+            "《武陵春色》",
+            "《赠酒店崔氏》"
+        ]
+    },
+    {
+        "name": "许坚",
+        "dynasty": "唐末五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "庐江（今安徽庐江）人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数6首",
+        "historicalEvaluation": "五代宋初道士诗人",
+        "lifeStory": "性朴野，有异术。多游江湖间。尝至阳羡，不事干谒。宋初卒",
+        "representativePoetry": [
+            "《登游齐山》",
+            "《题幽栖观》"
+        ]
+    },
+    {
+        "name": "张令问",
+        "dynasty": "唐末五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "唐兴（今四川蓬溪）人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代隐士诗人",
+        "lifeStory": "隐居不仕，号天国山人",
+        "representativePoetry": [
+            "《寄杜光庭》"
+        ]
+    },
+    {
+        "name": "朱存",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "金陵（今江苏南京）人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "生平事迹不详，曾作《金陵览古诗》二百首",
+        "representativePoetry": [
+            "《后湖》"
+        ]
+    },
+    {
+        "name": "李询",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "不详",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "生平事迹不详",
+        "representativePoetry": [
+            "《赠织锦人》"
+        ]
+    },
+    {
+        "name": "许嵩",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "高阳（今河北高阳）人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "生平事迹不详",
+        "representativePoetry": [
+            "《登第后寒食杏园有宴因寄录事宋垂文同年》"
+        ]
+    },
+    {
+        "name": "王其",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "不详",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "生平事迹不详",
+        "representativePoetry": [
+            "《哭左偃》"
+        ]
+    },
+    {
+        "name": "李子昂",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "不详",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "生平事迹不详",
+        "representativePoetry": [
+            "《骊山感怀》"
+        ]
+    },
+    {
+        "name": "黄损",
+        "dynasty": "五代",
+        "courtesyName": "益之",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "连州（今广东连县）人",
+        "officialPosition": [
+            "尚书"
+        ],
+        "numberOfArticlesAndPoems": "作品数4首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "后梁龙德二年登进士第。仕南汉刘龑，官至尚书。晚年退居永州",
+        "representativePoetry": [
+            "《公子行》",
+            "《读史》"
+        ]
+    },
+    {
+        "name": "张衮",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "曲江（今广东韶关）人",
+        "officialPosition": [
+            "司勋员外郎"
+        ],
+        "numberOfArticlesAndPoems": "作品数6首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "仕南汉刘龑，官至司勋员外郎",
+        "representativePoetry": [
+            "《梁郊祀乐章》"
+        ]
+    },
+    {
+        "name": "梁藻",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "长汀（今福建长汀）人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "南唐总殿前步军晖之子。性乐萧散，应袭父任，不就。有《处士集》若干卷",
+        "representativePoetry": [
+            "《南山池》"
+        ]
+    },
+    {
+        "name": "张观",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "句容（今江苏句容）人",
+        "officialPosition": [
+            "太子校书"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "南唐进士。授太子校书",
+        "representativePoetry": [
+            "《过衡山赠廖处士》"
+        ]
+    },
+    {
+        "name": "陈沆",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "庐陵（今江西吉安）人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "南唐时人。性猖獗，工诗",
+        "representativePoetry": [
+            "《嘲庐山道士》"
+        ]
+    },
+    {
+        "name": "王元",
+        "dynasty": "五代",
+        "courtesyName": "文元",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "桂林（今广西桂林）人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数5首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "隐居不仕",
+        "representativePoetry": [
+            "《登祝融峰》",
+            "《听琴》"
+        ]
+    },
+    {
+        "name": "廖融",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "衡山（今湖南衡山）人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数6首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "隐居衡山，与任鹄、凌蟾、王正己等为诗友",
+        "representativePoetry": [
+            "《梦仙谣》",
+            "《题伍彬屋壁》"
+        ]
+    },
+    {
+        "name": "王正己",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "不详",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "与廖融等为诗友",
+        "representativePoetry": [
+            "《赠廖融》"
+        ]
+    },
+    {
+        "name": "翁宏",
+        "dynasty": "五代",
+        "courtesyName": "大举",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "桂岭（今广西贺州）人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数3首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "隐居不仕",
+        "representativePoetry": [
+            "《春残》",
+            "《秋残》"
+        ]
+    },
+    {
+        "name": "张迥",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "湖南人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "少年苦吟，梦五色云自天而下，取吞之，遂精雅道",
+        "representativePoetry": [
+            "《寄远》"
+        ]
+    },
+    {
+        "name": "王镕",
+        "dynasty": "唐末五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "873年-921年",
+        "placeOfOrigin": "回纥人",
+        "officialPosition": [
+            "成德军节度使",
+            "赵王"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "唐末五代军阀、诗人",
+        "lifeStory": "成德军节度使王景崇之子。十岁继父位为成德军节度使，封赵王。后梁时仍保持半独立状态。921年被部将张文礼所杀",
+        "representativePoetry": [
+            "《哭赵州和尚二首》"
+        ]
+    },
+    {
+        "name": "罗绍威",
+        "dynasty": "唐末五代",
+        "courtesyName": "端己",
+        "birthAndDeath": "877年-910年",
+        "placeOfOrigin": "魏州贵乡（今河北大名）人",
+        "officialPosition": [
+            "魏博节度使",
+            "邺王"
+        ],
+        "numberOfArticlesAndPoems": "作品数2首",
+        "historicalEvaluation": "唐末五代军阀、诗人",
+        "lifeStory": "魏博节度使罗弘信之子。898年继父位为魏博节度使。后梁时封邺王。工笔札，晓音律，好招延文士",
+        "representativePoetry": [
+            "《柳》",
+            "《白菊》"
+        ]
+    },
+    {
+        "name": "杜建徽",
+        "dynasty": "五代吴越",
+        "courtesyName": "延光",
+        "birthAndDeath": "864年-950年",
+        "placeOfOrigin": "新城（今浙江富阳）人",
+        "officialPosition": [
+            "丞相"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代吴越名将、诗人",
+        "lifeStory": "杜棱之子。从钱镠征讨，屡立战功，官至丞相。年八十七卒，谥威烈",
+        "representativePoetry": [
+            "《自叙》"
+        ]
+    },
+    {
+        "name": "钱镠",
+        "dynasty": "五代吴越",
+        "courtesyName": "具美",
+        "birthAndDeath": "852年-932年",
+        "placeOfOrigin": "临安（今浙江临安）人",
+        "officialPosition": [
+            "吴越国王"
+        ],
+        "numberOfArticlesAndPoems": "作品数2首",
+        "historicalEvaluation": "吴越国创立者",
+        "lifeStory": "唐末镇压黄巢起义有功，授杭州刺史。后逐渐控制两浙，907年封吴越王。在位期间兴修水利，发展经济，保境安民",
+        "representativePoetry": [
+            "《巡衣锦军制还乡歌》",
+            "《没了期歌》"
+        ]
+    },
+    {
+        "name": "钱元瓘",
+        "dynasty": "五代吴越",
+        "courtesyName": "明宝",
+        "birthAndDeath": "887年-941年",
+        "placeOfOrigin": "临安（今浙江临安）人",
+        "officialPosition": [
+            "吴越国王"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "吴越国第二代君主",
+        "lifeStory": "钱镠第七子。932年继位，在位期间继续执行保境安民政策。941年杭州大火，受惊病卒",
+        "representativePoetry": [
+            "《送别十七哥》"
+        ]
+    },
+    {
+        "name": "钱弘俶",
+        "dynasty": "五代吴越",
+        "courtesyName": "文德",
+        "birthAndDeath": "929年-988年",
+        "placeOfOrigin": "临安（今浙江临安）人",
+        "officialPosition": [
+            "吴越国王"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "吴越国末代君主",
+        "lifeStory": "钱元瓘第九子。948年继位。978年纳土归宋，吴越国亡。后封淮海国王等职",
+        "representativePoetry": [
+            "《宫中作》"
+        ]
+    },
+    {
+        "name": "钱弘佐",
+        "dynasty": "五代吴越",
+        "courtesyName": "祐",
+        "birthAndDeath": "928年-947年",
+        "placeOfOrigin": "临安（今浙江临安）人",
+        "officialPosition": [
+            "吴越国王"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "吴越国第三代君主",
+        "lifeStory": "钱元瓘第六子。941年继位，时年十四岁。在位期间平定内乱，发展生产",
+        "representativePoetry": [
+            "《佳辰小宴寄越州七弟湖州八弟》"
+        ]
+    },
+    {
+        "name": "钱弘宗",
+        "dynasty": "五代吴越",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "临安（今浙江临安）人",
+        "officialPosition": [
+            "吴越国宗室"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "吴越国宗室诗人",
+        "lifeStory": "吴越王钱元瓘子",
+        "representativePoetry": [
+            "《禹庙》"
+        ]
+    },
+    {
+        "name": "杨溥",
+        "dynasty": "五代吴",
+        "courtesyName": "尊号",
+        "birthAndDeath": "900年-938年",
+        "placeOfOrigin": "庐州合肥（今安徽合肥）人",
+        "officialPosition": [
+            "吴皇帝"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "吴国末代皇帝",
+        "lifeStory": "杨行密四子。920年继位，为权臣徐温、徐知诰父子控制。937年被迫禅位于徐知诰（李昪），吴亡。次年被杀",
+        "representativePoetry": [
+            "《渡江》"
+        ]
+    },
+    {
+        "name": "王延彬",
+        "dynasty": "五代闽",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "光州固始（今河南固始）人",
+        "officialPosition": [
+            "泉州刺史"
+        ],
+        "numberOfArticlesAndPoems": "作品数2首",
+        "historicalEvaluation": "闽国宗室诗人",
+        "lifeStory": "王审邽之子。官泉州刺史。多才艺，工诗歌，通禅理",
+        "representativePoetry": [
+            "《春日寓感》",
+            "《哭徐夤》"
+        ]
+    },
+    {
+        "name": "刘隐",
+        "dynasty": "五代南汉",
+        "courtesyName": "昭贤",
+        "birthAndDeath": "874年-911年",
+        "placeOfOrigin": "上蔡（今河南上蔡）人",
+        "officialPosition": [
+            "清海节度使"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南汉奠基者",
+        "lifeStory": "其祖因经商南海，迁居泉州。唐末为封州刺史，逐步控制岭南。后梁时封清海节度使，为南汉建国奠定基础",
+        "representativePoetry": [
+            "《石室》"
+        ]
+    },
+    {
+        "name": "马殷",
+        "dynasty": "五代楚",
+        "courtesyName": "霸图",
+        "birthAndDeath": "852年-930年",
+        "placeOfOrigin": "许州鄢陵（今河南鄢陵）人",
+        "officialPosition": [
+            "楚王"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "楚国建立者",
+        "lifeStory": "木匠出身，后从军。896年据湖南，后梁时封楚王。在位期间发展茶叶生产，铸铅铁钱，促进商业发展",
+        "representativePoetry": [
+            "《石文》"
+        ]
+    },
+    {
+        "name": "马希振",
+        "dynasty": "五代楚",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "许州鄢陵（今河南鄢陵）人",
+        "officialPosition": [
+            "楚王宗室"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "楚国宗室诗人",
+        "lifeStory": "马殷之子。与僧人文偃应对",
+        "representativePoetry": [
+            "《与文偃对联》"
+        ]
+    },
+    {
+        "name": "高季兴",
+        "dynasty": "五代荆南",
+        "courtesyName": "贻孙",
+        "birthAndDeath": "858年-929年",
+        "placeOfOrigin": "陕州硖石（今河南三门峡）人",
+        "officialPosition": [
+            "荆南节度使",
+            "南平王"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "荆南（南平）建立者",
+        "lifeStory": "原为朱温部将。907年任荆南节度使，后建立荆南政权。因其地小势弱，周旋于各政权之间以求生存",
+        "representativePoetry": [
+            "《咏鹰》"
+        ]
+    },
+    {
+        "name": "孟知祥",
+        "dynasty": "五代后蜀",
+        "courtesyName": "保胤",
+        "birthAndDeath": "874年-934年",
+        "placeOfOrigin": "邢州龙冈（今河北邢台）人",
+        "officialPosition": [
+            "蜀王"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "后蜀建立者",
+        "lifeStory": "李克用侄婿。后唐时为西川节度使，934年称帝，国号蜀，史称后蜀。同年卒",
+        "representativePoetry": [
+            "《劝农》"
+        ]
+    },
+    {
+        "name": "孟昶",
+        "dynasty": "五代后蜀",
+        "courtesyName": "保元",
+        "birthAndDeath": "919年-965年",
+        "placeOfOrigin": "邢州龙冈（今河北邢台）人",
+        "officialPosition": [
+            "后蜀皇帝"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "后蜀第二代君主",
+        "lifeStory": "孟知祥第三子。934年继位，在位三十一年。965年宋军入蜀，降宋，至开封封秦国公，七日而卒",
+        "representativePoetry": [
+            "《避暑摩诃池上作》"
+        ]
+    },
+    {
+        "name": "徐光溥",
+        "dynasty": "五代后蜀",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "蜀人",
+        "officialPosition": [
+            "翰林学士"
+        ],
+        "numberOfArticlesAndPoems": "作品数2首",
+        "historicalEvaluation": "后蜀诗人",
+        "lifeStory": "事后蜀孟昶为翰林学士",
+        "representativePoetry": [
+            "《题黄居寀秋山图》",
+            "《同刘侍郎咏笋》"
+        ]
+    },
+    {
+        "name": "欧阳彬",
+        "dynasty": "五代后蜀",
+        "courtesyName": "齐美",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "衡山（今湖南衡山）人",
+        "officialPosition": [
+            "尚书左丞"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "博学能文。先仕楚，不为所用。后入蜀献《万里朝天赋》，前蜀王建大悦，授翰林学士。前蜀亡，复事后蜀孟昶，官至尚书左丞",
+        "representativePoetry": [
+            "《复为瑞鹧鸪》"
+        ]
+    },
+    {
+        "name": "和凝",
+        "dynasty": "五代",
+        "courtesyName": "成绩",
+        "birthAndDeath": "898年-955年",
+        "placeOfOrigin": "郓州须昌（今山东东平）人",
+        "officialPosition": [
+            "宰相"
+        ],
+        "numberOfArticlesAndPoems": "作品数109首",
+        "historicalEvaluation": "五代著名文学家，曲子词大家",
+        "lifeStory": "后梁进士，历仕后梁、后唐、后晋、后汉、后周五代，官至宰相。少时好为曲子词，流传汴洛，时人称为'曲子相公'。著有《宫词》百首",
+        "representativePoetry": [
+            "《江城子》",
+            "《何满子》",
+            "《春光好》"
+        ]
+    },
+    {
+        "name": "冯道",
+        "dynasty": "五代",
+        "courtesyName": "可道",
+        "birthAndDeath": "882年-954年",
+        "placeOfOrigin": "瀛州景城（今河北沧州）人",
+        "officialPosition": [
+            "宰相"
+        ],
+        "numberOfArticlesAndPoems": "作品数5首",
+        "historicalEvaluation": "五代著名政治家，历仕五朝八姓十一帝",
+        "lifeStory": "历仕后唐、后晋、后汉、后周四朝，先后效力于十位皇帝，始终担任将相、三公、三师之位。主持雕版印刷《九经》，开官府刻书之先河",
+        "representativePoetry": [
+            "《天道》",
+            "《偶作》"
+        ]
+    },
+    {
+        "name": "王仁裕",
+        "dynasty": "五代",
+        "courtesyName": "德辇",
+        "birthAndDeath": "880年-956年",
+        "placeOfOrigin": "秦州上邽（今甘肃天水）人",
+        "officialPosition": [
+            "翰林学士"
+        ],
+        "numberOfArticlesAndPoems": "作品数15首",
+        "historicalEvaluation": "五代著名文学家",
+        "lifeStory": "少孤，二十五岁始就学。以文辞知名，入蜀为翰林学士。后唐灭蜀，历仕后唐、后晋、后汉，官至兵部尚书、太子少保",
+        "representativePoetry": [
+            "《放猿》",
+            "《遇放猿再作》"
+        ]
+    },
+    {
+        "name": "王衍",
+        "dynasty": "五代前蜀",
+        "courtesyName": "化源",
+        "birthAndDeath": "899年-926年",
+        "placeOfOrigin": "许州舞阳（今河南舞阳）人",
+        "officialPosition": [
+            "前蜀皇帝"
+        ],
+        "numberOfArticlesAndPoems": "作品数2首",
+        "historicalEvaluation": "前蜀第二代君主",
+        "lifeStory": "王建幼子。918年继位，荒淫无度，好为艳词。925年后唐攻蜀，出降，次年被杀",
+        "representativePoetry": [
+            "《醉妆词》",
+            "《甘州曲》"
+        ]
+    },
+    {
+        "name": "韦庄",
+        "dynasty": "五代前蜀",
+        "courtesyName": "端己",
+        "birthAndDeath": "约836年-910年",
+        "placeOfOrigin": "京兆杜陵（今陕西西安）人",
+        "officialPosition": [
+            "宰相"
+        ],
+        "numberOfArticlesAndPoems": "作品数300余首",
+        "historicalEvaluation": "五代前蜀宰相，花间词派重要词人",
+        "lifeStory": "韦应物四世孙。乾宁元年进士，曾任校书郎。后入蜀为王建掌书记，王建称帝后官至宰相。工诗，尤擅词，与温庭筠并称'温韦'",
+        "representativePoetry": [
+            "《菩萨蛮》",
+            "《台城》",
+            "《秦妇吟》"
+        ]
+    },
+    {
+        "name": "牛峤",
+        "dynasty": "五代前蜀",
+        "courtesyName": "松卿",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "陇西（今甘肃陇西）人",
+        "officialPosition": [
+            "给事中"
+        ],
+        "numberOfArticlesAndPoems": "作品数33首",
+        "historicalEvaluation": "五代花间词派词人",
+        "lifeStory": "牛僧孺之孙。乾符五年进士，历官拾遗、补阙、尚书郎。王建镇蜀，辟为判官，前蜀开国，拜给事中",
+        "representativePoetry": [
+            "《菩萨蛮》",
+            "《梦江南》"
+        ]
+    },
+    {
+        "name": "牛希济",
+        "dynasty": "五代前蜀",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "陇西（今甘肃陇西）人",
+        "officialPosition": [
+            "御史中丞"
+        ],
+        "numberOfArticlesAndPoems": "作品数14首",
+        "historicalEvaluation": "五代花间词派词人",
+        "lifeStory": "牛峤之侄。仕前蜀为起居郎，后累官至御史中丞。后唐灭蜀，入洛，拜雍州节度副使",
+        "representativePoetry": [
+            "《临江仙》",
+            "《生查子》"
+        ]
+    },
+    {
+        "name": "尹鹗",
+        "dynasty": "五代前蜀",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "成都人",
+        "officialPosition": [
+            "参卿"
+        ],
+        "numberOfArticlesAndPoems": "作品数17首",
+        "historicalEvaluation": "五代花间词派词人",
+        "lifeStory": "仕前蜀为校书郎，累官至参卿。工诗词，与李珣友善",
+        "representativePoetry": [
+            "《临江仙》",
+            "《菩萨蛮》"
+        ]
+    },
+    {
+        "name": "李珣",
+        "dynasty": "五代前蜀",
+        "courtesyName": "德润",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "波斯人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数54首",
+        "historicalEvaluation": "五代花间词派词人",
+        "lifeStory": "其先波斯人，家于梓州。妹舜弦为王衍昭仪。珣以小辞为后主所赏，尝制《浣溪沙》词，有'早为不逢巫峡夜，那堪虚度锦江春'，词家互相传诵",
+        "representativePoetry": [
+            "《南乡子》",
+            "《巫山一段云》"
+        ]
+    },
+    {
+        "name": "毛文锡",
+        "dynasty": "五代前蜀",
+        "courtesyName": "平珪",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "高阳（今河北高阳）人",
+        "officialPosition": [
+            "司徒"
+        ],
+        "numberOfArticlesAndPoems": "作品数32首",
+        "historicalEvaluation": "五代花间词派词人",
+        "lifeStory": "唐进士，仕前蜀为翰林学士，累官至司徒。国亡，随后主降唐。未几，复事后蜀。工小词",
+        "representativePoetry": [
+            "《甘州遍》",
+            "《醉花间》"
+        ]
+    },
+    {
+        "name": "魏承班",
+        "dynasty": "五代前蜀",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "许州（今河南许昌）人",
+        "officialPosition": [
+            "太尉"
+        ],
+        "numberOfArticlesAndPoems": "作品数21首",
+        "historicalEvaluation": "五代花间词派词人",
+        "lifeStory": "王建养子魏宏夫之子。为驸马都尉，官至太尉。工词，艳丽似温庭筠",
+        "representativePoetry": [
+            "《满宫花》",
+            "《玉楼春》"
+        ]
+    },
+    {
+        "name": "顾夐",
+        "dynasty": "五代前蜀",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "不详",
+        "officialPosition": [
+            "太尉"
+        ],
+        "numberOfArticlesAndPoems": "作品数55首",
+        "historicalEvaluation": "五代花间词派词人",
+        "lifeStory": "仕前蜀为刺史，后事后蜀孟知祥，官至太尉。工小词",
+        "representativePoetry": [
+            "《诉衷情》",
+            "《荷叶杯》"
+        ]
+    },
+    {
+        "name": "鹿虔扆",
+        "dynasty": "五代后蜀",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "不详",
+        "officialPosition": [
+            "永泰军节度使"
+        ],
+        "numberOfArticlesAndPoems": "作品数6首",
+        "historicalEvaluation": "五代花间词派词人",
+        "lifeStory": "事后蜀孟昶，为永泰军节度使，进检校太尉，加太保。国亡不仕。词多感慨之音",
+        "representativePoetry": [
+            "《临江仙》",
+            "《思越人》"
+        ]
+    },
+    {
+        "name": "阎选",
+        "dynasty": "五代后蜀",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "不详",
+        "officialPosition": [
+            "布衣"
+        ],
+        "numberOfArticlesAndPoems": "作品数10首",
+        "historicalEvaluation": "五代花间词派词人",
+        "lifeStory": "后蜀处士，与欧阳炯、鹿虔扆、毛文锡、韩琮被称为'五鬼'。工小词",
+        "representativePoetry": [
+            "《八拍蛮》",
+            "《河传》"
+        ]
+    },
+    {
+        "name": "毛熙震",
+        "dynasty": "五代后蜀",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "不详",
+        "officialPosition": [
+            "秘书监"
+        ],
+        "numberOfArticlesAndPoems": "作品数29首",
+        "historicalEvaluation": "五代花间词派词人",
+        "lifeStory": "仕后蜀孟昶为秘书监。工词",
+        "representativePoetry": [
+            "《清平乐》",
+            "《临江仙》"
+        ]
+    },
+    {
+        "name": "庾传素",
+        "dynasty": "五代前蜀",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "不详",
+        "officialPosition": [
+            "侍郎"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代词人",
+        "lifeStory": "仕前蜀王建为员外郎，累迁工部侍郎。后随后主降唐",
+        "representativePoetry": [
+            "《木兰花》"
+        ]
+    },
+    {
+        "name": "刘保乂",
+        "dynasty": "五代后蜀",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "青州人",
+        "officialPosition": [
+            "户部郎中"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代词人",
+        "lifeStory": "事后蜀孟昶为户部郎中",
+        "representativePoetry": [
+            "《生查子》"
+        ]
+    },
+    {
+        "name": "许岷",
+        "dynasty": "五代后蜀",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "不详",
+        "officialPosition": [
+            "武将"
+        ],
+        "numberOfArticlesAndPoems": "作品数2首",
+        "historicalEvaluation": "五代词人",
+        "lifeStory": "事后蜀为武将",
+        "representativePoetry": [
+            "《木兰花》",
+            "《后庭宴》"
+        ]
+    },
+    {
+        "name": "林楚翘",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "不详",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代词人",
+        "lifeStory": "生平事迹不详",
+        "representativePoetry": [
+            "《菩萨蛮》"
+        ]
+    },
+    {
+        "name": "张泌",
+        "dynasty": "五代",
+        "courtesyName": "子澄",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "淮南人",
+        "officialPosition": [
+            "句容县尉",
+            "内史舍人"
+        ],
+        "numberOfArticlesAndPoems": "作品数20首",
+        "historicalEvaluation": "五代著名词人",
+        "lifeStory": "仕南唐为句容县尉，累官至内史舍人。工词，风格婉约，多写闺情离思。其词在《花间集》中独树一帜",
+        "representativePoetry": [
+            "《浣溪沙》",
+            "《蝴蝶儿》",
+            "《江城子》"
+        ]
+    },
+    {
+        "name": "孙光宪",
+        "dynasty": "五代",
+        "courtesyName": "孟文",
+        "birthAndDeath": "约895年-968年",
+        "placeOfOrigin": "陵州贵平（今四川仁寿）人",
+        "officialPosition": [
+            "检校秘书监"
+        ],
+        "numberOfArticlesAndPoems": "作品数84首",
+        "historicalEvaluation": "五代著名文学家、史学家",
+        "lifeStory": "仕荆南高季兴，为掌书记。历事从诲、保融、继冲三世。宋军平荆南，入宋为黄州刺史。博通经史，著有《北梦琐言》",
+        "representativePoetry": [
+            "《浣溪沙》",
+            "《菩萨蛮》",
+            "《风流子》"
+        ]
+    },
+    {
+        "name": "欧阳炯",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "896年-971年",
+        "placeOfOrigin": "益州华阳（今四川成都）人",
+        "officialPosition": [
+            "宰相"
+        ],
+        "numberOfArticlesAndPoems": "作品数48首",
+        "historicalEvaluation": "五代著名文学家，花间词派代表人物",
+        "lifeStory": "仕前后蜀，官至宰相。后随后主孟昶降宋，为左散骑常侍。工诗文，尤长于词，为《花间集》作序",
+        "representativePoetry": [
+            "《南乡子》",
+            "《江城子》",
+            "《春光好》"
+        ]
+    },
+    {
+        "name": "韩熙载",
+        "dynasty": "五代南唐",
+        "courtesyName": "叔言",
+        "birthAndDeath": "902年-970年",
+        "placeOfOrigin": "潍州北海（今山东潍坊）人",
+        "officialPosition": [
+            "中书侍郎"
+        ],
+        "numberOfArticlesAndPoems": "作品数5首",
+        "historicalEvaluation": "南唐著名政治家、文学家",
+        "lifeStory": "后唐同光进士。因父被杀，南奔归吴。历事李昪、李璟、李煜三主，官至中书侍郎。善为文，工书画，名重一时",
+        "representativePoetry": [
+            "《感怀诗》",
+            "《送徐铉流舒州》"
+        ]
+    },
+    {
+        "name": "徐铉",
+        "dynasty": "五代南唐",
+        "courtesyName": "鼎臣",
+        "birthAndDeath": "916年-991年",
+        "placeOfOrigin": "会稽（今浙江绍兴）人",
+        "officialPosition": [
+            "吏部尚书"
+        ],
+        "numberOfArticlesAndPoems": "作品数306首",
+        "historicalEvaluation": "五代至北宋著名文学家、书法家",
+        "lifeStory": "早年仕南唐，官至吏部尚书。后随李煜降宋，官至散骑常侍。与弟徐锴齐名，号称'二徐'。精通文字学，曾校订《说文解字》",
+        "representativePoetry": [
+            "《送王四十五归东都》",
+            "《梦游三首》"
+        ]
+    },
+    {
+        "name": "徐锴",
+        "dynasty": "五代南唐",
+        "courtesyName": "楚金",
+        "birthAndDeath": "920年-974年",
+        "placeOfOrigin": "会稽（今浙江绍兴）人",
+        "officialPosition": [
+            "集贤殿学士"
+        ],
+        "numberOfArticlesAndPoems": "作品数5首",
+        "historicalEvaluation": "南唐著名文学家、文字学家",
+        "lifeStory": "徐铉之弟。仕南唐，官至集贤殿学士。博闻强记，精于小学，著有《说文解字系传》。南唐亡前一年卒",
+        "representativePoetry": [
+            "《太傅相公以东观庭梅西垣旧植昔陪盛赏今独家兄唱和之馀俾令攀和》"
+        ]
+    },
+    {
+        "name": "潘佑",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "？-975年",
+        "placeOfOrigin": "幽州人",
+        "officialPosition": [
+            "内史舍人"
+        ],
+        "numberOfArticlesAndPoems": "作品数4首",
+        "historicalEvaluation": "南唐文学家",
+        "lifeStory": "少居金陵，以文章知名。李璟时官至内史舍人。李煜时屡上疏极论时政，词激触怒，被迫自杀",
+        "representativePoetry": [
+            "《感怀》",
+            "《送人往宣城》"
+        ]
+    },
+    {
+        "name": "李建勋",
+        "dynasty": "五代南唐",
+        "courtesyName": "致尧",
+        "birthAndDeath": "？-952年",
+        "placeOfOrigin": "陇西人",
+        "officialPosition": [
+            "宰相"
+        ],
+        "numberOfArticlesAndPoems": "作品数90余首",
+        "historicalEvaluation": "南唐政治家、诗人",
+        "lifeStory": "南唐开国功臣，官至宰相。后以司徒致仕，赐号钟山公。诗风清丽淡雅，多写闲适生活",
+        "representativePoetry": [
+            "《宫词》",
+            "《踏青樽前》",
+            "《春日小园晨起》"
+        ]
+    },
+    {
+        "name": "沈彬",
+        "dynasty": "五代南唐",
+        "courtesyName": "子文",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "洪州高安人",
+        "officialPosition": [
+            "吏部郎中"
+        ],
+        "numberOfArticlesAndPoems": "作品数19首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "唐末应进士不第，浪迹湖湘。与僧虚中、齐己为诗友。事吴为秘书郎，以吏部郎中致仕",
+        "representativePoetry": [
+            "《入塞曲》",
+            "《阳朔碧莲峰》"
+        ]
+    },
+    {
+        "name": "陈陶",
+        "dynasty": "五代南唐",
+        "courtesyName": "嵩伯",
+        "birthAndDeath": "约812年-约885年",
+        "placeOfOrigin": "岭南人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数106首",
+        "historicalEvaluation": "晚唐至五代诗人",
+        "lifeStory": "举进士不第。游学长安，南唐升元中隐居洪州西山。工诗，兼通释老，善天文历象",
+        "representativePoetry": [
+            "《陇西行》",
+            "《水调词》"
+        ]
+    },
+    {
+        "name": "刘洞",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "庐陵人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "学诗于陈贶，隐居庐山。后主即位，献诗百篇，后主览其《石城怀古》诗，感怆不怡者久之",
+        "representativePoetry": [
+            "《石城怀古》"
+        ]
+    },
+    {
+        "name": "江为",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "？-960年",
+        "placeOfOrigin": "宋州考城人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数8首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "游庐山，师陈贶为诗。南唐元宗时，献诗不得用。后欲奔吴越，为同谋者告发，被杀",
+        "representativePoetry": [
+            "《登润州城》",
+            "《塞下曲》"
+        ]
+    },
+    {
+        "name": "孟宾于",
+        "dynasty": "五代南唐",
+        "courtesyName": "国仪",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "连州人",
+        "officialPosition": [
+            "水部郎中"
+        ],
+        "numberOfArticlesAndPoems": "作品数8首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "后晋天福九年进士。后归南唐，为滏阳令。因赃罪当死，李昪怜其才，赦之。迁水部郎中，致仕",
+        "representativePoetry": [
+            "《公子行》",
+            "《献主司》"
+        ]
+    },
+    {
+        "name": "廖凝",
+        "dynasty": "五代南唐",
+        "courtesyName": "熙绩",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "衡山人",
+        "officialPosition": [
+            "彭泽令"
+        ],
+        "numberOfArticlesAndPoems": "作品数3首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "初归湖南，为马殷从事。后归南唐，为彭泽令。终江州团练副使",
+        "representativePoetry": [
+            "《中秋月》",
+            "《闻蝉》"
+        ]
+    },
+    {
+        "name": "左偃",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "金陵人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数10首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "居金陵，不仕。能诗，有《钟山集》一卷",
+        "representativePoetry": [
+            "《寄韩侍郎》",
+            "《言怀别同志》"
+        ]
+    },
+    {
+        "name": "陈贶",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "闽中人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南唐隐士诗人",
+        "lifeStory": "性沉澹，志操古朴。隐于庐山四十年，学者多师事之。元宗以币征至金陵，馆于百尺楼。欲授官，固辞，赐粟帛遣还",
+        "representativePoetry": [
+            "《景阳台怀古》"
+        ]
+    },
+    {
+        "name": "伍乔",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "庐江人",
+        "officialPosition": [
+            "考功员外郎"
+        ],
+        "numberOfArticlesAndPoems": "作品数21首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "南唐进士第一。官至考功员外郎。诗调寒苦",
+        "representativePoetry": [
+            "《寄史处士》",
+            "《观华夷图》"
+        ]
+    },
+    {
+        "name": "张泌",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "淮南人",
+        "officialPosition": [
+            "句容县尉"
+        ],
+        "numberOfArticlesAndPoems": "作品数20首",
+        "historicalEvaluation": "南唐词人",
+        "lifeStory": "仕南唐为句容县尉，累官至内史舍人。工词，风格婉约",
+        "representativePoetry": [
+            "《浣溪沙》",
+            "《蝴蝶儿》"
+        ]
+    },
+    {
+        "name": "孙鲂",
+        "dynasty": "五代南唐",
+        "courtesyName": "伯鱼",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "南昌人",
+        "officialPosition": [
+            "宗正郎"
+        ],
+        "numberOfArticlesAndPoems": "作品数7首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "唐末郑谷避乱归宜春，鲂从之游，尽得其诗歌体法。后仕吴为宗正郎。与沈彬、李建勋友善",
+        "representativePoetry": [
+            "《杨柳枝词》",
+            "《题金山寺》"
+        ]
+    },
+    {
+        "name": "冯延巳",
+        "dynasty": "五代南唐",
+        "courtesyName": "正中",
+        "birthAndDeath": "903年-960年",
+        "placeOfOrigin": "广陵（今江苏扬州）人",
+        "officialPosition": [
+            "宰相"
+        ],
+        "numberOfArticlesAndPoems": "作品数112首",
+        "historicalEvaluation": "南唐著名词人",
+        "lifeStory": "历事李昪、李璟二主，三度拜相。工诗，尤擅词，开北宋一代风气。其词多写离情别恨，语言清丽，感情深婉",
+        "representativePoetry": [
+            "《鹊踏枝》",
+            "《谒金门》",
+            "《长命女》"
+        ]
+    },
+    {
+        "name": "成彦雄",
+        "dynasty": "五代南唐",
+        "courtesyName": "文干",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "江南人",
+        "officialPosition": [
+            "进士"
+        ],
+        "numberOfArticlesAndPoems": "作品数27首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "南唐进士。有《梅岭集》五卷，今存诗一卷",
+        "representativePoetry": [
+            "《杜鹃花》",
+            "《柳枝辞》"
+        ]
+    },
+    {
+        "name": "李中",
+        "dynasty": "五代南唐",
+        "courtesyName": "有中",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "九江人",
+        "officialPosition": [
+            "县令"
+        ],
+        "numberOfArticlesAndPoems": "作品数300余首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "仕南唐为淦阳令。与沈彬、孟宾于、左偃友善。有《碧云集》三卷",
+        "representativePoetry": [
+            "《春日作》",
+            "《寄刘钧秀才》"
+        ]
+    },
+    {
+        "name": "孟贯",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "建安人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数31首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "客居江南，性疏野，不以荣宦为意。周世宗征淮南时献诗，有'不伐有巢树，多移无主花'之句，世宗不罪",
+        "representativePoetry": [
+            "《寄张山人》",
+            "《山中夏日》"
+        ]
+    },
+    {
+        "name": "刘昭禹",
+        "dynasty": "五代南唐",
+        "courtesyName": "休明",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "桂阳人",
+        "officialPosition": [
+            "县令"
+        ],
+        "numberOfArticlesAndPoems": "作品数15首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "仕湖南，为县令。后事南唐，为严州刺史。少师林宽，为诗刻苦",
+        "representativePoetry": [
+            "《仙都山留题》",
+            "《经费冠卿旧隐》"
+        ]
+    },
+    {
+        "name": "何昌龄",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "南唐时人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "生平事迹不详",
+        "representativePoetry": [
+            "《题杨克俭池馆》"
+        ]
+    },
+    {
+        "name": "谢仲宣",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "南唐时人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "生平事迹不详",
+        "representativePoetry": [
+            "《送钟员外》"
+        ]
+    },
+    {
+        "name": "钟谟",
+        "dynasty": "五代南唐",
+        "courtesyName": "仲益",
+        "birthAndDeath": "？-960年",
+        "placeOfOrigin": "会稽人",
+        "officialPosition": [
+            "礼部侍郎"
+        ],
+        "numberOfArticlesAndPoems": "作品数3首",
+        "historicalEvaluation": "南唐政治家、诗人",
+        "lifeStory": "李璟时官至礼部侍郎。奉使后周，被留。后归南唐，因事被杀",
+        "representativePoetry": [
+            "《贻耀州将》",
+            "《献周世宗》"
+        ]
+    },
+    {
+        "name": "乔舜",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "南唐时人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "生平事迹不详",
+        "representativePoetry": [
+            "《送德林郎中学士赴东府》"
+        ]
+    },
+    {
+        "name": "王沂",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "南唐时人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "生平事迹不详",
+        "representativePoetry": [
+            "《送钟员外》"
+        ]
+    },
+    {
+        "name": "陈元裕",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "南唐时人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "生平事迹不详",
+        "representativePoetry": [
+            "《送德林郎中学士赴东府》"
+        ]
+    },
+    {
+        "name": "朱存",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "金陵人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "生平事迹不详，曾作《金陵览古诗》二百首",
+        "representativePoetry": [
+            "《后湖》"
+        ]
+    },
+    {
+        "name": "陈甫",
+        "dynasty": "五代南唐",
+        "courtesyName": "惟岳",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "南唐时人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数2首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "生平事迹不详",
+        "representativePoetry": [
+            "《山中偶作》",
+            "《句》"
+        ]
+    },
+    {
+        "name": "韩垂",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "金陵人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "唐末诗人。工诗，不多见",
+        "representativePoetry": [
+            "《题金山》"
+        ]
+    },
+    {
+        "name": "李询",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "不详",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南唐诗人",
+        "lifeStory": "生平事迹不详",
+        "representativePoetry": [
+            "《赠织锦人》"
+        ]
+    },
+    {
+        "name": "许坚",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "庐江人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数6首",
+        "historicalEvaluation": "五代宋初道士诗人",
+        "lifeStory": "性朴野，有异术。多游江湖间。尝至阳羡，不事干谒。宋初卒",
+        "representativePoetry": [
+            "《登游齐山》",
+            "《题幽栖观》"
+        ]
+    },
+    {
+        "name": "王感化",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "建州人",
+        "officialPosition": [
+            "乐工"
+        ],
+        "numberOfArticlesAndPoems": "作品数2首",
+        "historicalEvaluation": "南唐乐工诗人",
+        "lifeStory": "善讴歌，声韵悠扬。李璟时为乐部歌者。尝奏水调词，李璟赞赏不已",
+        "representativePoetry": [
+            "《建州节帅更代筵上献诗》",
+            "《献李观察》"
+        ]
+    },
+    {
+        "name": "李家明",
+        "dynasty": "五代南唐",
+        "courtesyName": "不详",
+        "birthAndDeath": "生卒年不详",
+        "placeOfOrigin": "庐州西昌人",
+        "officialPosition": [
+            "乐部头"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "南唐乐工诗人",
+        "lifeStory": "李璟时为乐部头。善诙谐讽谏",
+        "representativePoetry": [
+            "《咏皖公山》"
+        ]
+    },
+    {
+        "name": "伊用昌",
+        "dynasty": "唐末五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "不详",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数2首",
+        "historicalEvaluation": "五代道士诗人",
+        "lifeStory": "南岳道士。嗜酒，善歌《望江南》词",
+        "representativePoetry": [
+            "《望江南词咏鼓》",
+            "《题茶陵县门》"
+        ]
+    },
+    {
+        "name": "许碏",
+        "dynasty": "唐末五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "高阳人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代道士诗人",
+        "lifeStory": "自称高阳人。少为进士，累举不第。晚学道于王屋山，周游名山洞府。常于悬崖峭壁人不及处题云：'许碏自峨嵋山寻偃月子到此。'",
+        "representativePoetry": [
+            "《醉吟》"
+        ]
+    },
+    {
+        "name": "张辞",
+        "dynasty": "唐末五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "咸通初人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数3首",
+        "historicalEvaluation": "五代道士诗人",
+        "lifeStory": "咸通初进士。下第后，游淮海间。有道术，常养气绝粒，好酒耽棋",
+        "representativePoetry": [
+            "《题壁》",
+            "《谢令学道诗》"
+        ]
+    },
+    {
+        "name": "李梦符",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "桂州人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数4首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "开平初在洪州，日与布衣饮酒狂吟。尝以钓竿悬一鱼，向市肆唱《渔父引》，卖其词。后为观察使捕系，献诗十余首获释",
+        "representativePoetry": [
+            "《渔父引》",
+            "《答常学士》"
+        ]
+    },
+    {
+        "name": "李花开",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "不详",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "生平事迹不详",
+        "representativePoetry": [
+            "《孔庙口号》"
+        ]
+    },
+    {
+        "name": "冯涓",
+        "dynasty": "五代",
+        "courtesyName": "信之",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "婺州东阳人",
+        "officialPosition": [
+            "御史大夫"
+        ],
+        "numberOfArticlesAndPoems": "作品数2首",
+        "historicalEvaluation": "五代官员、诗人",
+        "lifeStory": "大中四年登进士第。又登宏词科，授京兆府参军。寻隐商山数年。昭宗时为祠部郎中，擢眉州刺史。后仕前蜀，为御史大夫",
+        "representativePoetry": [
+            "《生日歌》",
+            "《蜀驮引》"
+        ]
+    },
+    {
+        "name": "沈韬文",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "湖州人",
+        "officialPosition": [
+            "营田副使"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "仕吴越为湖州刺史，累官营田副使",
+        "representativePoetry": [
+            "《游西湖》"
+        ]
+    },
+    {
+        "name": "王继鹏",
+        "dynasty": "五代闽",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元？-939年",
+        "placeOfOrigin": "光州固始人",
+        "officialPosition": [
+            "闽王"
+        ],
+        "numberOfArticlesAndPoems": "作品数2首",
+        "historicalEvaluation": "闽国君主",
+        "lifeStory": "闽太祖王审知孙。后唐长兴四年嗣位，改名昶。通文四年为叔父延羲所杀。在位期间大兴土木，信奉道教",
+        "representativePoetry": [
+            "《批叶翘谏书纸尾》",
+            "《咏烛》"
+        ]
+    },
+    {
+        "name": "程紫霄",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "不详",
+        "officialPosition": [
+            "道士"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代道士诗人",
+        "lifeStory": "后唐时道士。明宗时住持太清宫",
+        "representativePoetry": [
+            "《示守庚申众》"
+        ]
+    },
+    {
+        "name": "李搏",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "不详",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数2首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "乾符时登进士第。与王铎同时",
+        "representativePoetry": [
+            "《贺裴廷裕蜀中登第》",
+            "《复谶廷裕》"
+        ]
+    },
+    {
+        "name": "马冉",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "不详",
+        "officialPosition": [
+            "万州刺史"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "唐末曾任万州刺史",
+        "representativePoetry": [
+            "《岑公岩》"
+        ]
+    },
+    {
+        "name": "周庠",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "不详",
+        "officialPosition": [
+            "御史中丞"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代官员、诗人",
+        "lifeStory": "唐龙州司仓。后仕前蜀，为御史中丞",
+        "representativePoetry": [
+            "《寄禅月大师》"
+        ]
+    },
+    {
+        "name": "张立",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "新津人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数2首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "李昊尝荐之孟昶，不赴。自号皂江渔翁",
+        "representativePoetry": [
+            "《咏蜀都城上芙蓉花》",
+            "《又咏》"
+        ]
+    },
+    {
+        "name": "蒋贻恭",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "江淮人",
+        "officialPosition": [
+            "大井县令"
+        ],
+        "numberOfArticlesAndPoems": "作品数10首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "唐末入蜀。孟昶时官大井县令。工诗，多诙谐讽刺之作",
+        "representativePoetry": [
+            "《咏安仁宰捣蒜》",
+            "《咏虾蟆》",
+            "《咏金刚》"
+        ]
+    },
+    {
+        "name": "张道古",
+        "dynasty": "五代",
+        "courtesyName": "子美",
+        "birthAndDeath": "公元？-908年",
+        "placeOfOrigin": "沧州蒲台人",
+        "officialPosition": [
+            "左拾遗"
+        ],
+        "numberOfArticlesAndPoems": "作品数2首",
+        "historicalEvaluation": "五代官员、诗人",
+        "lifeStory": "景福中登进士第。官至右拾遗。因上疏言五危二乱，贬施州司户。后入蜀，为王建所杀",
+        "representativePoetry": [
+            "《上蜀王》",
+            "《咏雨》"
+        ]
+    },
+    {
+        "name": "杨义方",
+        "dynasty": "五代前蜀",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "眉山人",
+        "officialPosition": [
+            "秘书郎"
+        ],
+        "numberOfArticlesAndPoems": "作品数2首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "仕前蜀王建为秘书郎。工诗，善比赋",
+        "representativePoetry": [
+            "《题九头鸟》",
+            "《春日》"
+        ]
+    },
+    {
+        "name": "王璘",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "长沙人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数2首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "词学富赡。咸通中，与李群玉、方干等游。崔詹事廉问表荐于朝，先试之使廨",
+        "representativePoetry": [
+            "《春日偶题》",
+            "《言志》"
+        ]
+    },
+    {
+        "name": "崔庸",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "吴郡人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "唐末诗人",
+        "representativePoetry": [
+            "《题惠严寺》"
+        ]
+    },
+    {
+        "name": "胡玢",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "庐山隐士",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数3首",
+        "historicalEvaluation": "五代隐士诗人",
+        "lifeStory": "隐庐山，苦心于五言诗。李腾廉问江西，弓旌不至，人惜之",
+        "representativePoetry": [
+            "《庐山桑落洲》",
+            "《石楠树》"
+        ]
+    },
+    {
+        "name": "狄焕",
+        "dynasty": "五代",
+        "courtesyName": "子炎",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "梁县人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数3首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "狄仁杰之后。隐于南岳",
+        "representativePoetry": [
+            "《送人游邵州》",
+            "《题柳》"
+        ]
+    },
+    {
+        "name": "韩垂",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "金陵人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "唐末诗人",
+        "representativePoetry": [
+            "《题金山》"
+        ]
+    },
+    {
+        "name": "裴瑶",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "不详",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数3首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "生平事迹不详",
+        "representativePoetry": [
+            "《阖闾城怀古》",
+            "《闻砧》"
+        ]
+    },
+    {
+        "name": "郑准",
+        "dynasty": "五代",
+        "courtesyName": "不欺",
+        "birthAndDeath": "公元？-902年",
+        "placeOfOrigin": "莆田人",
+        "officialPosition": [
+            "节度推官"
+        ],
+        "numberOfArticlesAndPoems": "作品数5首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "乾宁进士。为荆南成汭推官。后与汭不合，为所害",
+        "representativePoetry": [
+            "《代寄边人》",
+            "《江南清明》"
+        ]
+    },
+    {
+        "name": "陈光",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "福州人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数3首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "唐末诗人",
+        "representativePoetry": [
+            "《题桃源僧》",
+            "《长安秋思》"
+        ]
+    },
+    {
+        "name": "赵牧",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "不详",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "唐末诗人",
+        "representativePoetry": [
+            "《对酒》"
+        ]
+    },
+    {
+        "name": "裴谐",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "桂州人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "裴说之弟。天祐三年登进士第。唐亡，隐居不出",
+        "representativePoetry": [
+            "《观修处士画桃花图歌》"
+        ]
+    },
+    {
+        "name": "刘赞",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元？-约935年",
+        "placeOfOrigin": "魏州人",
+        "officialPosition": [
+            "节度判官"
+        ],
+        "numberOfArticlesAndPoems": "作品数1首",
+        "historicalEvaluation": "五代官员、诗人",
+        "lifeStory": "唐末举进士。仕后唐，累官节度判官。后晋时，为契丹所虏，不屈而死",
+        "representativePoetry": [
+            "《赠罗隐》"
+        ]
+    },
+    {
+        "name": "熊皎",
+        "dynasty": "五代",
+        "courtesyName": "不详",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "南昌人",
+        "officialPosition": [
+            "无"
+        ],
+        "numberOfArticlesAndPoems": "作品数4首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "后唐清泰二年登进士第。后晋天福时，为延州刺史刘景岩从事。景岩徙邠州，皎亦随之。未几，为景岩所杀",
+        "representativePoetry": [
+            "《早梅》",
+            "《九华望庐山》"
+        ]
+    },
+    {
+        "name": "孙鲂",
+        "dynasty": "五代南唐",
+        "courtesyName": "伯鱼",
+        "birthAndDeath": "公元生卒年不详",
+        "placeOfOrigin": "南昌人",
+        "officialPosition": [
+            "宗正郎"
+        ],
+        "numberOfArticlesAndPoems": "作品数7首",
+        "historicalEvaluation": "五代诗人",
+        "lifeStory": "唐末郑谷避乱归宜春，鲂从之游，尽得其诗歌体法。后仕吴为宗正郎。与沈彬、李建勋友善",
+        "representativePoetry": [
+            "《杨柳枝词》",
+            "《题金山寺》"
+        ]
+    }
+]

@@ -16,6 +16,10 @@ import {
     Card,
     Header,
 } from 'react-native-elements';
+import { 
+    CELEBRITY_NAME_ACHIEVE_TANG, 
+    CELEBRITY_NAME_ACHIEVE_WU_DAI,
+} from '../../../constant/constants';
 
 interface Props {
     theme: any,
@@ -28,7 +32,6 @@ interface State {
     selectedDynasty: any,
     selectedPoet: any,
     dynasties: any,
-    poets: any,
     filteredPoets: any,
     groupedSections: any,
 }
@@ -41,155 +44,7 @@ class PoetList extends Component<Props, State>  {
             selectedDynasty: null,
             selectedPoet: null,
             dynasties: [
-                '唐朝', '宋朝', '元朝', '明朝', '清朝'
-            ],
-            poets: [
-                {
-                    "name": "王鉴",
-                    "dynasty": "唐朝",
-                    "courtesyName": "未知",
-                    "birthAndDeath": "公元生卒年不详",
-                    "placeOfOrigin": "洛阳（今河南洛阳）人",
-                    "officialPosition": ["无"],
-                    "numberOfArticlesAndPoems": "作品数1首",
-                    "historicalEvaluation": "唐代诗人",
-                    "lifeStory": "贞元十六年进士",
-                    "representativePoetry": ["《赋得玉水记方流》"]
-                },
-                {
-                    "name": "李白",
-                    "dynasty": "唐朝",
-                    "courtesyName": "太白",
-                    "birthAndDeath": "701年-762年",
-                    "placeOfOrigin": "陇西成纪（今甘肃天水）人",
-                    "officialPosition": ["翰林待诏"],
-                    "numberOfArticlesAndPoems": "作品数约1000首",
-                    "historicalEvaluation": "诗仙",
-                    "lifeStory": "唐代伟大的浪漫主义诗人",
-                    "representativePoetry": ["《将进酒》", "《静夜思》", "《蜀道难》"]
-                },
-                {
-                    "name": "杜甫",
-                    "dynasty": "唐朝",
-                    "courtesyName": "子美",
-                    "birthAndDeath": "712年-770年",
-                    "placeOfOrigin": "河南巩县（今河南巩义）人",
-                    "officialPosition": ["左拾遗"],
-                    "numberOfArticlesAndPoems": "作品数约1400首",
-                    "historicalEvaluation": "诗圣",
-                    "lifeStory": "唐代伟大的现实主义诗人",
-                    "representativePoetry": ["《春望》", "《登高》", "《三吏三别》"]
-                },
-                {
-                    "name": "白居易",
-                    "dynasty": "唐朝",
-                    "courtesyName": "乐天",
-                    "birthAndDeath": "772年-846年",
-                    "placeOfOrigin": "河南新郑（今河南新郑）人",
-                    "officialPosition": ["太子少傅"],
-                    "numberOfArticlesAndPoems": "作品数约2800首",
-                    "historicalEvaluation": "诗魔",
-                    "lifeStory": "唐代伟大的现实主义诗人",
-                    "representativePoetry": ["《长恨歌》", "《琵琶行》"]
-                },
-                // 更多唐朝诗人...
-                {
-                    "name": "苏轼",
-                    "dynasty": "宋朝",
-                    "courtesyName": "子瞻",
-                    "birthAndDeath": "1037年-1101年",
-                    "placeOfOrigin": "眉州眉山（今四川眉山）人",
-                    "officialPosition": ["礼部尚书", "杭州通判"],
-                    "numberOfArticlesAndPoems": "作品数约2700首",
-                    "historicalEvaluation": "唐宋八大家之一",
-                    "lifeStory": "北宋文学家、书画家",
-                    "representativePoetry": ["《水调歌头》", "《念奴娇·赤壁怀古》"]
-                },
-                {
-                    "name": "李清照",
-                    "dynasty": "宋朝",
-                    "courtesyName": "易安居士",
-                    "birthAndDeath": "1084年-1155年",
-                    "placeOfOrigin": "齐州济南（今山东济南）人",
-                    "officialPosition": ["无"],
-                    "numberOfArticlesAndPoems": "作品数约90首",
-                    "historicalEvaluation": "千古第一才女",
-                    "lifeStory": "宋代婉约派词人代表",
-                    "representativePoetry": ["《声声慢》", "《如梦令》"]
-                },
-                {
-                    "name": "辛弃疾",
-                    "dynasty": "宋朝",
-                    "courtesyName": "幼安",
-                    "birthAndDeath": "1140年-1207年",
-                    "placeOfOrigin": "山东东路济南府（今山东济南）人",
-                    "officialPosition": ["江西安抚使"],
-                    "numberOfArticlesAndPoems": "作品数约600首",
-                    "historicalEvaluation": "词中之龙",
-                    "lifeStory": "南宋豪放派词人",
-                    "representativePoetry": ["《青玉案·元夕》", "《破阵子》"]
-                },
-                {
-                    "name": "王安石",
-                    "dynasty": "宋朝",
-                    "courtesyName": "介甫",
-                    "birthAndDeath": "1021年-1086年",
-                    "placeOfOrigin": "临川（今江西抚州）人",
-                    "officialPosition": ["宰相"],
-                    "numberOfArticlesAndPoems": "作品数约1500首",
-                    "historicalEvaluation": "唐宋八大家之一",
-                    "lifeStory": "北宋政治家、文学家",
-                    "representativePoetry": ["《泊船瓜洲》", "《元日》"]
-                },
-                // 添加更多数据以测试显示限制...
-                {
-                    "name": "王维",
-                    "dynasty": "唐朝",
-                    "courtesyName": "摩诘",
-                    "birthAndDeath": "701年-761年",
-                    "placeOfOrigin": "河东蒲州（今山西运城）人",
-                    "officialPosition": ["尚书右丞"],
-                    "numberOfArticlesAndPoems": "作品数约400首",
-                    "historicalEvaluation": "诗佛",
-                    "lifeStory": "唐代山水田园诗派代表",
-                    "representativePoetry": ["《山居秋暝》", "《使至塞上》"]
-                },
-                {
-                    "name": "孟浩然",
-                    "dynasty": "唐朝",
-                    "courtesyName": "浩然",
-                    "birthAndDeath": "689年-740年",
-                    "placeOfOrigin": "襄州襄阳（今湖北襄阳）人",
-                    "officialPosition": ["无"],
-                    "numberOfArticlesAndPoems": "作品数约200首",
-                    "historicalEvaluation": "唐代山水田园诗人",
-                    "lifeStory": "与王维并称王孟",
-                    "representativePoetry": ["《春晓》", "《过故人庄》"]
-                },
-                {
-                    "name": "李商隐",
-                    "dynasty": "唐朝",
-                    "courtesyName": "义山",
-                    "birthAndDeath": "813年-858年",
-                    "placeOfOrigin": "河南荥阳（今河南郑州）人",
-                    "officialPosition": ["秘书省校书郎"],
-                    "numberOfArticlesAndPoems": "作品数约600首",
-                    "historicalEvaluation": "晚唐著名诗人",
-                    "lifeStory": "与杜牧合称小李杜",
-                    "representativePoetry": ["《锦瑟》", "《夜雨寄北》"]
-                },
-                {
-                    "name": "杜牧",
-                    "dynasty": "唐朝",
-                    "courtesyName": "牧之",
-                    "birthAndDeath": "803年-852年",
-                    "placeOfOrigin": "京兆万年（今陕西西安）人",
-                    "officialPosition": ["中书舍人"],
-                    "numberOfArticlesAndPoems": "作品数约500首",
-                    "historicalEvaluation": "晚唐杰出诗人",
-                    "lifeStory": "与李商隐并称小李杜",
-                    "representativePoetry": ["《清明》", "《山行》"]
-                }
+                '唐朝', '五代', '宋朝', '元朝', '明朝', '清朝'
             ],
             filteredPoets: [],
             groupedSections: [],
@@ -197,69 +52,92 @@ class PoetList extends Component<Props, State>  {
     }
 
     componentDidMount() {
-        this.groupPoetsByDynasty(this.state.poets);
+        this.groupPoetsByDynasty();
     }
 
     // 按朝代分组诗人数据
-    groupPoetsByDynasty = (poets:any) => {
-        const grouped:any = {};
-        poets.forEach((poet:any) => {
-            if (!grouped[poet.dynasty]) {
-                grouped[poet.dynasty] = [];
+    groupPoetsByDynasty = () => {
+        //根据search以及selectedDynasty过滤数据
+        let allPoets:any = [
+            {
+                title: "唐朝",
+                count: CELEBRITY_NAME_ACHIEVE_TANG.length,
+                data: CELEBRITY_NAME_ACHIEVE_TANG,
+            },
+            {
+                title: "五代",
+                count: CELEBRITY_NAME_ACHIEVE_WU_DAI.length,
+                data: CELEBRITY_NAME_ACHIEVE_WU_DAI,
             }
-            grouped[poet.dynasty].push(poet);
+        ];
+        if (this.state.selectedDynasty) {
+            if (this.state.selectedDynasty == '唐朝') {
+                allPoets = [
+                    {
+                        title: "唐朝",
+                        count: CELEBRITY_NAME_ACHIEVE_TANG.length,
+                        data: CELEBRITY_NAME_ACHIEVE_TANG,
+                    }
+                ]
+            } else if (this.state.selectedDynasty == '五代') {
+                allPoets = [
+                    {
+                        title: "五代",
+                        count: CELEBRITY_NAME_ACHIEVE_WU_DAI.length,
+                        data: CELEBRITY_NAME_ACHIEVE_WU_DAI,
+                    }
+                ]
+            } else if (this.state.selectedDynasty == '宋朝') {
+
+            } else if (this.state.selectedDynasty == '元朝') {
+
+            } else if (this.state.selectedDynasty == '明朝') {
+
+            } else if (this.state.selectedDynasty == '清朝') {
+
+            }
+        }
+
+        let filteredPoets: any = [];
+        allPoets.map((item:any,index:number)=>{
+            let poetInfo:any = item;
+            let dataTemp:any = []
+            item.data.map((subItem:any,subIndex:number)=>{
+                if (subItem.name.toLowerCase().includes(this.state.search.toLowerCase()) || subItem.courtesyName.toLowerCase().includes(this.state.search.toLowerCase())) {
+                    dataTemp.push(subItem)
+                }
+            })
+            filteredPoets.push({
+                ...poetInfo,
+                count: dataTemp.length,
+                data: this.state.selectedDynasty ?dataTemp : dataTemp.slice(0, 10),
+            })
+        })
+        this.setState({ 
+            groupedSections: filteredPoets 
         });
-
-        // 转换为SectionList需要的数据格式
-        const sections = Object.keys(grouped).map(dynasty => ({
-            title: dynasty,
-            data: grouped[dynasty]
-        }));
-
-        this.setState({ groupedSections: sections });
-        return sections;
     };
 
     updateSearch = (search:any) => {
-        this.setState({ search });
-        if (search) {
-            const filteredPoets = this.state.poets.filter((poet:any) =>
-                poet.name.toLowerCase().includes(search.toLowerCase()) ||
-                poet.dynasty.toLowerCase().includes(search.toLowerCase()) ||
-                poet.courtesyName.toLowerCase().includes(search.toLowerCase())
-            );
-            const groupedSections = this.groupPoetsByDynasty(filteredPoets);
-            this.setState({ groupedSections });
-        } else {
-            const groupedSections = this.groupPoetsByDynasty(this.state.poets);
-            this.setState({ groupedSections });
-        }
+        this.setState({ search },()=> {
+            this.groupPoetsByDynasty();
+        });
     };
 
     filterByDynasty = (dynasty:any) => {
-        if (this.state.selectedDynasty === dynasty) {
-            // 如果点击已选中的朝代，则取消筛选
+        if (this.state.selectedDynasty == dynasty) {
             this.setState({
-                selectedDynasty: null,
-                filteredPoets: this.state.poets
+                selectedDynasty: '',
+            },()=>{
+                this.groupPoetsByDynasty();
             });
         } else {
-            const filteredPoets = this.state.poets.filter((poet:any) =>
-                poet.dynasty === dynasty
-            );
             this.setState({
                 selectedDynasty: dynasty,
-                filteredPoets
+            },()=>{
+                this.groupPoetsByDynasty();
             });
         }
-    };
-
-    selectPoet = (poet:any) => {
-        this.setState({ selectedPoet: poet });
-    };
-
-    goBackToList = () => {
-        this.setState({ selectedPoet: null });
     };
 
     renderDynastyItem = ({ item }:any) => (
@@ -280,10 +158,9 @@ class PoetList extends Component<Props, State>  {
     );
 
     renderPoetItem = ({ item }:any) => (
-        <ListItem
-            bottomDivider
-            onPress={() => this.selectPoet(item)}
-        >
+        <ListItem bottomDivider onPress={() => {
+            this.props.navigation.navigate("PoetDetail", { poetData: item, })
+        }}>
             <Avatar
                 title={item.name.charAt(0)}
                 size="medium"
@@ -301,103 +178,24 @@ class PoetList extends Component<Props, State>  {
                     {item.placeOfOrigin} · {item.numberOfArticlesAndPoems}
                 </Text>
             </ListItem.Content>
-            <Icon name="chevron-right" type="font-awesome" />
+            <Icon name="chevron-right" type="material" size={20} color="#ccc" />
         </ListItem>
     );
 
-    renderPoetDetail = () => {
-        const { selectedPoet } = this.state;
-
-        if (!selectedPoet) return null;
-
-        return (
-            <ScrollView style={styles.detailContainer}>
-                <Card containerStyle={styles.detailCard}>
-                    <View style={styles.header}>
-                        <Avatar
-                            title={selectedPoet.name.charAt(0)}
-                            size="large"
-                            rounded
-                            containerStyle={styles.detailAvatar}
-                        />
-                        <View style={styles.headerText}>
-                            <Text style={styles.detailName}>{selectedPoet.name}</Text>
-                            <Text style={styles.detailDynasty}>{selectedPoet.dynasty}</Text>
-                        </View>
-                    </View>
-
-                    <Card.Divider style={styles.divider} />
-
-                    <View style={styles.infoSection}>
-                        <Text style={styles.sectionTitle}>基本信息</Text>
-                        <View style={styles.infoRow}>
-                            <Text style={styles.infoLabel}>字/号：</Text>
-                            <Text style={styles.infoValue}>{selectedPoet.courtesyName}</Text>
-                        </View>
-                        <View style={styles.infoRow}>
-                            <Text style={styles.infoLabel}>生卒：</Text>
-                            <Text style={styles.infoValue}>{selectedPoet.birthAndDeath}</Text>
-                        </View>
-                        <View style={styles.infoRow}>
-                            <Text style={styles.infoLabel}>籍贯：</Text>
-                            <Text style={styles.infoValue}>{selectedPoet.placeOfOrigin}</Text>
-                        </View>
-                        <View style={styles.infoRow}>
-                            <Text style={styles.infoLabel}>官职：</Text>
-                            <Text style={styles.infoValue}>
-                                {selectedPoet.officialPosition.join('、')}
-                            </Text>
-                        </View>
-                    </View>
-
-                    <Card.Divider style={styles.divider} />
-
-                    <View style={styles.infoSection}>
-                        <Text style={styles.sectionTitle}>生平评价</Text>
-                        <Text style={styles.historicalEvaluation}>
-                            {selectedPoet.historicalEvaluation}
-                        </Text>
-                        <Text style={styles.lifeStory}>
-                            {selectedPoet.lifeStory}
-                        </Text>
-                    </View>
-
-                    <Card.Divider style={styles.divider} />
-
-                    <View style={styles.infoSection}>
-                        <Text style={styles.sectionTitle}>代表作品</Text>
-                        {selectedPoet.representativePoetry.map((poem:any, index:number) => (
-                            <Text key={index} style={styles.poemItem}>
-                                • {poem}
-                            </Text>
-                        ))}
-                    </View>
-
-                    <TouchableOpacity
-                        style={styles.backButton}
-                        onPress={this.goBackToList}
-                    >
-                        <Text style={styles.backButtonText}>返回列表</Text>
-                    </TouchableOpacity>
-                </Card>
-            </ScrollView>
-        );
-    };
-
     // 渲染朝代标题
-    renderSectionHeader = ({ section: { title, data } }: any) => {
+    renderSectionHeader = ({ section: { title, count, data } }: any) => {
         return (
             <View style={styles.sectionHeader}>
                 <View style={styles.sectionTitleContainer}>
                     <Text style={styles.sectionTitle}>{title}</Text>
-                    <Text style={styles.sectionCount}>({data.length}人)</Text>
+                    <Text style={styles.sectionCount}>({count}人)</Text>
                 </View>
             </View>
         );
     };
 
     render() {
-        const { search, selectedPoet, dynasties, groupedSections = [] } = this.state;
+        const { search, dynasties, groupedSections = [] } = this.state;
 
         return (
             <View style={styles.container}>
@@ -532,87 +330,6 @@ const styles = StyleSheet.create({
         fontSize: 12,
         color: '#999',
         marginTop: 2,
-    },
-    detailContainer: {
-        flex: 1,
-        backgroundColor: '#f5f5f5',
-    },
-    detailCard: {
-        borderRadius: 15,
-        padding: 20,
-        margin: 10,
-    },
-    header: {
-        flexDirection: 'row',
-        alignItems: 'center',
-        marginBottom: 10,
-    },
-    detailAvatar: {
-        backgroundColor: '#007AFF',
-        marginRight: 15,
-    },
-    headerText: {
-        flex: 1,
-    },
-    detailName: {
-        fontSize: 24,
-        fontWeight: 'bold',
-        color: '#333',
-    },
-    detailDynasty: {
-        fontSize: 16,
-        color: '#666',
-        marginTop: 5,
-    },
-    divider: {
-        marginVertical: 15,
-    },
-    infoSection: {
-        marginBottom: 10,
-    },
-    infoRow: {
-        flexDirection: 'row',
-        marginBottom: 8,
-    },
-    infoLabel: {
-        fontSize: 14,
-        fontWeight: 'bold',
-        color: '#333',
-        width: 80,
-    },
-    infoValue: {
-        fontSize: 14,
-        color: '#666',
-        flex: 1,
-    },
-    historicalEvaluation: {
-        fontSize: 16,
-        fontWeight: 'bold',
-        color: '#007AFF',
-        marginBottom: 8,
-    },
-    lifeStory: {
-        fontSize: 14,
-        color: '#666',
-        lineHeight: 20,
-    },
-    poemItem: {
-        fontSize: 14,
-        color: '#333',
-        marginBottom: 5,
-        lineHeight: 20,
-    },
-    backButton: {
-        backgroundColor: '#007AFF',
-        padding: 15,
-        borderRadius: 10,
-        alignItems: 'center',
-        marginTop: 20,
-    },
-    backButtonText: {
-        color: '#fff',
-        fontSize: 16,
-        fontWeight: 'bold',
     },
     sectionList: {
         flex: 1,

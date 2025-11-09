@@ -10,6 +10,7 @@ import LyricPoetryList from '../poetry/LyricPoetryList';
 import PoetryDetail from '../poetry/PoetryDetail';
 import SearchPoetryList from '../poetry/SearchPoetryList';
 import PoetList from '../poetry/PoetList';
+import PoetDetail from '../poetry/PoetDetail';
 
 const routes = [
     {
@@ -78,6 +79,13 @@ const routes = [
     {
         name: 'PoetList',
         component: PoetList,
+        options: {
+            headerShown: false,
+        }
+    },
+    {
+        name: 'PoetDetail',
+        component: PoetDetail,
         options: {
             headerShown: false,
         }
