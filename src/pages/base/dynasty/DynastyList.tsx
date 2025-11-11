@@ -173,7 +173,7 @@ class DynastyList extends React.Component<Props, State> {
                     content={
                         <ListItem.Content>
                             <View style={styles.emperorHeader}>
-                                <Text onPress={() => { this.goToBaiKe(emperor.name) }} style={[styles.emperorName]}>
+                                <Text onPress={() => { this.goToBaiKe(emperor.name, emperor.personal_name) }} style={[styles.emperorName]}>
                                     <Text style={{ color: '#3f7cd4' }}>{emperor.name} </Text>
                                     <Text style={{fontSize:14}}>{emperor.personal_name}</Text>
                                 </Text>
@@ -219,8 +219,8 @@ class DynastyList extends React.Component<Props, State> {
     };
 
     // 跳转到百度百科
-    goToBaiKe = (content: any) => {
-        CommonService.goToBaiKe(content)
+    goToBaiKe = (content: any, subContent?: any) => {
+        CommonService.goToBaiKe(content, subContent)
     };
 
     render() {

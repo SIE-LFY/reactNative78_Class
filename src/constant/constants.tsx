@@ -130,6 +130,10 @@ export const DYNASTIES_MAJOR_EVENTS: any = require('../data/DynastiesAndMajorEve
 // 词牌名列表
 export const CI_PAI_LIST: any = require('../data/CiPaiList.json');
 
+// 西周诗人
+export const CELEBRITY_NAME_ACHIEVE_XI_ZHOU: any = require('../data/poets/CelebrityNameAndAchievementXiZhou.json');
+// 东周诗人
+export const CELEBRITY_NAME_ACHIEVE_DONG_ZHOU: any = require('../data/poets/CelebrityNameAndAchievementDongZhou.json');
 // 唐朝诗人
 export const CELEBRITY_NAME_ACHIEVE_TANG: any = require('../data/poets/CelebrityNameAndAchievementTang.json');
 // 五代十国诗人
