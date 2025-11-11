@@ -17,6 +17,8 @@ import {
     Header,
 } from 'react-native-elements';
 import { 
+    CELEBRITY_NAME_ACHIEVE_XI_ZHOU,
+    CELEBRITY_NAME_ACHIEVE_DONG_ZHOU,
     CELEBRITY_NAME_ACHIEVE_TANG, 
     CELEBRITY_NAME_ACHIEVE_WU_DAI,
 } from '../../../constant/constants';
@@ -59,6 +61,16 @@ class PoetList extends Component<Props, State>  {
     groupPoetsByDynasty = () => {
         //根据search以及selectedDynasty过滤数据
         let allPoets:any = [
+            {
+                title: "西周",
+                count: CELEBRITY_NAME_ACHIEVE_XI_ZHOU.length,
+                data: CELEBRITY_NAME_ACHIEVE_XI_ZHOU,
+            },
+            {
+                title: "东周",
+                count: CELEBRITY_NAME_ACHIEVE_DONG_ZHOU.length,
+                data: CELEBRITY_NAME_ACHIEVE_DONG_ZHOU,
+            },
             {
                 title: "唐朝",
                 count: CELEBRITY_NAME_ACHIEVE_TANG.length,

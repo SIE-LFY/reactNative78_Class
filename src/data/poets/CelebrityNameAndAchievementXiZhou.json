@@ -1,0 +1,415 @@
+[
+    {
+        "name": "周公旦",
+        "dynasty": "西周",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前1100年-？",
+        "placeOfOrigin": "周原（今陕西岐山）",
+        "officialPosition": [
+            "太师",
+            "摄政王"
+        ],
+        "numberOfArticlesAndPoems": "多篇文献",
+        "historicalEvaluation": "西周初期杰出的政治家、思想家，被尊为儒学奠基人之一，对《诗经》的整理和礼乐制度的建立有重要贡献。",
+        "lifeStory": "周文王第四子，周武王之弟。辅佐武王灭商，武王死后摄政，平定三监之乱，制礼作乐，建立西周典章制度。",
+        "representativePoetry": [
+            "《鸱鸮》",
+            "《七月》"
+        ]
+    },
+    {
+        "name": "尹吉甫",
+        "dynasty": "西周",
+        "courtesyName": "吉父",
+        "birthAndDeath": "周宣王时期",
+        "placeOfOrigin": "房陵（今湖北房县）",
+        "officialPosition": [
+            "太师",
+            "内史"
+        ],
+        "numberOfArticlesAndPoems": "多篇",
+        "historicalEvaluation": "西周著名政治家、军事家、文学家，被认为是《诗经》中部分作品的作者。",
+        "lifeStory": "周宣王重臣，曾率军北伐猃狁，南征荆蛮。文武双全，擅长诗歌创作，对《诗经》的编纂有重要贡献。",
+        "representativePoetry": [
+            "《崧高》",
+            "《烝民》",
+            "《韩奕》",
+            "《江汉》"
+        ]
+    },
+    {
+        "name": "召穆公",
+        "dynasty": "西周",
+        "courtesyName": "虎",
+        "birthAndDeath": "周厉王-周宣王时期",
+        "placeOfOrigin": "召地（今陕西岐山）",
+        "officialPosition": [
+            "卿士"
+        ],
+        "numberOfArticlesAndPoems": "多篇",
+        "historicalEvaluation": "西周著名政治家，《诗经》中部分作品的作者。",
+        "lifeStory": "召公奭后代，周厉王时因直谏闻名。'防民之口，甚于防川'即出自其谏言。辅佐周宣王实现中兴。",
+        "representativePoetry": [
+            "《民劳》",
+            "《荡》"
+        ]
+    },
+    {
+        "name": "卫武公",
+        "dynasty": "西周",
+        "courtesyName": "和",
+        "birthAndDeath": "约公元前850年-前758年",
+        "placeOfOrigin": "卫国（今河南淇县）",
+        "officialPosition": [
+            "卫国国君"
+        ],
+        "numberOfArticlesAndPoems": "多篇",
+        "historicalEvaluation": "西周晚期贤明君主，文武双全，擅长诗歌创作。",
+        "lifeStory": "卫国第11代国君，在位期间修康叔之政，百姓和集。周幽王时勤王有功，升为公爵。95岁高龄仍勤于政事，善于纳谏。",
+        "representativePoetry": [
+            "《抑》",
+            "《宾之初筵》"
+        ]
+    },
+    {
+        "name": "许穆夫人",
+        "dynasty": "西周",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前690年-前610年",
+        "placeOfOrigin": "卫国（今河南淇县）",
+        "officialPosition": [
+            "许国国君夫人"
+        ],
+        "numberOfArticlesAndPoems": "3首",
+        "historicalEvaluation": "中国文学史上第一位女诗人，世界文学史上最早的女诗人之一。",
+        "lifeStory": "卫国公子顽之女，嫁于许穆公。狄人攻卫时，她奔走求救，并创作诗歌表达忧国之情。",
+        "representativePoetry": [
+            "《载驰》",
+            "《竹竿》",
+            "《泉水》"
+        ]
+    },
+    {
+        "name": "伯夷",
+        "dynasty": "西周初年",
+        "courtesyName": "无",
+        "birthAndDeath": "商末周初",
+        "placeOfOrigin": "孤竹国（今河北卢龙）",
+        "officialPosition": [
+            "孤竹国公子"
+        ],
+        "numberOfArticlesAndPoems": "1首",
+        "historicalEvaluation": "古代著名贤士，其创作的《采薇歌》影响深远。",
+        "lifeStory": "孤竹国君长子，因让位而逃至周。反对武王伐纣，商亡后不食周粟，饿死于首阳山。",
+        "representativePoetry": [
+            "《采薇歌》"
+        ]
+    },
+    {
+        "name": "史佚",
+        "dynasty": "西周初年",
+        "courtesyName": "无",
+        "birthAndDeath": "周武王时期",
+        "placeOfOrigin": "无确切记载",
+        "officialPosition": [
+            "太史"
+        ],
+        "numberOfArticlesAndPoems": "多篇文献",
+        "historicalEvaluation": "西周初年著名史官，早期文献的重要整理者和创作者。",
+        "lifeStory": "周武王时任太史，负责记录历史、编纂文献，对西周早期文献的形成有重要贡献。",
+        "representativePoetry": [
+            "《史佚之志》"
+        ]
+    },
+    {
+        "name": "芮良夫",
+        "dynasty": "西周",
+        "courtesyName": "无",
+        "birthAndDeath": "周厉王时期",
+        "placeOfOrigin": "芮国（今陕西大荔）",
+        "officialPosition": [
+            "大夫"
+        ],
+        "numberOfArticlesAndPoems": "多篇",
+        "historicalEvaluation": "西周著名谏臣，政治诗人",
+        "lifeStory": "周厉王时任大夫，以直谏闻名。曾作《桑柔》诗讽刺时政，预言周朝将衰。反对厉王专利政策， warning of the dangers of monopolizing profits.",
+        "representativePoetry": [
+            "《桑柔》"
+        ]
+    },
+    {
+        "name": "凡伯",
+        "dynasty": "西周",
+        "courtesyName": "无",
+        "birthAndDeath": "周厉王时期",
+        "placeOfOrigin": "凡国（今河南辉县）",
+        "officialPosition": [
+            "卿士"
+        ],
+        "numberOfArticlesAndPoems": "多篇",
+        "historicalEvaluation": "西周政治家、诗人",
+        "lifeStory": "周厉王时卿士，与芮良夫同时期。以诗讽谏，反对暴政，关心民生疾苦。",
+        "representativePoetry": [
+            "《板》"
+        ]
+    },
+    {
+        "name": "家父",
+        "dynasty": "西周",
+        "courtesyName": "无",
+        "birthAndDeath": "周幽王时期",
+        "placeOfOrigin": "无确切记载",
+        "officialPosition": [
+            "大夫"
+        ],
+        "numberOfArticlesAndPoems": "1首",
+        "historicalEvaluation": "西周晚期诗人",
+        "lifeStory": "周幽王时大夫，作诗讽刺幽王昏庸，预言西周将亡。其诗直抒胸臆，言辞激烈。",
+        "representativePoetry": [
+            "《节南山》"
+        ]
+    },
+    {
+        "name": "寺人孟子",
+        "dynasty": "西周",
+        "courtesyName": "无",
+        "birthAndDeath": "周幽王时期",
+        "placeOfOrigin": "无确切记载",
+        "officialPosition": [
+            "宦官"
+        ],
+        "numberOfArticlesAndPoems": "1首",
+        "historicalEvaluation": "西周宦官诗人",
+        "lifeStory": "周幽王时宦官，因遭谗言而受刑。作诗抒发愤懑之情，是中国历史上最早的宦官诗人。",
+        "representativePoetry": [
+            "《巷伯》"
+        ]
+    },
+    {
+        "name": "周文王",
+        "dynasty": "西周",
+        "courtesyName": "无",
+        "birthAndDeath": "公元前1152年-前1056年",
+        "placeOfOrigin": "周原（今陕西岐山）",
+        "officialPosition": [
+            "西伯",
+            "周国君主"
+        ],
+        "numberOfArticlesAndPoems": "多篇",
+        "historicalEvaluation": "周朝奠基者，政治家和思想家",
+        "lifeStory": "商朝末年周族首领，被商纣王囚于羑里而演《周易》。其治国言论和诗歌创作对西周文化有深远影响。",
+        "representativePoetry": [
+            "《文王》",
+            "《大明》"
+        ]
+    },
+    {
+        "name": "周武王",
+        "dynasty": "西周",
+        "courtesyName": "发",
+        "birthAndDeath": "约公元前1087年-前1043年",
+        "placeOfOrigin": "周原（今陕西岐山）",
+        "officialPosition": [
+            "周朝开国君主"
+        ],
+        "numberOfArticlesAndPoems": "多篇",
+        "historicalEvaluation": "周朝建立者，军事家、政治家",
+        "lifeStory": "周文王次子，继承父志，联合诸侯灭商，建立周朝。其誓词和诗歌体现了早期政治文学的特点。",
+        "representativePoetry": [
+            "《武》",
+            "《赉》"
+        ]
+    },
+    {
+        "name": "周成王",
+        "dynasty": "西周",
+        "courtesyName": "诵",
+        "birthAndDeath": "约公元前1055年-前1021年",
+        "placeOfOrigin": "镐京（今陕西西安）",
+        "officialPosition": [
+            "周朝君主"
+        ],
+        "numberOfArticlesAndPoems": "多篇",
+        "historicalEvaluation": "西周第二代君主",
+        "lifeStory": "周武王之子，继位时年幼，由周公旦摄政。亲政后继续推行分封制，巩固周朝统治。",
+        "representativePoetry": [
+            "《昊天有成命》"
+        ]
+    },
+    {
+        "name": "周康王",
+        "dynasty": "西周",
+        "courtesyName": "钊",
+        "birthAndDeath": "约公元前1020年-前996年",
+        "placeOfOrigin": "镐京（今陕西西安）",
+        "officialPosition": [
+            "周朝君主"
+        ],
+        "numberOfArticlesAndPoems": "多篇",
+        "historicalEvaluation": "西周第三代君主",
+        "lifeStory": "周成王之子，在位期间国力强盛，史称'成康之治'。其诗歌多用于祭祀和颂功。",
+        "representativePoetry": [
+            "《康王之诰》"
+        ]
+    },
+    {
+        "name": "周穆王",
+        "dynasty": "西周",
+        "courtesyName": "满",
+        "birthAndDeath": "约公元前976年-前922年",
+        "placeOfOrigin": "镐京（今陕西西安）",
+        "officialPosition": [
+            "周朝君主"
+        ],
+        "numberOfArticlesAndPoems": "多篇",
+        "historicalEvaluation": "西周第五代君主，传奇色彩浓厚",
+        "lifeStory": "周昭王之子，在位55年。传说曾西巡至昆仑山会见西王母，其事迹被后人神化。在位期间四处征伐，国力开始衰退。",
+        "representativePoetry": [
+            "《穆天子传》中的诗歌"
+        ]
+    },
+    {
+        "name": "祭公谋父",
+        "dynasty": "西周",
+        "courtesyName": "无",
+        "birthAndDeath": "周穆王时期",
+        "placeOfOrigin": "祭国（今河南郑州）",
+        "officialPosition": [
+            "卿士"
+        ],
+        "numberOfArticlesAndPoems": "多篇",
+        "historicalEvaluation": "西周政治家、思想家",
+        "lifeStory": "周穆王时重臣，反对穆王征伐犬戎，提出'耀德不观兵'的政治主张。其言论被收录在《国语》中。",
+        "representativePoetry": [
+            "《祈招》诗"
+        ]
+    },
+    {
+        "name": "周宣王",
+        "dynasty": "西周",
+        "courtesyName": "静",
+        "birthAndDeath": "？-前782年",
+        "placeOfOrigin": "镐京（今陕西西安）",
+        "officialPosition": [
+            "周朝君主"
+        ],
+        "numberOfArticlesAndPoems": "多篇",
+        "historicalEvaluation": "西周第十一代君主，实现'宣王中兴'",
+        "lifeStory": "周厉王之子，在位期间任用贤臣，北伐猃狁，南征荆蛮，一度复兴周室。晚年对外用兵屡败，国势转衰。",
+        "representativePoetry": [
+            "《云汉》",
+            "《崧高》"
+        ]
+    },
+    {
+        "name": "仲山甫",
+        "dynasty": "西周",
+        "courtesyName": "无",
+        "birthAndDeath": "周宣王时期",
+        "placeOfOrigin": "樊国（今陕西长安）",
+        "officialPosition": [
+            "卿士"
+        ],
+        "numberOfArticlesAndPoems": "多篇",
+        "historicalEvaluation": "西周著名政治家",
+        "lifeStory": "周宣王时重臣，辅佐宣王实现中兴。为人刚正不阿，善于治国理政，深受宣王信任。",
+        "representativePoetry": [
+            "《烝民》"
+        ]
+    },
+    {
+        "name": "张仲",
+        "dynasty": "西周",
+        "courtesyName": "无",
+        "birthAndDeath": "周宣王时期",
+        "placeOfOrigin": "无确切记载",
+        "officialPosition": [
+            "卿士"
+        ],
+        "numberOfArticlesAndPoems": "无确切记载",
+        "historicalEvaluation": "西周贤臣",
+        "lifeStory": "周宣王时贤臣，与尹吉甫等人共同辅佐宣王。以孝友闻名，是古代孝道的典范。",
+        "representativePoetry": [
+            "《六月》"
+        ]
+    },
+    {
+        "name": "南仲",
+        "dynasty": "西周",
+        "courtesyName": "无",
+        "birthAndDeath": "周宣王时期",
+        "placeOfOrigin": "无确切记载",
+        "officialPosition": [
+            "大将"
+        ],
+        "numberOfArticlesAndPoems": "无确切记载",
+        "historicalEvaluation": "西周军事家",
+        "lifeStory": "周宣王时大将，曾率军北伐猃狁，取得重大胜利。其事迹在《诗经》中有所记载。",
+        "representativePoetry": [
+            "《出车》"
+        ]
+    },
+    {
+        "name": "方叔",
+        "dynasty": "西周",
+        "courtesyName": "无",
+        "birthAndDeath": "周宣王时期",
+        "placeOfOrigin": "无确切记载",
+        "officialPosition": [
+            "大将"
+        ],
+        "numberOfArticlesAndPoems": "无确切记载",
+        "historicalEvaluation": "西周军事家",
+        "lifeStory": "周宣王时大将，曾率兵车三千辆南征荆蛮，大获全胜，重振周室声威。",
+        "representativePoetry": [
+            "《采芑》"
+        ]
+    },
+    {
+        "name": "召伯虎",
+        "dynasty": "西周",
+        "courtesyName": "无",
+        "birthAndDeath": "周宣王时期",
+        "placeOfOrigin": "召地（今陕西岐山）",
+        "officialPosition": [
+            "卿士"
+        ],
+        "numberOfArticlesAndPoems": "多篇",
+        "historicalEvaluation": "西周政治家",
+        "lifeStory": "召穆公之子，继承父业辅佐周宣王。曾奉命平定淮夷，治理南方。",
+        "representativePoetry": [
+            "《江汉》"
+        ]
+    },
+    {
+        "name": "邵公",
+        "dynasty": "西周",
+        "courtesyName": "虎",
+        "birthAndDeath": "周厉王时期",
+        "placeOfOrigin": "召地（今陕西岐山）",
+        "officialPosition": [
+            "卿士"
+        ],
+        "numberOfArticlesAndPoems": "多篇",
+        "historicalEvaluation": "西周贤臣，以直谏闻名",
+        "lifeStory": "召公奭后代，周厉王时卿士。反对厉王暴政，提出'防民之口，甚于防川'的著名谏言。在厉王被逐后，与周公共同执政。",
+        "representativePoetry": [
+            "《民劳》",
+            "《荡》"
+        ]
+    },
+    {
+        "name": "周昭王",
+        "dynasty": "西周",
+        "courtesyName": "瑕",
+        "birthAndDeath": "？-前977年",
+        "placeOfOrigin": "镐京（今陕西西安）",
+        "officialPosition": [
+            "周朝君主"
+        ],
+        "numberOfArticlesAndPoems": "无确切记载",
+        "historicalEvaluation": "西周第四代君主，南征溺亡",
+        "lifeStory": "周康王之子，在位期间多次南征荆楚。传说在南征渡汉水时，因当地人献上用胶粘合的船只，船至中流解体而溺亡，周朝国力开始衰退。",
+        "representativePoetry": []
+    }
+]

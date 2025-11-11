@@ -1,0 +1,812 @@
+[
+    {
+        "name": "老子",
+        "dynasty": "东周春秋时期",
+        "courtesyName": "聃",
+        "birthAndDeath": "约公元前571年-前471年",
+        "placeOfOrigin": "楚国苦县（今河南鹿邑）",
+        "officialPosition": [
+            "周朝守藏室史"
+        ],
+        "numberOfArticlesAndPoems": "《道德经》81章",
+        "historicalEvaluation": "道家学派创始人，古代伟大哲学家、思想家",
+        "lifeStory": "曾任周朝守藏室史，通晓古今之变。晚年见周朝衰微，西出函谷关，应关令尹喜之请，著《道德经》五千言。其思想主张道法自然、无为而治，对中国哲学发展影响深远。",
+        "representativePoetry": [
+            "《道德经》"
+        ]
+    },
+    {
+        "name": "孔子",
+        "dynasty": "东周春秋时期",
+        "courtesyName": "仲尼",
+        "birthAndDeath": "公元前551年-前479年",
+        "placeOfOrigin": "鲁国陬邑（今山东曲阜）",
+        "officialPosition": [
+            "鲁国大司寇",
+            "摄相事"
+        ],
+        "numberOfArticlesAndPoems": "整理《诗经》等经典",
+        "historicalEvaluation": "儒家学派创始人，伟大思想家、教育家",
+        "lifeStory": "曾仕鲁国，后周游列国宣扬仁政思想。晚年返鲁，整理《诗》《书》等古籍，授徒讲学。其思想核心为'仁'与'礼'，被后世尊为'至圣先师'。",
+        "representativePoetry": [
+            "《去鲁歌》",
+            "《龟山操》"
+        ]
+    },
+    {
+        "name": "墨子",
+        "dynasty": "东周春秋战国之际",
+        "courtesyName": "翟",
+        "birthAndDeath": "约公元前468年-前376年",
+        "placeOfOrigin": "宋国（一说鲁国）",
+        "officialPosition": [
+            "墨家学派创始人"
+        ],
+        "numberOfArticlesAndPoems": "《墨子》53篇",
+        "historicalEvaluation": "墨家学派创始人，著名思想家",
+        "lifeStory": "出身平民，创立墨家学派，主张兼爱、非攻、尚贤、节用。曾率弟子阻止楚国攻宋。其学说在战国时期与儒家并称'显学'。",
+        "representativePoetry": [
+            "《墨子》中的韵文篇章"
+        ]
+    },
+    {
+        "name": "庄子",
+        "dynasty": "东周战国时期",
+        "courtesyName": "周",
+        "birthAndDeath": "约公元前369年-前286年",
+        "placeOfOrigin": "宋国蒙（今河南商丘）",
+        "officialPosition": [
+            "漆园吏"
+        ],
+        "numberOfArticlesAndPoems": "《庄子》33篇",
+        "historicalEvaluation": "道家学派代表人物，杰出文学家、哲学家",
+        "lifeStory": "曾任漆园吏，后辞官隐居。拒绝楚威王相聘，甘愿'曳尾于涂中'。其文章汪洋恣肆，想象奇特，善用寓言，文学成就极高。",
+        "representativePoetry": [
+            "《庄子》中的韵文段落"
+        ]
+    },
+    {
+        "name": "屈原",
+        "dynasty": "东周战国时期",
+        "courtesyName": "原",
+        "birthAndDeath": "约公元前340年-前278年",
+        "placeOfOrigin": "楚国丹阳（今湖北秭归）",
+        "officialPosition": [
+            "左徒",
+            "三闾大夫"
+        ],
+        "numberOfArticlesAndPoems": "25篇",
+        "historicalEvaluation": "中国文学史上第一位伟大诗人，楚辞体开创者",
+        "lifeStory": "楚国贵族，曾任左徒、三闾大夫。主张变法强国，遭贵族排挤诽谤，被流放江南。秦破郢都后，投汨罗江殉国。",
+        "representativePoetry": [
+            "《离骚》",
+            "《九歌》",
+            "《天问》",
+            "《九章》"
+        ]
+    },
+    {
+        "name": "宋玉",
+        "dynasty": "东周战国时期",
+        "courtesyName": "子渊",
+        "birthAndDeath": "约公元前298年-前222年",
+        "placeOfOrigin": "楚国鄢城（今湖北宜城）",
+        "officialPosition": [
+            "大夫"
+        ],
+        "numberOfArticlesAndPoems": "16篇",
+        "historicalEvaluation": "屈原之后最杰出的楚辞作家",
+        "lifeStory": "屈原弟子，曾任楚顷襄王大夫。才高性傲，不为世容，晚年落魄。其赋承屈原文风而有所发展。",
+        "representativePoetry": [
+            "《九辩》",
+            "《风赋》",
+            "《高唐赋》"
+        ]
+    },
+    {
+        "name": "荀子",
+        "dynasty": "东周战国时期",
+        "courtesyName": "况",
+        "birthAndDeath": "约公元前313年-前238年",
+        "placeOfOrigin": "赵国猗氏（今山西临猗）",
+        "officialPosition": [
+            "稷下学宫祭酒",
+            "兰陵令"
+        ],
+        "numberOfArticlesAndPoems": "《荀子》32篇",
+        "historicalEvaluation": "儒家集大成者，唯物主义思想家",
+        "lifeStory": "曾游学稷下，三为祭酒。后任楚兰陵令，著书立说，教授弟子韩非、李斯。其学说综合儒道法，主张性恶论。",
+        "representativePoetry": [
+            "《成相篇》",
+            "《赋篇》"
+        ]
+    },
+    {
+        "name": "韩非",
+        "dynasty": "东周战国时期",
+        "courtesyName": "非",
+        "birthAndDeath": "约公元前280年-前233年",
+        "placeOfOrigin": "韩国新郑（今河南新郑）",
+        "officialPosition": [
+            "韩国公子"
+        ],
+        "numberOfArticlesAndPoems": "《韩非子》55篇",
+        "historicalEvaluation": "法家思想集大成者",
+        "lifeStory": "韩国贵族，与李斯同师荀子。屡谏韩王不用，著《孤愤》《五蠹》等篇。后被秦王嬴政赏识，出使秦国，遭李斯陷害而死。",
+        "representativePoetry": [
+            "《韩非子》中的韵文"
+        ]
+    },
+    {
+        "name": "孟子",
+        "dynasty": "东周战国时期",
+        "courtesyName": "轲",
+        "birthAndDeath": "约公元前372年-前289年",
+        "placeOfOrigin": "邹国（今山东邹城）",
+        "officialPosition": [
+            "齐国客卿"
+        ],
+        "numberOfArticlesAndPoems": "《孟子》7篇",
+        "historicalEvaluation": "儒家亚圣，伟大思想家",
+        "lifeStory": "受业于子思门人，游说齐、梁等国，宣扬仁政学说。晚年退居讲学，与弟子著《孟子》。主张性善论，提出民贵君轻思想。",
+        "representativePoetry": [
+            "《孟子》中的韵文段落"
+        ]
+    },
+    {
+        "name": "列子",
+        "dynasty": "东周战国时期",
+        "courtesyName": "御寇",
+        "birthAndDeath": "约公元前450年-前375年",
+        "placeOfOrigin": "郑国圃田（今河南郑州）",
+        "officialPosition": [
+            "隐士"
+        ],
+        "numberOfArticlesAndPoems": "《列子》8篇",
+        "historicalEvaluation": "道家代表人物，著名思想家",
+        "lifeStory": "隐居郑国四十年，不求名利，潜心修道。其学说主张贵虚、齐物，继承老子思想而有所发展。",
+        "representativePoetry": [
+            "《列子》中的寓言韵文"
+        ]
+    },
+    {
+        "name": "孙子",
+        "dynasty": "东周春秋时期",
+        "courtesyName": "武",
+        "birthAndDeath": "约公元前545年-前470年",
+        "placeOfOrigin": "齐国乐安（今山东广饶）",
+        "officialPosition": [
+            "吴国将军"
+        ],
+        "numberOfArticlesAndPoems": "《孙子兵法》13篇",
+        "historicalEvaluation": "兵家至圣，军事理论家",
+        "lifeStory": "因齐国内乱奔吴，以兵法见吴王阖闾，任将军。助吴破楚，威震诸侯。其军事思想影响深远。",
+        "representativePoetry": [
+            "《孙子兵法》中的韵文段落"
+        ]
+    },
+    {
+        "name": "孙膑",
+        "dynasty": "东周战国时期",
+        "courtesyName": "伯灵",
+        "birthAndDeath": "约公元前380年-前316年",
+        "placeOfOrigin": "齐国阿鄄（今山东阳谷）",
+        "officialPosition": [
+            "齐国军师"
+        ],
+        "numberOfArticlesAndPoems": "《孙膑兵法》",
+        "historicalEvaluation": "著名军事家，孙武后裔",
+        "lifeStory": "与庞涓同师鬼谷子，遭庞涓陷害受膑刑。后任齐威王军师，桂陵、马陵之战大败魏军，著《孙膑兵法》。",
+        "representativePoetry": [
+            "《孙膑兵法》中的韵文"
+        ]
+    },
+    {
+        "name": "鬼谷子",
+        "dynasty": "东周战国时期",
+        "courtesyName": "王诩",
+        "birthAndDeath": "约公元前400年-前320年",
+        "placeOfOrigin": "卫国朝歌（今河南淇县）",
+        "officialPosition": [
+            "隐士"
+        ],
+        "numberOfArticlesAndPoems": "《鬼谷子》14篇",
+        "historicalEvaluation": "纵横家鼻祖，神秘思想家",
+        "lifeStory": "隐居鬼谷，教授苏秦、张仪、孙膑、庞涓等弟子。精通纵横捭阖之术，其学说涉及政治、军事、外交等领域。",
+        "representativePoetry": [
+            "《鬼谷子》中的韵文"
+        ]
+    },
+    {
+        "name": "苏秦",
+        "dynasty": "东周战国时期",
+        "courtesyName": "季子",
+        "birthAndDeath": "？-前284年",
+        "placeOfOrigin": "洛阳（今河南洛阳）",
+        "officialPosition": [
+            "六国宰相"
+        ],
+        "numberOfArticlesAndPoems": "《苏子》31篇",
+        "historicalEvaluation": "纵横家代表人物",
+        "lifeStory": "师从鬼谷子，游说六国合纵抗秦，佩六国相印。后合纵瓦解，在齐遇刺身亡。",
+        "representativePoetry": [
+            "《苏子》中的说辞韵文"
+        ]
+    },
+    {
+        "name": "张仪",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "？-前309年",
+        "placeOfOrigin": "魏国安邑（今山西万荣）",
+        "officialPosition": [
+            "秦国宰相"
+        ],
+        "numberOfArticlesAndPoems": "《张子》10篇",
+        "historicalEvaluation": "纵横家代表人物",
+        "lifeStory": "师从鬼谷子，任秦惠文王相，推行连横策略，破苏秦合纵。其辩才无碍，游说各国事秦。",
+        "representativePoetry": [
+            "《张子》中的说辞韵文"
+        ]
+    },
+    {
+        "name": "吕不韦",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "？-前235年",
+        "placeOfOrigin": "卫国濮阳（今河南濮阳）",
+        "officialPosition": [
+            "秦国相国"
+        ],
+        "numberOfArticlesAndPoems": "《吕氏春秋》26卷",
+        "historicalEvaluation": "政治家、思想家",
+        "lifeStory": "原为商人，助秦公子异人即位为庄襄王，任相国。招揽门客编撰《吕氏春秋》，集百家之长。后因嫪毐事牵连被贬自杀。",
+        "representativePoetry": [
+            "《吕氏春秋》中的韵文"
+        ]
+    },
+    {
+        "name": "景差",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前290年-前223年",
+        "placeOfOrigin": "楚国",
+        "officialPosition": [
+            "楚国大夫"
+        ],
+        "numberOfArticlesAndPoems": "作品多已散佚",
+        "historicalEvaluation": "楚国辞赋家，与宋玉同时",
+        "lifeStory": "楚国贵族，擅长辞赋创作，与宋玉、唐勒等并称。其作品多描写楚国宫廷生活与自然景物，风格婉约清丽。",
+        "representativePoetry": [
+            "《大招》"
+        ]
+    },
+    {
+        "name": "唐勒",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前280年-前220年",
+        "placeOfOrigin": "楚国",
+        "officialPosition": [
+            "楚国大夫"
+        ],
+        "numberOfArticlesAndPoems": "作品多已散佚",
+        "historicalEvaluation": "楚国辞赋家",
+        "lifeStory": "与宋玉、景差同时，以辞赋见称。曾任职于楚顷襄王朝廷，其作品多描写宫廷生活与游猎场景。",
+        "representativePoetry": [
+            "《唐勒赋》残篇"
+        ]
+    },
+    {
+        "name": "鹖冠子",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前300年-前220年",
+        "placeOfOrigin": "楚国",
+        "officialPosition": [
+            "隐士"
+        ],
+        "numberOfArticlesAndPoems": "《鹖冠子》3卷",
+        "historicalEvaluation": "道家思想家",
+        "lifeStory": "隐居深山，以鹖羽为冠，故号鹖冠子。其学说融合道家、兵家思想，庞煖曾师事之。",
+        "representativePoetry": [
+            "《鹖冠子》中的韵文"
+        ]
+    },
+    {
+        "name": "公孙龙",
+        "dynasty": "东周战国时期",
+        "courtesyName": "子秉",
+        "birthAndDeath": "约公元前320年-前250年",
+        "placeOfOrigin": "赵国",
+        "officialPosition": [
+            "名家代表人物"
+        ],
+        "numberOfArticlesAndPoems": "《公孙龙子》14篇",
+        "historicalEvaluation": "名家代表人物，逻辑学家",
+        "lifeStory": "曾任赵国平原君门客，以'白马非马'、'离坚白'等辩题闻名。其学说注重概念分析，对古代逻辑学有重要贡献。",
+        "representativePoetry": [
+            "《公孙龙子》中的论辩韵文"
+        ]
+    },
+    {
+        "name": "惠施",
+        "dynasty": "东周战国时期",
+        "courtesyName": "施",
+        "birthAndDeath": "约公元前370年-前310年",
+        "placeOfOrigin": "宋国",
+        "officialPosition": [
+            "魏国相国"
+        ],
+        "numberOfArticlesAndPoems": "《惠子》1篇",
+        "historicalEvaluation": "名家代表人物",
+        "lifeStory": "曾任魏惠王相，主张合纵抗秦。与庄子为挚友，经常进行哲学辩论。其学说注重逻辑思辨，提出'合同异'等命题。",
+        "representativePoetry": [
+            "《惠子》残篇中的韵文"
+        ]
+    },
+    {
+        "name": "邹衍",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前305年-前240年",
+        "placeOfOrigin": "齐国",
+        "officialPosition": [
+            "稷下学者"
+        ],
+        "numberOfArticlesAndPoems": "《邹子》49篇",
+        "historicalEvaluation": "阴阳家代表人物",
+        "lifeStory": "稷下学宫著名学者，创立阴阳五行学说。曾游说诸侯，其'大九州'说对后世地理观念影响深远。",
+        "representativePoetry": [
+            "《邹子》中的韵文段落"
+        ]
+    },
+    {
+        "name": "田骈",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前350年-前275年",
+        "placeOfOrigin": "齐国",
+        "officialPosition": [
+            "稷下学者"
+        ],
+        "numberOfArticlesAndPoems": "《田子》25篇",
+        "historicalEvaluation": "道家思想家",
+        "lifeStory": "稷下学宫著名学者，学黄老道德之术。主张'贵齐'，强调事物的齐一性，其学说近于庄子。",
+        "representativePoetry": [
+            "《田子》中的韵文"
+        ]
+    },
+    {
+        "name": "慎到",
+        "dynasty": "东周战国时期",
+        "courtesyName": "到",
+        "birthAndDeath": "约公元前395年-前315年",
+        "placeOfOrigin": "赵国",
+        "officialPosition": [
+            "稷下学者"
+        ],
+        "numberOfArticlesAndPoems": "《慎子》42篇",
+        "historicalEvaluation": "法家代表人物",
+        "lifeStory": "曾在稷下学宫讲学，后离齐至韩。其学说主张'势治'，认为君主应凭借权势推行法治。",
+        "representativePoetry": [
+            "《慎子》中的韵文段落"
+        ]
+    },
+    {
+        "name": "申不害",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前385年-前337年",
+        "placeOfOrigin": "郑国京（今河南荥阳）",
+        "officialPosition": [
+            "韩国相国"
+        ],
+        "numberOfArticlesAndPoems": "《申子》6篇",
+        "historicalEvaluation": "法家代表人物，主张术治",
+        "lifeStory": "曾任韩昭侯相，主持变法，使韩国强盛。其学说注重君主驭臣之术，强调权谋和考核方法。",
+        "representativePoetry": [
+            "《申子》中的论政韵文"
+        ]
+    },
+    {
+        "name": "尸子",
+        "dynasty": "东周战国时期",
+        "courtesyName": "佼",
+        "birthAndDeath": "约公元前390年-前330年",
+        "placeOfOrigin": "晋国（一说鲁国）",
+        "officialPosition": [
+            "商鞅门客"
+        ],
+        "numberOfArticlesAndPoems": "《尸子》20篇",
+        "historicalEvaluation": "杂家思想家",
+        "lifeStory": "曾为商鞅门客，参与变法。商鞅被杀后逃亡蜀地，著书立说。其学说融合儒、墨、道、法各家思想。",
+        "representativePoetry": [
+            "《尸子》中的哲理韵文"
+        ]
+    },
+    {
+        "name": "尉缭子",
+        "dynasty": "东周战国时期",
+        "courtesyName": "缭",
+        "birthAndDeath": "约公元前350年-前280年",
+        "placeOfOrigin": "魏国",
+        "officialPosition": [
+            "秦国国尉"
+        ],
+        "numberOfArticlesAndPoems": "《尉缭子》24篇",
+        "historicalEvaluation": "兵家代表人物",
+        "lifeStory": "曾向秦王嬴政献计，任秦国国尉，协助统一战争。其军事思想强调法制和纪律，对秦军建设有重要影响。",
+        "representativePoetry": [
+            "《尉缭子》中的兵法韵文"
+        ]
+    },
+    {
+        "name": "尹文子",
+        "dynasty": "东周战国时期",
+        "courtesyName": "文",
+        "birthAndDeath": "约公元前360年-前280年",
+        "placeOfOrigin": "齐国",
+        "officialPosition": [
+            "稷下学者"
+        ],
+        "numberOfArticlesAndPoems": "《尹文子》2篇",
+        "historicalEvaluation": "名家思想家",
+        "lifeStory": "稷下学宫学者，与宋钘齐名。其学说主张禁攻寝兵，调和儒墨，注重形名之学的研究。",
+        "representativePoetry": [
+            "《尹文子》中的名辩韵文"
+        ]
+    },
+    {
+        "name": "宋钘",
+        "dynasty": "东周战国时期",
+        "courtesyName": "荣子",
+        "birthAndDeath": "约公元前370年-前290年",
+        "placeOfOrigin": "宋国",
+        "officialPosition": [
+            "稷下学者"
+        ],
+        "numberOfArticlesAndPoems": "《宋子》18篇",
+        "historicalEvaluation": "宋尹学派代表人物",
+        "lifeStory": "稷下学宫著名学者，主张'见侮不辱'、'禁攻寝兵'，其学说近于墨家，注重实用。",
+        "representativePoetry": [
+            "《宋子》中的说理韵文"
+        ]
+    },
+    {
+        "name": "环渊",
+        "dynasty": "东周战国时期",
+        "courtesyName": "渊",
+        "birthAndDeath": "约公元前360年-前280年",
+        "placeOfOrigin": "楚国",
+        "officialPosition": [
+            "稷下学者"
+        ],
+        "numberOfArticlesAndPoems": "《蜎子》13篇",
+        "historicalEvaluation": "道家学者",
+        "lifeStory": "稷下学宫学者，学黄老道德之术。其思想继承老子学说，注重道家理论的阐发。",
+        "representativePoetry": [
+            "《蜎子》中的道家韵文"
+        ]
+    },
+    {
+        "name": "接子",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前350年-前270年",
+        "placeOfOrigin": "齐国",
+        "officialPosition": [
+            "稷下学者"
+        ],
+        "numberOfArticlesAndPoems": "《接子》2篇",
+        "historicalEvaluation": "道家学者",
+        "lifeStory": "稷下学宫著名学者，其学说注重道家理论的探讨，在齐国影响较大。",
+        "representativePoetry": [
+            "《接子》中的哲理韵文"
+        ]
+    },
+    {
+        "name": "季真",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前340年-前260年",
+        "placeOfOrigin": "齐国",
+        "officialPosition": [
+            "稷下学者"
+        ],
+        "numberOfArticlesAndPoems": "著作已佚",
+        "historicalEvaluation": "道家学者",
+        "lifeStory": "稷下学宫学者，与接子齐名。其学说主张'莫为'，认为万物自然而生，非有为之者。",
+        "representativePoetry": [
+            "著作已佚"
+        ]
+    },
+    {
+        "name": "詹何",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前350年-前270年",
+        "placeOfOrigin": "楚国",
+        "officialPosition": [
+            "隐士"
+        ],
+        "numberOfArticlesAndPoems": "著作已佚",
+        "historicalEvaluation": "道家学者，善钓术",
+        "lifeStory": "楚国隐士，以善钓闻名。其钓术讲究以弱制强，以柔克刚，体现了道家思想。曾与楚王论治国之道。",
+        "representativePoetry": [
+            "著作已佚"
+        ]
+    },
+    {
+        "name": "田巴",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前320年-前250年",
+        "placeOfOrigin": "齐国",
+        "officialPosition": [
+            "稷下辩士"
+        ],
+        "numberOfArticlesAndPoems": "著作已佚",
+        "historicalEvaluation": "著名辩士",
+        "lifeStory": "稷下学宫著名辩士，以辩才闻名。曾'一日服千人'，后经鲁仲连批评而终身不复言。",
+        "representativePoetry": [
+            "著作已佚"
+        ]
+    },
+    {
+        "name": "鲁仲连",
+        "dynasty": "东周战国时期",
+        "courtesyName": "连",
+        "birthAndDeath": "约公元前305年-前245年",
+        "placeOfOrigin": "齐国",
+        "officialPosition": [
+            "游士"
+        ],
+        "numberOfArticlesAndPoems": "《鲁仲连子》14篇",
+        "historicalEvaluation": "著名辩士，义不帝秦",
+        "lifeStory": "齐国高士，善于谋划，常周游列国，排难解纷。曾说服魏国不尊秦为帝，又以书信助齐收复聊城。功成不受赏，逃隐海上。",
+        "representativePoetry": [
+            "《遗燕将书》中的韵文段落"
+        ]
+    },
+    {
+        "name": "庞煖",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前290年-前220年",
+        "placeOfOrigin": "赵国",
+        "officialPosition": [
+            "赵国将军"
+        ],
+        "numberOfArticlesAndPoems": "《庞煖》3篇",
+        "historicalEvaluation": "兵家学者，鹖冠子弟子",
+        "lifeStory": "曾师从鹖冠子，后为赵将。赵悼襄王时曾率军攻燕，擒燕将剧辛。精通兵法，兼通道家学说。",
+        "representativePoetry": [
+            "《庞煖》中的兵法韵文"
+        ]
+    },
+    {
+        "name": "剧辛",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前310年-前243年",
+        "placeOfOrigin": "赵国",
+        "officialPosition": [
+            "燕国将军"
+        ],
+        "numberOfArticlesAndPoems": "著作已佚",
+        "historicalEvaluation": "兵家学者",
+        "lifeStory": "原为赵人，与庞煖友善。后赴燕国，任燕将。燕王喜时率军攻赵，兵败被杀。",
+        "representativePoetry": [
+            "著作已佚"
+        ]
+    },
+    {
+        "name": "邹忌",
+        "dynasty": "东周战国时期",
+        "courtesyName": "忌",
+        "birthAndDeath": "约公元前385年-前319年",
+        "placeOfOrigin": "齐国",
+        "officialPosition": [
+            "齐国相国"
+        ],
+        "numberOfArticlesAndPoems": "著作已佚",
+        "historicalEvaluation": "齐国名相",
+        "lifeStory": "以鼓琴游说齐威王，被任为相。辅佐齐威王改革，使齐国强盛。曾以自己与徐公比美的故事劝谏威王纳谏。",
+        "representativePoetry": [
+            "著作已佚"
+        ]
+    },
+    {
+        "name": "淳于髡",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前385年-前305年",
+        "placeOfOrigin": "齐国",
+        "officialPosition": [
+            "齐国大夫"
+        ],
+        "numberOfArticlesAndPoems": "《淳于髡》1篇",
+        "historicalEvaluation": "著名辩士",
+        "lifeStory": "出身卑贱，以入赘身份仕齐。身材矮小但机智善辩，多次以隐语劝谏齐威王。曾出使各国，不辱使命。",
+        "representativePoetry": [
+            "《淳于髡》中的隐语韵文"
+        ]
+    },
+    {
+        "name": "王斗",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前350年-前280年",
+        "placeOfOrigin": "齐国",
+        "officialPosition": [
+            "处士"
+        ],
+        "numberOfArticlesAndPoems": "著作已佚",
+        "historicalEvaluation": "齐国高士",
+        "lifeStory": "齐国处士，曾直谏齐宣王，要求重用贤士。其直言敢谏的精神受到时人推崇。",
+        "representativePoetry": [
+            "著作已佚"
+        ]
+    },
+    {
+        "name": "颜斶",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前350年-前280年",
+        "placeOfOrigin": "齐国",
+        "officialPosition": [
+            "处士"
+        ],
+        "numberOfArticlesAndPoems": "著作已佚",
+        "historicalEvaluation": "齐国高士，主张士贵王轻",
+        "lifeStory": "齐国隐士，曾面见齐宣王，提出'士贵耳，王者不贵'的主张，拒绝宣王厚禄，归隐山林。",
+        "representativePoetry": [
+            "著作已佚"
+        ]
+    },
+    {
+        "name": "田子方",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前400年-前330年",
+        "placeOfOrigin": "魏国",
+        "officialPosition": [
+            "魏文侯师"
+        ],
+        "numberOfArticlesAndPoems": "著作已佚",
+        "historicalEvaluation": "儒家学者，子夏弟子",
+        "lifeStory": "师从子夏，为魏文侯师。其学说注重人格修养，强调贫贱不能移的士人品格。",
+        "representativePoetry": [
+            "著作已佚"
+        ]
+    },
+    {
+        "name": "段干木",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前420年-前350年",
+        "placeOfOrigin": "魏国",
+        "officialPosition": [
+            "隐士"
+        ],
+        "numberOfArticlesAndPoems": "著作已佚",
+        "historicalEvaluation": "魏国贤士",
+        "lifeStory": "子夏弟子，隐居不仕。魏文侯以师礼待之，过其闾而轼，以示尊敬。",
+        "representativePoetry": [
+            "著作已佚"
+        ]
+    },
+    {
+        "name": "黔娄",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前400年-前330年",
+        "placeOfOrigin": "齐国",
+        "officialPosition": [
+            "隐士"
+        ],
+        "numberOfArticlesAndPoems": "著作已佚",
+        "historicalEvaluation": "著名隐士",
+        "lifeStory": "齐国隐士，家贫不求仕。鲁恭王欲以为相，齐王欲以为卿，皆不受。死后布被不能蔽体，彰显清贫守志。",
+        "representativePoetry": [
+            "著作已佚"
+        ]
+    },
+    {
+        "name": "陈仲子",
+        "dynasty": "东周战国时期",
+        "courtesyName": "子终",
+        "birthAndDeath": "约公元前350年-前270年",
+        "placeOfOrigin": "齐国",
+        "officialPosition": [
+            "隐士"
+        ],
+        "numberOfArticlesAndPoems": "著作已佚",
+        "historicalEvaluation": "著名廉士",
+        "lifeStory": "齐国贵族，因耻食不义之禄，携妻逃隐，织履为生。其廉洁自守的行为受到孟子批评，认为过于极端。",
+        "representativePoetry": [
+            "著作已佚"
+        ]
+    },
+    {
+        "name": "庄蹻",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前330年-前260年",
+        "placeOfOrigin": "楚国",
+        "officialPosition": [
+            "楚国将军"
+        ],
+        "numberOfArticlesAndPoems": "著作已佚",
+        "historicalEvaluation": "楚国将领，滇国建立者",
+        "lifeStory": "楚怀王时将军，率军西征，平定滇地。因归路被秦军阻断，遂在滇地称王，建立滇国。",
+        "representativePoetry": [
+            "著作已佚"
+        ]
+    },
+    {
+        "name": "春申君",
+        "dynasty": "东周战国时期",
+        "courtesyName": "黄歇",
+        "birthAndDeath": "公元前314年-前238年",
+        "placeOfOrigin": "楚国",
+        "officialPosition": [
+            "楚国令尹"
+        ],
+        "numberOfArticlesAndPoems": "著作已佚",
+        "historicalEvaluation": "战国四公子之一",
+        "lifeStory": "楚考烈王时令尹，门下食客三千。曾救太子完归楚，后辅佐考烈王振兴楚国。晚年因李园之变被杀。",
+        "representativePoetry": [
+            "著作已佚"
+        ]
+    },
+    {
+        "name": "李园",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前280年-前228年",
+        "placeOfOrigin": "赵国",
+        "officialPosition": [
+            "楚国令尹"
+        ],
+        "numberOfArticlesAndPoems": "著作已佚",
+        "historicalEvaluation": "楚国权臣",
+        "lifeStory": "原为赵国人，以其妹献春申君，后又献楚王。妹生子立为太子，李园遂掌权。后杀春申君，专断朝政。",
+        "representativePoetry": [
+            "著作已佚"
+        ]
+    },
+    {
+        "name": "冯谖",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "约公元前310年-前250年",
+        "placeOfOrigin": "齐国",
+        "officialPosition": [
+            "孟尝君门客"
+        ],
+        "numberOfArticlesAndPoems": "无",
+        "historicalEvaluation": "著名谋士",
+        "lifeStory": "初为孟尝君门客，以'无好无能'自荐。曾为孟尝君收债于薛，焚券市义。后为孟尝君经营三窟，使其高枕无忧。",
+        "representativePoetry": [
+            "《弹铗歌》"
+        ]
+    },
+    {
+        "name": "荆轲",
+        "dynasty": "东周战国时期",
+        "courtesyName": "无",
+        "birthAndDeath": "？-前227年",
+        "placeOfOrigin": "卫国",
+        "officialPosition": [
+            "燕太子丹门客"
+        ],
+        "numberOfArticlesAndPoems": "1首",
+        "historicalEvaluation": "著名刺客",
+        "lifeStory": "卫国人，好读书击剑。游历至燕，受太子丹厚待。受命刺秦王，携樊於期头及燕督亢图，图穷匕见，事败被杀。",
+        "representativePoetry": [
+            "《易水歌》"
+        ]
+    }
+]
