@@ -1,0 +1,1 @@
+/Users/liufuyou/demo/RN78ClassDemo/android/app/build/intermediates/cxx/RelWithDebInfo/522v2d2o/obj/x86_64
