@@ -16,16 +16,23 @@
                         <viewControllerLayoutGuide type="top" id="rm8-Pq-vse"/>
                         <viewControllerLayoutGuide type="bottom" id="B7W-qn-bjf"/>
                     </layoutGuides>
-                    <view key="view" contentMode="scaleToFill" id="Ze5-6b-2t3">
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="Ze5-6b-2t3">
                         <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="launchScreen" translatesAutoresizingMaskIntoConstraints="NO" id="ZEk-pR-eJ4">
-                                <rect key="frame" x="-6" y="-201" width="386" height="1271"/>
-                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" insetsLayoutMarginsFromSafeArea="NO" image="launchScreen" translatesAutoresizingMaskIntoConstraints="NO" id="Jeu-mo-OIp">
+                                <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                             </imageView>
                         </subviews>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Jeu-mo-OIp" firstAttribute="leading" secondItem="Ze5-6b-2t3" secondAttribute="leading" id="4RA-Dl-Oqh"/>
+                            <constraint firstAttribute="bottom" secondItem="Jeu-mo-OIp" secondAttribute="bottom" id="6Le-Ne-nsT"/>
+                            <constraint firstAttribute="trailing" secondItem="Jeu-mo-OIp" secondAttribute="trailing" id="DkC-H5-EGO"/>
+                            <constraint firstAttribute="bottom" secondItem="Jeu-mo-OIp" secondAttribute="bottom" id="LIo-RP-Fba"/>
+                            <constraint firstAttribute="trailing" secondItem="Jeu-mo-OIp" secondAttribute="trailing" id="fgG-Ua-u7N"/>
+                            <constraint firstItem="Jeu-mo-OIp" firstAttribute="top" secondItem="Ze5-6b-2t3" secondAttribute="top" id="iNk-S6-E5l"/>
+                        </constraints>
                     </view>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="iYj-Kq-Ea1" userLabel="First Responder" sceneMemberID="firstResponder"/>
@@ -34,7 +41,7 @@
         </scene>
     </scenes>
     <resources>
-        <image name="launchScreen" width="640" height="1137.5"/>
+        <image name="launchScreen" width="768" height="1365"/>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>

@@ -1,17 +1,17 @@
 {
   "images" : [
     {
-      "filename" : "引导页.jpg",
+      "filename" : "launch_screen1.png",
       "idiom" : "universal",
       "scale" : "1x"
     },
     {
-      "filename" : "引导页 1.jpg",
+      "filename" : "launch_screen1 1.png",
       "idiom" : "universal",
       "scale" : "2x"
     },
     {
-      "filename" : "引导页 2.jpg",
+      "filename" : "launch_screen1 2.png",
       "idiom" : "universal",
       "scale" : "3x"
     }
