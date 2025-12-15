@@ -12,6 +12,9 @@ import SearchPoetryList from '../poetry/SearchPoetryList';
 import PoetList from '../poetry/PoetList';
 import PoetDetail from '../poetry/PoetDetail';
 
+import IdiomStoriesList from '../stories/IdiomStoriesList'
+import StoryList from '../stories/StoryList'
+
 const routes = [
     {
         name: 'Tabs',
@@ -86,6 +89,20 @@ const routes = [
     {
         name: 'PoetDetail',
         component: PoetDetail,
+        options: {
+            headerShown: false,
+        }
+    },
+    {
+        name: 'StoryList',
+        component: StoryList,
+        options: {
+            headerShown: false,
+        }
+    },
+    {
+        name: 'IdiomStoriesList',
+        component: IdiomStoriesList,
         options: {
             headerShown: false,
         }
