@@ -150,4 +150,18 @@ export const IDIOM_STORY_IMG: any = {
     '揠苗助长': require('../assets/images/story/idiom/揠苗助长.jpg'),
     '画蛇添足': require('../assets/images/story/idiom/画蛇添足.jpg'),
     '掩耳盗铃': require('../assets/images/story/idiom/掩耳盗铃.jpg'),
+    '杯弓蛇影': require('../assets/images/story/idiom/杯弓蛇影.jpg'),
+    '对牛弹琴': require('../assets/images/story/idiom/对牛弹琴.jpg'),
+    '狐假虎威': require('../assets/images/story/idiom/狐假虎威.jpg'),
+    '惊弓之鸟': require('../assets/images/story/idiom/惊弓之鸟.jpg'),
+    '井底之蛙': require('../assets/images/story/idiom/井底之蛙.jpg'),
+    '滥竽充数': require('../assets/images/story/idiom/滥竽充数.jpg'),
+    '买椟还珠': require('../assets/images/story/idiom/买椟还珠.jpg'),
+    '南辕北辙': require('../assets/images/story/idiom/南辕北辙.jpg'),
+    '杞人忧天': require('../assets/images/story/idiom/杞人忧天.jpg'),
+    '胸有成竹': require('../assets/images/story/idiom/胸有成竹.jpg'),
+    '叶公好龙': require('../assets/images/story/idiom/叶公好龙.jpg'),
+    '愚公移山': require('../assets/images/story/idiom/愚公移山.jpg'),
+    '鹬蚌相争': require('../assets/images/story/idiom/鹬蚌相争.jpg'),
+    '自相矛盾': require('../assets/images/story/idiom/自相矛盾.jpg')
 }
