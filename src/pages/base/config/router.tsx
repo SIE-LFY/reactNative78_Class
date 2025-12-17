@@ -12,9 +12,11 @@ import SearchPoetryList from '../poetry/SearchPoetryList';
 import PoetList from '../poetry/PoetList';
 import PoetDetail from '../poetry/PoetDetail';
 
-import IdiomStoriesList from '../stories/IdiomStoriesList'
 import StoryList from '../stories/StoryList';
+import IdiomStoriesList from '../stories/IdiomStoriesList'
 import IdiomStoryDetail from '../stories/IdiomStoryDetail';
+import FairyTaleList from '../stories/FairyTaleList';
+import FairyTaleDetail from '../stories/FairyTaleDetail';
 
 const routes = [
     {
@@ -115,7 +117,20 @@ const routes = [
             headerShown: false,
         }
     },
-    
+    {
+        name: 'FairyTaleList',
+        component: FairyTaleList,
+        options: {
+            headerShown: false,
+        }
+    },
+    {
+        name: 'FairyTaleDetail',
+        component: FairyTaleDetail,
+        options: {
+            headerShown: false,
+        }
+    },
 ]
 
 export default {

@@ -47,7 +47,7 @@ class HomeScreen extends Component<Props,State> {
                 { id: 4, name: '诗人大全', icon: 'home', color: '#a29bfe', url: 'PoetList' },
                 { id: 5, name: '唐诗', icon: 'trophy', color: '#fd79a8', url: 'IdiomStoriesList' },
                 { id: 6, name: '故事大全', icon: 'tint', color: '#fdcb6e', url:'StoryList' },
-                { id: 7, name: '宋诗', icon: 'basketball-ball', color: '#00b894' },
+                { id: 7, name: '宋诗', icon: 'basketball-ball', color: '#00b894', url: 'FairyTaleList' },
                 { id: 8, name: '宋词', icon: 'music', color: '#6c5ce7' },
             ],
             featuredPoetry: {
