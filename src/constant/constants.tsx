@@ -163,5 +163,15 @@ export const IDIOM_STORY_IMG: any = {
     '叶公好龙': require('../assets/images/story/idiom/叶公好龙.jpg'),
     '愚公移山': require('../assets/images/story/idiom/愚公移山.jpg'),
     '鹬蚌相争': require('../assets/images/story/idiom/鹬蚌相争.jpg'),
-    '自相矛盾': require('../assets/images/story/idiom/自相矛盾.jpg')
+    '自相矛盾': require('../assets/images/story/idiom/自相矛盾.jpg'),
+    '负荆请罪': require('../assets/images/story/idiom/负荆请罪.jpg'),
+    '东施效颦': require('../assets/images/story/idiom/东施效颦.jpg'),
+    '囫囵吞枣': require('../assets/images/story/idiom/囫囵吞枣.jpg'),
+    '黔驴技穷': require('../assets/images/story/idiom/黔驴技穷.jpg'),
+    '完璧归赵': require('../assets/images/story/idiom/完璧归赵.jpg'),
+    '望梅止渴': require('../assets/images/story/idiom/望梅止渴.jpg'),
+    '悬梁刺股': require('../assets/images/story/idiom/悬梁刺股.jpg'),
+    '指鹿为马': require('../assets/images/story/idiom/指鹿为马.jpg'),
+    '卧薪尝胆': require('../assets/images/story/idiom/卧薪尝胆.jpg'),
+
 }
