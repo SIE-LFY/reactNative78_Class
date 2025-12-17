@@ -138,3 +138,16 @@ export const CELEBRITY_NAME_ACHIEVE_DONG_ZHOU: any = require('../data/poets/Cele
 export const CELEBRITY_NAME_ACHIEVE_TANG: any = require('../data/poets/CelebrityNameAndAchievementTang.json');
 // 五代十国诗人
 export const CELEBRITY_NAME_ACHIEVE_WU_DAI: any = require('../data/poets/CelebrityNameAndAchievementWuDai.json');
+
+// 成语故事列表
+export const IDIOM_STORY: any = require('../data/stories/idiomStories.json');
+// 成语图片
+export const IDIOM_STORY_IMG: any = {
+    '刻舟求剑': require('../assets/images/story/idiom/刻舟求剑.jpg'),
+    '亡羊补牢': require('../assets/images/story/idiom/亡羊补牢.jpg'),
+    '守株待兔': require('../assets/images/story/idiom/守株待兔.jpg'),
+    '拔苗助长': require('../assets/images/story/idiom/拔苗助长.jpg'),
+    '揠苗助长': require('../assets/images/story/idiom/揠苗助长.jpg'),
+    '画蛇添足': require('../assets/images/story/idiom/画蛇添足.jpg'),
+    '掩耳盗铃': require('../assets/images/story/idiom/掩耳盗铃.jpg'),
+}

@@ -8,6 +8,7 @@ import {
     TouchableOpacity
 } from 'react-native';
 import { Card, Button, Icon, Header } from 'react-native-elements';
+import StoryBgDecoration from './StoryBgDecoration'
 
 // 故事数据
 const storyData = [
@@ -129,19 +130,8 @@ class StoryList extends Component<Props, State> {
     render() {
         return (
             <View style={styles.container}>
-                <Header
-                    placement="left"
-                    leftComponent={{
-                        icon: 'arrow-back',
-                        color: '#fff',
-                        onPress: () => this.props.navigation?.goBack()
-                    }}
-                    centerComponent={{
-                        text: '故事大全',
-                        style: { color: '#fff', fontSize: 18, fontWeight: 'bold' }
-                    }}
-                    backgroundColor="#8B4513"
-                />
+                {/* 卡通装饰背景 */}
+                <StoryBgDecoration title={'故事大全'} navigation={this.props.navigation} />
                 <ScrollView
                     style={styles.scrollView}
                     showsVerticalScrollIndicator={false}
@@ -158,7 +148,7 @@ class StoryList extends Component<Props, State> {
 const styles = StyleSheet.create({
     container: {
         flex: 1,
-        backgroundColor: '#F5F5F5',
+        backgroundColor: '#FFFAF0', // 柔和的米白色背景
     },
     scrollView: {
         flex: 1,
@@ -176,6 +166,7 @@ const styles = StyleSheet.create({
         shadowOpacity: 0.1,
         shadowRadius: 8,
         elevation: 3,
+        overflow: 'hidden',
     },
     cardWrapper: {
         padding: 0,
@@ -214,6 +205,7 @@ const styles = StyleSheet.create({
         borderWidth: 1.5,
         borderRadius: 8,
         paddingHorizontal: 20,
+        overflow: 'hidden',
     },
     readButtonText: {
         color: '#4ECDC4',

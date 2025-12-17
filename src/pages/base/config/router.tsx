@@ -13,7 +13,8 @@ import PoetList from '../poetry/PoetList';
 import PoetDetail from '../poetry/PoetDetail';
 
 import IdiomStoriesList from '../stories/IdiomStoriesList'
-import StoryList from '../stories/StoryList'
+import StoryList from '../stories/StoryList';
+import IdiomStoryDetail from '../stories/IdiomStoryDetail';
 
 const routes = [
     {
@@ -103,6 +104,13 @@ const routes = [
     {
         name: 'IdiomStoriesList',
         component: IdiomStoriesList,
+        options: {
+            headerShown: false,
+        }
+    },
+    {
+        name: 'IdiomStoryDetail',
+        component: IdiomStoryDetail,
         options: {
             headerShown: false,
         }
