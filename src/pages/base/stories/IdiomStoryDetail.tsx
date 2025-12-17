@@ -80,28 +80,41 @@ class IdiomStoryDetail extends Component<Props, State> {
         if (!tags) return null;
 
         return tags.map((tag: any, index: number) => {
-            const translateY = this.state.bounceValue.interpolate({
-                inputRange: [1, 1.1],
-                outputRange: [0, -3],
-            });
-
             return (
                 <Animated.View
                     key={index}
                     style={[
                         styles.tag,
-                        {
-                            transform: [
-                                { translateY },
-                                { scale: this.state.bounceValue }
-                            ]
-                        }
                     ]}
                 >
-                    <Text style={styles.tagText}>🏷️ {tag}</Text>
+                    <Text style={styles.tagText}>{tag}</Text>
                 </Animated.View>
-            );
+            )
         });
+
+        // return tags.map((tag: any, index: number) => {
+        //     const translateY = this.state.bounceValue.interpolate({
+        //         inputRange: [1, 1.1],
+        //         outputRange: [0, -3],
+        //     });
+
+        //     return (
+        //         <Animated.View
+        //             key={index}
+        //             style={[
+        //                 styles.tag,
+        //                 {
+        //                     transform: [
+        //                         { translateY },
+        //                         { scale: this.state.bounceValue }
+        //                     ]
+        //                 }
+        //             ]}
+        //         >
+        //             <Text style={styles.tagText}>🏷️ {tag}</Text>
+        //         </Animated.View>
+        //     );
+        // });
     };
 
     // 卡通标题组件
@@ -115,21 +128,6 @@ class IdiomStoryDetail extends Component<Props, State> {
                 <Text style={styles.cartoonTitle}>{this.state.idiomStoryInfo.idiom}</Text>
                 <View style={styles.titleUnderline} />
             </View>
-        </Animatable.View>
-    );
-
-    // 卡通卡片组件
-    renderInfoCard = (label: string, value: string, icon: string) => (
-        <Animatable.View
-            animation="fadeInUp"
-            delay={100}
-            style={styles.infoCard}
-        >
-            <View style={styles.infoHeader}>
-                <Text style={styles.infoIcon}>{icon}</Text>
-                <Text style={styles.infoLabel}>{label}</Text>
-            </View>
-            <Text style={styles.infoValue}>{value}</Text>
         </Animatable.View>
     );
 
@@ -153,21 +151,25 @@ class IdiomStoryDetail extends Component<Props, State> {
 
                         <View style={styles.contentContainer}>
                             {/* 基本信息卡片 */}
-                            {this.state.idiomStoryInfo.pinyin &&
-                                this.renderInfoCard("拼 音", this.state.idiomStoryInfo.pinyin, "🔤")
-                            }
+                            <View style={styles.detailRow}>
+                                <Text style={styles.detailLabel}>拼音：</Text>
+                                <Text style={styles.detailValue}>{this.state.idiomStoryInfo.pinyin}</Text>
+                            </View>
 
-                            {this.state.idiomStoryInfo.meaning &&
-                                this.renderInfoCard("含 义", this.state.idiomStoryInfo.meaning, "💭")
-                            }
+                            <View style={styles.detailRow}>
+                                <Text style={styles.detailLabel}>含义：</Text>
+                                <Text style={styles.detailValue}>{this.state.idiomStoryInfo.meaning}</Text>
+                            </View>
 
-                            {this.state.idiomStoryInfo.source_dynasty &&
-                                this.renderInfoCard("出 处", this.state.idiomStoryInfo.source_dynasty, "📜")
-                            }
+                            <View style={styles.detailRow}>
+                                <Text style={styles.detailLabel}>出处：</Text>
+                                <Text style={styles.detailValue}>{this.state.idiomStoryInfo.source_dynasty}</Text>
+                            </View>
 
-                            {this.state.idiomStoryInfo.english_translation &&
-                                this.renderInfoCard("英 译", this.state.idiomStoryInfo.english_translation, "🌍")
-                            }
+                            <View style={styles.detailRow}>
+                                <Text style={[styles.detailLabel, {marginTop:3,}]}>英文翻译：</Text>
+                                <Text style={[styles.detailValue, { fontStyle: 'italic', }]}>{this.state.idiomStoryInfo.english_translation}</Text>
+                            </View>
 
                             {/* 成语故事 */}
                             {this.state.idiomStoryInfo.story && (
@@ -177,7 +179,6 @@ class IdiomStoryDetail extends Component<Props, State> {
                                     style={styles.storySection}
                                 >
                                     <View style={styles.sectionHeader}>
-                                        <Text style={styles.sectionIcon}>📚</Text>
                                         <Text style={styles.sectionTitle}>成语故事</Text>
                                     </View>
                                     <View style={styles.storyContent}>
@@ -197,7 +198,6 @@ class IdiomStoryDetail extends Component<Props, State> {
                                     style={styles.moralSection}
                                 >
                                     <View style={styles.sectionHeader}>
-                                        <Text style={styles.sectionIcon}>💡</Text>
                                         <Text style={styles.sectionTitle}>寓 意</Text>
                                     </View>
                                     <Text style={styles.moralText}>
@@ -213,9 +213,8 @@ class IdiomStoryDetail extends Component<Props, State> {
                                     delay={500}
                                     style={styles.tagsSection}
                                 >
-                                    <View style={styles.sectionHeader}>
-                                        <Text style={styles.sectionIcon}>🏷️</Text>
-                                        <Text style={styles.sectionTitle}>标 签</Text>
+                                    <View>
+                                        <Text style={styles.detailLabel}>标签：</Text>
                                     </View>
                                     <View style={styles.tagsContainer}>
                                         {this.renderTags(this.state.idiomStoryInfo.tags)}
@@ -247,8 +246,8 @@ const styles = StyleSheet.create({
     },
     mainCard: {
         backgroundColor: 'white',
-        borderRadius: 35,
-        padding: 25,
+        borderRadius: 30,
+        padding: 15,
         marginBottom: 30,
         shadowColor: '#FF9966',
         shadowOffset: { width: 0, height: 10 },
@@ -257,16 +256,15 @@ const styles = StyleSheet.create({
         elevation: 10,
         borderWidth: 3,
         borderColor: '#FFE4B5',
+        overflow: 'hidden',
     },
     titleContainer: {
         alignItems: 'center',
-        marginBottom: 25,
+        marginBottom: 5,
     },
     titleBackground: {
-        backgroundColor: '#FFE4B5',
-        paddingHorizontal: 30,
-        paddingVertical: 15,
-        borderRadius: 25,
+        paddingBottom: 8,
+        borderRadius: 20,
         alignItems: 'center',
     },
     cartoonTitle: {
@@ -284,45 +282,11 @@ const styles = StyleSheet.create({
         marginTop: 5,
     },
     contentContainer: {
-        paddingTop: 10,
-    },
-    infoCard: {
-        backgroundColor: '#F0FFF0',
-        borderRadius: 20,
-        padding: 20,
-        marginBottom: 15,
-        borderWidth: 2,
-        borderColor: '#98FB98',
-        shadowColor: '#000',
-        shadowOffset: { width: 0, height: 3 },
-        shadowOpacity: 0.05,
-        shadowRadius: 5,
-        elevation: 2,
-    },
-    infoHeader: {
-        flexDirection: 'row',
-        alignItems: 'center',
-        marginBottom: 10,
-    },
-    infoIcon: {
-        fontSize: 20,
-        marginRight: 10,
-    },
-    infoLabel: {
-        fontSize: 16,
-        fontWeight: 'bold',
-        color: '#2E8B57',
-    },
-    infoValue: {
-        fontSize: 15,
-        color: '#555',
-        lineHeight: 22,
-        paddingLeft: 5,
     },
     sectionHeader: {
         flexDirection: 'row',
         alignItems: 'center',
-        marginBottom: 15,
+        marginBottom: 5,
     },
     sectionIcon: {
         fontSize: 22,
@@ -332,12 +296,15 @@ const styles = StyleSheet.create({
         fontSize: 20,
         fontWeight: 'bold',
         color: '#FF6347',
+        marginBottom: 8,
     },
     storySection: {
         backgroundColor: '#FFF5EE',
         borderRadius: 25,
-        padding: 25,
-        marginBottom: 20,
+        paddingHorizontal: 15,
+        paddingTop: 20,
+        paddingBottom: 25,
+        marginBottom: 15,
         borderWidth: 3,
         borderColor: '#FFDAB9',
         marginTop: 10,
@@ -351,6 +318,7 @@ const styles = StyleSheet.create({
         lineHeight: 26,
         textAlign: 'justify',
         letterSpacing: 0.5,
+        fontWeight: '500',
     },
     storyDecoration: {
         position: 'absolute',
@@ -366,7 +334,9 @@ const styles = StyleSheet.create({
     moralSection: {
         backgroundColor: '#F0F8FF',
         borderRadius: 25,
-        padding: 25,
+        paddingHorizontal: 15,
+        paddingTop: 20,
+        paddingBottom: 25,
         marginBottom: 20,
         borderWidth: 3,
         borderColor: '#87CEEB',
@@ -385,8 +355,7 @@ const styles = StyleSheet.create({
     tagsContainer: {
         flexDirection: 'row',
         flexWrap: 'wrap',
-        justifyContent: 'center',
-        marginTop: 10,
+        marginTop: 5,
     },
     tag: {
         backgroundColor: '#FF9966',
@@ -401,7 +370,7 @@ const styles = StyleSheet.create({
         elevation: 4,
     },
     tagText: {
-        color: 'white',
+        color: '#fff',
         fontSize: 13,
         fontWeight: 'bold',
     },
@@ -418,6 +387,23 @@ const styles = StyleSheet.create({
         fontSize: 14,
         color: '#D2691E',
         fontWeight: 'bold',
+    },
+    detailRow: {
+        flexDirection: 'row',
+        marginBottom: 8,
+        alignItems: 'flex-start',
+    },
+    detailLabel: {
+        fontSize: 16,
+        fontWeight: '600',
+        color: '#333',
+        width: 80,
+    },
+    detailValue: {
+        fontSize: 16,
+        color: '#555',
+        flex: 1,
+        lineHeight: 22,
     },
 });
 

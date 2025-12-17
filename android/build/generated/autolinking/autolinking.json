@@ -743,7 +743,7 @@
       "sourceDir": "/Users/liufuyou/demo/RN78ClassDemo/android",
       "appName": "app",
       "packageName": "com.rn78class",
-      "applicationId": "com.rn78class",
+      "applicationId": "com.freddie.love.study",
       "mainActivity": ".MainActivity",
       "assets": []
     }
