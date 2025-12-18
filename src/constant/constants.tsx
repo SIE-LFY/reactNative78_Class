@@ -194,3 +194,7 @@ export const IDIOM_STORY_IMG: any = {
     '唇亡齿寒': require('../assets/images/story/idiom/唇亡齿寒.jpg'),
     '按图索骥': require('../assets/images/story/idiom/按图索骥.jpg'),
 }
+// 格林童话列表
+export const GRIMM_FAIRY_TALES: any = require('../data/stories/GrimmFairyTales.json');
+
+

@@ -18,7 +18,8 @@ const storyData = [
         category: '成语',
         image: require('../../../assets/images/story/chengyugushi.jpg'),
         description: '中国传统成语背后的故事与智慧',
-        color: '#FF6B6B'
+        color: '#FF6B6B',
+        url:'IdiomStoriesList',
     },
     {
         id: 2,
@@ -26,15 +27,17 @@ const storyData = [
         category: '寓言',
         image: require('../../../assets/images/story/yuyangushi.jpg'),
         description: '蕴含深刻道理的精短故事',
-        color: '#4ECDC4'
+        color: '#4ECDC4',
+        url: 'FairyTaleList',
     },
     {
         id: 3,
         title: '格林童话',
         category: '童话',
         image: require('../../../assets/images/story/gelintonghua.jpg'),
-        description: '经典的格林兄弟童话故事集',
-        color: '#45B7D1'
+        description: '《格林童话》产生于十九世纪初，是由德国著名语言学家，雅格·格林和威廉·格林兄弟收集、整理、加工完成的德国民间文学。它是世界童话的经典之作，自问世以来，在世界各地影响十分广泛。格林兄弟以其丰富的想象、优美的语言给孩子们讲述了一个个神奇而又浪漫的童话故事。在国内，日本，台湾也有根据《格林童话》创作的故事集。',
+        color: '#45B7D1',
+        url: 'FairyTaleList',
     },
     {
         id: 4,
@@ -42,7 +45,8 @@ const storyData = [
         category: '童话',
         image: require('../../../assets/images/story/antushengtonghua.png'),
         description: '安徒生的经典童话作品',
-        color: '#96CEB4'
+        color: '#96CEB4',
+        url: 'FairyTaleList',
     },
     {
         id: 5,
@@ -50,7 +54,8 @@ const storyData = [
         category: '神话',
         image: require('../../../assets/images/story/shenhuagushi.jpg'),
         description: '古代神话传说与民间故事',
-        color: '#FFEAA7'
+        color: '#FFEAA7',
+        url: 'FairyTaleList',
     },
     {
         id: 6,
@@ -58,7 +63,8 @@ const storyData = [
         category: '儿童',
         image: require('../../../assets/images/story/shuiqiangushi.jpg'),
         description: '温馨的儿童睡前故事',
-        color: '#DDA0DD'
+        color: '#DDA0DD',
+        url: 'FairyTaleList',
     }
 ];
 
@@ -81,7 +87,7 @@ class StoryList extends Component<Props, State> {
     // 处理故事点击
     handleStoryPress = (story:any) => {
         // 这里可以导航到故事详情页
-        this.props.navigation.navigate('IdiomStoriesList', { story });
+        this.props.navigation.navigate(story.url, { story });
     };
 
     renderStoryCard = (story:any) => {
@@ -101,7 +107,7 @@ class StoryList extends Component<Props, State> {
 
                 <View style={styles.cardContent}>
                     <Text style={styles.storyTitle}>{story.title}</Text>
-                    <Text style={styles.storyDescription}>{story.description}</Text>
+                    <Text numberOfLines={2} style={styles.storyDescription}>{story.description}</Text>
 
                     <View style={styles.cardFooter}>
                         <Button
