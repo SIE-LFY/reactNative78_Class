@@ -196,5 +196,9 @@ export const IDIOM_STORY_IMG: any = {
 }
 // 格林童话列表
 export const GRIMM_FAIRY_TALES: any = require('../data/stories/GrimmFairyTales.json');
+// 中国神话故事列表
+export const CHINESE_MYTHOLOGICAL: any = require('../data/stories/ChineseMythologicalStories.json');
+// 一千零一夜列表
+export const ARABIAN_NIGHTS: any = require('../data/stories/ArabianNightsStories.json');
 
 

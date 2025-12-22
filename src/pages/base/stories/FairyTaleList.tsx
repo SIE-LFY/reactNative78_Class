@@ -9,7 +9,7 @@ import {
 } from 'react-native';
 import { ListItem, Avatar, Icon } from 'react-native-elements';
 import StoryBgDecoration from './StoryBgDecoration';
-import { GRIMM_FAIRY_TALES } from '../../../constant/constants';
+import { GRIMM_FAIRY_TALES, CHINESE_MYTHOLOGICAL, ARABIAN_NIGHTS } from '../../../constant/constants';
 
 interface Props {
     navigation: any,
@@ -27,9 +27,28 @@ class FairyTaleList extends React.Component<Props, State>  {
     constructor(props: Props) {
         super(props);
         this.state = {
-            fairyTales: GRIMM_FAIRY_TALES,
+            fairyTales: [],
             story: this.props.route?.params?.story || {},
         };
+    }
+
+    componentDidMount() {
+        // 获取各个故事集下的故事
+        let fairyTales:any = []
+        if (this.state.story.title == '格林童话') {
+            fairyTales = GRIMM_FAIRY_TALES
+        } else if (this.state.story.title == '安徒生童话') {
+
+        } else if (this.state.story.title == '中国神话故事') {
+            fairyTales = CHINESE_MYTHOLOGICAL
+        } else if (this.state.story.title == '一千零一夜') {
+            fairyTales = ARABIAN_NIGHTS
+        } else if (this.state.story.title == '睡前故事') {
+
+        }
+        this.setState({
+            fairyTales: fairyTales,
+        })
     }
 
     handleStoryPress = (story:any) => {

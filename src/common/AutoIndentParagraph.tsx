@@ -1,5 +1,5 @@
 import React from 'react';
-import { Text, StyleSheet } from 'react-native';
+import { Text, StyleSheet, View } from 'react-native';
 
 const AutoIndentParagraph = ({
     children,
@@ -22,11 +22,26 @@ const AutoIndentParagraph = ({
     };
 
     return (
-        <Text style={[styles.default, style]} {...props}>
-            {typeof children === 'string'
-                ? processText(children)
-                : children}
-        </Text>
+        <View>
+            <Text style={[styles.default, style]} {...props}>
+                {typeof children === 'string'
+                    ? processText(children.slice(0, 50000))
+                    : children}
+            </Text>
+            <Text style={[styles.default, style]} {...props}>
+                {typeof children === 'string'
+                    ? processText(children.slice(50001, 100000))
+                    : children}
+            </Text>
+            {children.length > 100000 ? 
+                (<Text style={[styles.default, style]} {...props}>
+                    {typeof children === 'string'
+                        ? processText(children.slice(1000001, 150000))
+                        : children}
+                </Text>) 
+                : 
+            null}
+        </View>
     );
 };
 

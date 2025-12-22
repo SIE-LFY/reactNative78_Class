@@ -50,7 +50,7 @@ const storyData = [
     },
     {
         id: 5,
-        title: '神话故事',
+        title: '中国神话故事',
         category: '神话',
         image: require('../../../assets/images/story/shenhuagushi.jpg'),
         description: '古代神话传说与民间故事',
@@ -59,6 +59,15 @@ const storyData = [
     },
     {
         id: 6,
+        title: '一千零一夜',
+        category: '童话',
+        image: require('../../../assets/images/story/yiqianlingyiye.png'),
+        description: '一千零一夜又名天方夜谭，目录共有26部故事集组成，最著名的当属阿里巴巴与四十大盗、阿拉丁和神灯一千零一夜童话故事。',
+        color: '#96CEB4',
+        url: 'FairyTaleList',
+    },
+    {
+        id: 7,
         title: '睡前故事',
         category: '儿童',
         image: require('../../../assets/images/story/shuiqiangushi.jpg'),
