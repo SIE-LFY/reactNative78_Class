@@ -62,7 +62,7 @@ const storyData = [
         title: '一千零一夜',
         category: '童话',
         image: require('../../../assets/images/story/yiqianlingyiye.png'),
-        description: '一千零一夜又名天方夜谭，目录共有26部故事集组成，最著名的当属阿里巴巴与四十大盗、阿拉丁和神灯一千零一夜童话故事。',
+        description: '一千零一夜又名天方夜谭，目录共有20个故事集组成，最著名的当属阿里巴巴与四十大盗、阿拉丁和神灯一千零一夜童话故事。',
         color: '#96CEB4',
         url: 'FairyTaleList',
     },
