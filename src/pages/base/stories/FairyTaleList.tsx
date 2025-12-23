@@ -94,7 +94,7 @@ class FairyTaleList extends React.Component<Props, State>  {
                             style={{ width: width, height: width * 1280 / 2276,}}
                             resizeMode="cover"
                         />
-                        <Text style={[styles.storyDescription, { padding: 10, }]}>{this.state.story.description}</Text>
+                        {/* <Text style={[styles.storyDescription, { padding: 10, }]}>{this.state.story.description}</Text> */}
                     </View>
                     <View style={styles.storyList}>
                         {this.state.fairyTales.map(this.renderStoryItem)}

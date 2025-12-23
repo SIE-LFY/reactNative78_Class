@@ -40,10 +40,14 @@ class FairyTaleDetail extends React.Component<Props, State>  {
                     {/* 故事概要 */}
                     <View style={[styles.sectionCard]}>
                         <AutoIndentParagraph style={styles.summaryText}>{story.summary}</AutoIndentParagraph>
-                        <View style={styles.moralContainer}>
-                            <Text style={styles.moralTitle}>故事寓意：</Text>
-                            <Text style={styles.moralText}>{story.moral}</Text>
-                        </View>
+                        {story.moral ? 
+                            <View style={styles.moralContainer}>
+                                <Text style={styles.moralTitle}>故事寓意：</Text>
+                                <Text style={styles.moralText}>{story.moral}</Text>
+                            </View>
+                            :
+                            null
+                        }
                     </View>
                 </ScrollView>
             </View>
