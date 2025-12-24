@@ -193,6 +193,10 @@ export const IDIOM_STORY_IMG: any = {
     '投笔从戎': require('../assets/images/story/idiom/投笔从戎.jpg'),
     '唇亡齿寒': require('../assets/images/story/idiom/唇亡齿寒.jpg'),
     '按图索骥': require('../assets/images/story/idiom/按图索骥.jpg'),
+    '朝三暮四': require('../assets/images/story/idiom/朝三暮四.jpg'),
+    '盲人摸象': require('../assets/images/story/idiom/盲人摸象.jpg'),
+    '塞翁失马': require('../assets/images/story/idiom/塞翁失马.jpg'),
+    '三人成虎': require('../assets/images/story/idiom/三人成虎.jpg'),
 }
 // 格林童话列表
 export const GRIMM_FAIRY_TALES: any = require('../data/stories/GrimmFairyTales.json');
