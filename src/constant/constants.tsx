@@ -197,6 +197,8 @@ export const IDIOM_STORY_IMG: any = {
     '盲人摸象': require('../assets/images/story/idiom/盲人摸象.jpg'),
     '塞翁失马': require('../assets/images/story/idiom/塞翁失马.jpg'),
     '三人成虎': require('../assets/images/story/idiom/三人成虎.jpg'),
+    '螳螂捕蝉': require('../assets/images/story/idiom/螳螂捕蝉.jpg'),
+    '门可罗雀': require('../assets/images/story/idiom/门可罗雀.jpg'),
 }
 // 格林童话列表
 export const GRIMM_FAIRY_TALES: any = require('../data/stories/GrimmFairyTales.json');
