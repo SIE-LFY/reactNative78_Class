@@ -199,6 +199,16 @@ export const IDIOM_STORY_IMG: any = {
     '三人成虎': require('../assets/images/story/idiom/三人成虎.jpg'),
     '螳螂捕蝉': require('../assets/images/story/idiom/螳螂捕蝉.jpg'),
     '门可罗雀': require('../assets/images/story/idiom/门可罗雀.jpg'),
+    '夜郎自大': require('../assets/images/story/idiom/夜郎自大.jpg'),
+    '请君入瓮': require('../assets/images/story/idiom/请君入瓮.jpg'),
+    '孟母三迁': require('../assets/images/story/idiom/孟母三迁.jpg'),
+    '水滴石穿': require('../assets/images/story/idiom/水滴石穿.jpg'),
+    '梁上君子': require('../assets/images/story/idiom/梁上君子.jpg'),
+    '万事俱备，只欠东风': require('../assets/images/story/idiom/万事俱备，只欠东风.jpg'),
+    '名落孙山': require('../assets/images/story/idiom/名落孙山.jpg'),
+    '一字千金': require('../assets/images/story/idiom/一字千金.jpg'),
+    '鸡鸣狗盗': require('../assets/images/story/idiom/鸡鸣狗盗.jpg'),
+    '举案齐眉': require('../assets/images/story/idiom/举案齐眉.jpg'),
 }
 // 格林童话列表
 export const GRIMM_FAIRY_TALES: any = require('../data/stories/GrimmFairyTales.json');
