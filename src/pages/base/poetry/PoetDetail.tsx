@@ -50,7 +50,7 @@ class PoetDetail extends Component<Props, State> {
                     }}
                     backgroundColor="#8B4513"
                 />
-                <ScrollView style={styles.container}>
+                <ScrollView style={styles.container} showsVerticalScrollIndicator={false}>
                     <Card containerStyle={styles.detailCard}>
                         <View style={styles.header}>
                             <Avatar

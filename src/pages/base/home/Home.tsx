@@ -5,6 +5,7 @@ import { connect } from 'react-redux';
 import Swiper from 'react-native-swiper';
 import publicStyles from '../../styles/publicStyles';
 import { TANG_POETRY, SONG_CI } from '../../../constant/constants';
+import AutoIndentParagraph from '../../../common/AutoIndentParagraph';
 
 const { width } = Dimensions.get('window');
 
@@ -58,9 +59,12 @@ class HomeScreen extends Component<Props,State> {
     componentDidMount() {
         // 获取前5条数据
         const firstFivePoetryItems = TANG_POETRY.slice(0, 5);
+        firstFivePoetryItems.forEach((item:any,index:number)=>{
+            item.type = 'poetry'
+        })
         this.setState({
             recentPoetry: firstFivePoetryItems,
-            recentCi: SONG_CI.slice(0, 5),
+            recentCi: SONG_CI.slice(0, 3),
         })
     }
 
@@ -142,11 +146,20 @@ class HomeScreen extends Component<Props,State> {
                         </Text>
                     </View>
                 </View>
-                <Text style={styles.poetryContent} numberOfLines={3}>
-                    {poetry.detail_text}
+                <Text style={styles.poetryContent}>
+                    {(typeof poetry.detail_text === 'string') ? 
+                        poetry.detail_text  : 
+                        poetry.detail_text.map((item:any,index:number)=>{
+                            return item + (index != poetry.detail_text.length-1 ? "\n\n" : "")
+                        })
+                    }
                 </Text>
                 <View style={styles.poetryFooter}>
-                    <Text style={styles.poetryType}>{poetry.detail_translate_note_text_title}</Text>
+                    <Text style={styles.poetryType} onPress={() => {
+                        this.props.navigation.navigate('PoetryDetail', {
+                            poetryInfo: poetry,
+                        })
+                    }}>译文及注释</Text>
                     <Button
                         title="赏析"
                         type="clear"
@@ -185,7 +198,7 @@ class HomeScreen extends Component<Props,State> {
         return (
             <View style={[styles.container, { backgroundColor: currentTheme.colors.background }]}>
                 <ScrollView
-                 showsVerticalScrollIndicator={false}
+                    showsVerticalScrollIndicator={false}
                     refreshControl={
                         <RefreshControl
                             refreshing={this.state.refreshing}
@@ -233,8 +246,13 @@ class HomeScreen extends Component<Props,State> {
                     {/* 唐诗 */}
                     <View style={styles.section}>
                         <View style={styles.sectionHeader}>
-                            <Text style={styles.sectionTitle}>唐诗</Text>
-                            <Text style={styles.sectionTitle}>更多</Text>
+                            <View style={styles.sectionTitleContainer}>
+                                <Text style={styles.sectionTitle}>经典唐诗</Text>
+                            </View>
+                            <TouchableOpacity style={styles.moreButton}>
+                                <Text style={styles.moreText}>更多</Text>
+                                <Icon name="chevron-right" type="material" color="#8B4513" size={16} />
+                            </TouchableOpacity>
                         </View>
                         {this.state.recentPoetry.map(this.renderPoetryCard)}
                     </View>
@@ -242,11 +260,18 @@ class HomeScreen extends Component<Props,State> {
                     {/* 宋词 */}
                     <View style={styles.section}>
                         <View style={styles.sectionHeader}>
-                            <Text style={styles.sectionTitle}>宋词</Text>
-                            <Text style={styles.sectionTitle}>更多</Text>
+                            <View style={styles.sectionTitleContainer}>
+                                <Text style={styles.sectionTitle}>经典宋词</Text>
+                            </View>
+                            <TouchableOpacity style={styles.moreButton}>
+                                <Text style={styles.moreText}>更多</Text>
+                                <Icon name="chevron-right" type="material" color="#8B4513" size={16} />
+                            </TouchableOpacity>
                         </View>
                         {this.state.recentCi.map(this.renderPoetryCard)}
                     </View>
+
+                    <View style={{height:50,}}></View>
                 </ScrollView>
             </View>
         );
@@ -296,9 +321,16 @@ const styles = StyleSheet.create({
         fontWeight: 'bold',
     },
     card: {
-        borderRadius: 10,
+        borderRadius: 12,
         margin: 10,
         padding: 15,
+        overflow: 'hidden',
+        shadowColor: '#8B4513',
+        shadowOffset: { width: 0, height: 8 },
+        shadowOpacity: 0.15,
+        shadowRadius: 16,
+        elevation: 8,
+        borderWidth: 0
     },
     section: {
         // marginHorizontal: 15,
@@ -307,10 +339,10 @@ const styles = StyleSheet.create({
         flexDirection: 'row',
         justifyContent: 'space-between',
         alignItems: 'center',
-    },
-    sectionTitle: {
-        fontSize: 16,
-        fontWeight: 'bold',
+        marginTop: 10,
+        paddingHorizontal: 16,
+        paddingVertical: 13,
+        backgroundColor: '#f5f1e8',
     },
     categoriesContainer: {
         flexDirection: 'row',
@@ -335,8 +367,15 @@ const styles = StyleSheet.create({
         textAlign: 'center',
     },
     poetryCard: {
-        borderRadius: 10,
-        padding: 15
+        borderRadius: 12,
+        padding: 15,
+        overflow: 'hidden',
+        shadowColor: '#8B4513',
+        shadowOffset: { width: 0, height: 8 },
+        shadowOpacity: 0.15,
+        shadowRadius: 16,
+        elevation: 8,
+        borderWidth: 0
     },
     poetryHeader: {
         flexDirection: 'row',
@@ -359,10 +398,9 @@ const styles = StyleSheet.create({
     },
     poetryContent: {
         fontSize: 16,
-        lineHeight: 24,
-        color: '#444',
-        fontStyle: 'italic',
-        marginBottom: 10
+        lineHeight: 30,
+        color: '#333',
+        marginVertical: 8
     },
     poetryFooter: {
         flexDirection: 'row',
@@ -380,7 +418,30 @@ const styles = StyleSheet.create({
     appreciateButton: {
         color: '#8B4513',
         fontSize: 14
-    }
+    },
+    sectionTitleContainer: {
+        flexDirection: 'row',
+        alignItems: 'center',
+    },
+    sectionTitle: {
+        fontSize: 19,
+        fontWeight: 'bold',
+        color: '#2c1810',
+        letterSpacing: 1,
+    },
+    moreButton: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        backgroundColor: 'rgba(139, 69, 19, 0.1)',
+        paddingHorizontal: 12,
+        paddingVertical: 6,
+        borderRadius: 15,
+    },
+    moreText: {
+        fontSize: 14,
+        color: '#8B4513',
+        marginRight: 4,
+    },
 });
 
 const mapStateToProps = (state) => ({
