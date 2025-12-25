@@ -103,10 +103,10 @@ class SearchPoetryList extends Component<Props, State>  {
     }
 
     componentDidMount() {
-        // this.setState({
-        //     poetryData: mockPoetryData,
-        //     filteredData: mockPoetryData,
-        // });
+        this.setState({
+            poetryData: mockPoetryData,
+            filteredData: mockPoetryData,
+        });
     }
 
     // 处理搜索

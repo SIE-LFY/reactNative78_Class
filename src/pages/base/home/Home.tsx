@@ -4,7 +4,7 @@ import { Avatar, Card, Divider, Icon, Badge, Button, SearchBar, Tile, PricingCar
 import { connect } from 'react-redux';
 import Swiper from 'react-native-swiper';
 import publicStyles from '../../styles/publicStyles';
-import { TANG_POETRY } from '../../../constant/constants';
+import { TANG_POETRY, SONG_CI } from '../../../constant/constants';
 
 const { width } = Dimensions.get('window');
 
@@ -18,8 +18,8 @@ interface State {
     search: string,
     banners: any,
     categories: any,
-    featuredPoetry: any,
     recentPoetry: any,
+    recentCi: any,
 }
 class HomeScreen extends Component<Props,State> {
     constructor(props:any) {
@@ -50,15 +50,8 @@ class HomeScreen extends Component<Props,State> {
                 { id: 7, name: '宋诗', icon: 'basketball-ball', color: '#00b894', url: 'FairyTaleList' },
                 { id: 8, name: '宋词', icon: 'music', color: '#6c5ce7' },
             ],
-            featuredPoetry: {
-                title: '春晓',
-                author: '孟浩然',
-                dynasty: '唐',
-                content: '春眠不觉晓，处处闻啼鸟。夜来风雨声，花落知多少。',
-                type: '五言绝句',
-                backgroundImage: 'https://example.com/image2.jpg'
-            },
-            recentPoetry: []
+            recentPoetry: [],
+            recentCi: [],
         };
     }
 
@@ -67,6 +60,7 @@ class HomeScreen extends Component<Props,State> {
         const firstFivePoetryItems = TANG_POETRY.slice(0, 5);
         this.setState({
             recentPoetry: firstFivePoetryItems,
+            recentCi: SONG_CI.slice(0, 5),
         })
     }
 
@@ -133,7 +127,7 @@ class HomeScreen extends Component<Props,State> {
     // 渲染诗词卡片
     renderPoetryCard = (poetry:any, index:any) => {
         return (
-            <Card key={poetry.id} containerStyle={styles.poetryCard}>
+            <Card key={"poetry_" + index} containerStyle={styles.poetryCard}>
                 <View style={styles.poetryHeader}>
                     <Avatar
                         title={poetry.detail_author && poetry.detail_author.length > 0 ? poetry.detail_author[0].charAt(0) : "佚"}
@@ -191,6 +185,7 @@ class HomeScreen extends Component<Props,State> {
         return (
             <View style={[styles.container, { backgroundColor: currentTheme.colors.background }]}>
                 <ScrollView
+                 showsVerticalScrollIndicator={false}
                     refreshControl={
                         <RefreshControl
                             refreshing={this.state.refreshing}
@@ -229,23 +224,28 @@ class HomeScreen extends Component<Props,State> {
 
                     {/* 分类导航 */}
                     <Card containerStyle={[styles.card, { backgroundColor: currentTheme.colors.cardBackground }]}>
-                        <Text style={[styles.sectionTitle, { color: currentTheme.colors.text }]}>书籍</Text>
+                        <Text style={[styles.sectionTitle, { color: currentTheme.colors.text }]}>类别</Text>
                         <View style={[styles.categoriesContainer, styles.mt10]}>
                             {this.state.categories.map(this.renderCategoryItem)}
                         </View>
                     </Card>
 
-                    {/* 最近更新 */}
+                    {/* 唐诗 */}
                     <View style={styles.section}>
                         <View style={styles.sectionHeader}>
-                            <Text style={styles.sectionTitle}>最近更新</Text>
-                            <Button
-                                title="查看全部"
-                                type="clear"
-                                titleStyle={styles.moreButton}
-                            />
+                            <Text style={styles.sectionTitle}>唐诗</Text>
+                            <Text style={styles.sectionTitle}>更多</Text>
                         </View>
                         {this.state.recentPoetry.map(this.renderPoetryCard)}
+                    </View>
+
+                    {/* 宋词 */}
+                    <View style={styles.section}>
+                        <View style={styles.sectionHeader}>
+                            <Text style={styles.sectionTitle}>宋词</Text>
+                            <Text style={styles.sectionTitle}>更多</Text>
+                        </View>
+                        {this.state.recentCi.map(this.renderPoetryCard)}
                     </View>
                 </ScrollView>
             </View>
@@ -299,16 +299,17 @@ const styles = StyleSheet.create({
         borderRadius: 10,
         margin: 10,
         padding: 15,
-        marginBottom: 10,
+    },
+    section: {
+        // marginHorizontal: 15,
     },
     sectionHeader: {
         flexDirection: 'row',
         justifyContent: 'space-between',
         alignItems: 'center',
-        marginBottom: 15,
     },
     sectionTitle: {
-        fontSize: 18,
+        fontSize: 16,
         fontWeight: 'bold',
     },
     categoriesContainer: {
@@ -333,154 +334,14 @@ const styles = StyleSheet.create({
         fontSize: 12,
         textAlign: 'center',
     },
-    promotionsContainer: {
-        flexDirection: 'row',
-        flexWrap: 'wrap',
-        justifyContent: 'space-between',
-    },
-    promotionItem: {
-        width: '48%',
-        flexDirection: 'row',
-        alignItems: 'center',
-        backgroundColor: '#f9f9f9',
-        padding: 10,
-        borderRadius: 8,
-        marginBottom: 10,
-    },
-    promotionIcon: {
-        marginRight: 10,
-    },
-    promotionInfo: {
-        flex: 1,
-    },
-    promotionTitle: {
-        fontSize: 14,
-        fontWeight: 'bold',
-        marginBottom: 2,
-    },
-    promotionSubtitle: {
-        fontSize: 12,
-        color: '#666',
-    },
-    productsContainer: {
-        flexDirection: 'row',
-    },
-    productItem: {
-        width: 150,
-        marginRight: 10,
-    },
-    productCard: {
-        padding: 0,
-        borderRadius: 8,
-        margin: 0,
-        width: 150,
-    },
-    productImage: {
-        width: '100%',
-        height: 120,
-        borderTopLeftRadius: 8,
-        borderTopRightRadius: 8,
-    },
-    productInfo: {
-        padding: 10,
-    },
-    productName: {
-        fontSize: 14,
-        fontWeight: 'bold',
-        marginBottom: 5,
-    },
-    productRating: {
-        flexDirection: 'row',
-        alignItems: 'center',
-        marginBottom: 5,
-    },
-    ratingText: {
-        fontSize: 12,
-        marginLeft: 3,
-        color: '#666',
-    },
-    productPrice: {
-        fontSize: 16,
-        fontWeight: 'bold',
-        color: '#e17055',
-    },
-    countdown: {
-        flexDirection: 'row',
-        alignItems: 'center',
-    },
-    countdownText: {
-        fontSize: 12,
-        marginRight: 5,
-        color: '#666',
-    },
-    timeBox: {
-        backgroundColor: '#333',
-        paddingHorizontal: 4,
-        paddingVertical: 2,
-        borderRadius: 4,
-        marginHorizontal: 2,
-    },
-    timeText: {
-        color: 'white',
-        fontSize: 12,
-        fontWeight: 'bold',
-    },
-    colon: {
-        marginHorizontal: 2,
-        fontWeight: 'bold',
-    },
-    flashSaleCard: {
-        margin: 0,
-        padding: 0,
-    },
-    featuredTile: {
-        margin: 10,
-        borderRadius: 12,
-        overflow: 'hidden'
-    },
-    featuredTitle: {
-        fontSize: 24,
-        fontWeight: 'bold',
-        color: '#FFF',
-        textShadowRadius: 10
-    },
-    featuredCaption: {
-        fontSize: 16,
-        color: '#FFF',
-        textShadowColor: 'rgba(0, 0, 0, 0.75)',
-        textShadowOffset: { width: -1, height: 1 },
-        textShadowRadius: 10
-    },
-    featuredContent: {
-        padding: 10,
-        backgroundColor: 'rgba(0, 0, 0, 0.6)',
-        borderRadius: 8,
-        marginTop: 10
-    },
-    featuredText: {
-        color: '#FFF',
-        fontSize: 14,
-        lineHeight: 20,
-        marginBottom: 10
-    },
-    readButton: {
-        backgroundColor: '#8B4513',
-        borderRadius: 20,
-        paddingHorizontal: 20
-    },
-    readButtonText: {
-        fontSize: 14,
-        fontWeight: 'bold'
-    },
     poetryCard: {
-        borderRadius: 12,
-        marginBottom: 10,
+        borderRadius: 10,
         padding: 15
     },
     poetryHeader: {
         flexDirection: 'row',
         alignItems: 'center',
-        marginBottom: 10
+        marginBottom: 5
     },
     avatar: {
         marginRight: 10,
@@ -1426,382 +1287,3 @@ export default connect(mapStateToProps)(HomeScreen);
 
 
 
-// import React, { Component } from 'react';
-// import {
-//     View,
-//     Text,
-//     ScrollView,
-//     StyleSheet,
-//     Dimensions,
-//     ImageBackground
-// } from 'react-native';
-// import {
-//     Header,
-//     Card,
-//     Button,
-//     Icon,
-//     SearchBar,
-//     Tile,
-//     Avatar
-// } from 'react-native-elements';
-
-// // 诗词数据
-// const poetryData = [
-//     {
-//         id: 1,
-//         title: '静夜思',
-//         author: '李白',
-//         dynasty: '唐',
-//         content: '床前明月光，疑是地上霜。举头望明月，低头思故乡。',
-//         type: '五言绝句',
-//         backgroundImage: 'https://example.com/image1.jpg'
-//     },
-//     {
-//         id: 2,
-//         title: '春晓',
-//         author: '孟浩然',
-//         dynasty: '唐',
-//         content: '春眠不觉晓，处处闻啼鸟。夜来风雨声，花落知多少。',
-//         type: '五言绝句',
-//         backgroundImage: 'https://example.com/image2.jpg'
-//     },
-//     {
-//         id: 3,
-//         title: '水调歌头',
-//         author: '苏轼',
-//         dynasty: '宋',
-//         content: '明月几时有？把酒问青天。不知天上宫阙，今夕是何年。',
-//         type: '词',
-//         backgroundImage: 'https://example.com/image3.jpg'
-//     }
-// ];
-
-// // 分类数据
-// const categories = [
-//     { name: '唐诗', icon: 'book', count: 356 },
-//     { name: '宋词', icon: 'format-quote', count: 289 },
-//     { name: '元曲', icon: 'music-note', count: 156 },
-//     { name: '古诗', icon: 'school', count: 432 }
-// ];
-
-// class PoetryApp extends Component {
-//     constructor(props) {
-//         super(props);
-//         this.state = {
-//             search: '',
-//             featuredPoetry: poetryData[0],
-//             recentPoetry: poetryData,
-//             categories: categories
-//         };
-//     }
-
-//     // 搜索处理
-//     updateSearch = (search) => {
-//         this.setState({ search });
-//         // 这里可以添加搜索逻辑
-//     };
-
-//     // 渲染分类卡片
-//     renderCategoryCard = (category, index) => {
-//         return (
-//             <Card
-//                 key={index}
-//                 containerStyle={styles.categoryCard}
-//             >
-//                 <View style={styles.categoryContent}>
-//                     <Icon
-//                         name={category.icon}
-//                         type="material"
-//                         size={30}
-//                         color="#8B4513"
-//                     />
-//                     <Text style={styles.categoryName}>{category.name}</Text>
-//                     <Text style={styles.categoryCount}>{category.count}首</Text>
-//                 </View>
-//             </Card>
-//         );
-//     };
-
-//     // 渲染诗词卡片
-//     renderPoetryCard = (poetry, index) => {
-//         return (
-//             <Card key={poetry.id} containerStyle={styles.poetryCard}>
-//                 <View style={styles.poetryHeader}>
-//                     <Avatar
-//                         title={poetry.author.charAt(0)}
-//                         size="small"
-//                         rounded
-//                         containerStyle={styles.avatar}
-//                     />
-//                     <View>
-//                         <Text style={styles.poetryTitle}>{poetry.title}</Text>
-//                         <Text style={styles.poetryAuthor}>
-//                             {poetry.author} · {poetry.dynasty}
-//                         </Text>
-//                     </View>
-//                 </View>
-//                 <Text style={styles.poetryContent} numberOfLines={3}>
-//                     {poetry.content}
-//                 </Text>
-//                 <View style={styles.poetryFooter}>
-//                     <Text style={styles.poetryType}>{poetry.type}</Text>
-//                     <Button
-//                         title="赏析"
-//                         type="clear"
-//                         titleStyle={styles.appreciateButton}
-//                         icon={
-//                             <Icon
-//                                 name="arrow-forward"
-//                                 size={16}
-//                                 color="#8B4513"
-//                                 style={{ marginLeft: 5 }}
-//                             />
-//                         }
-//                         iconRight
-//                     />
-//                 </View>
-//             </Card>
-//         );
-//     };
-
-//     render() {
-//         const { search, featuredPoetry, recentPoetry, categories } = this.state;
-
-//         return (
-//             <View style={styles.container}>
-//                 <Header
-//                     placement="left"
-//                     leftComponent={{
-//                         icon: 'menu',
-//                         color: '#fff',
-//                         onPress: () => console.log('菜单点击')
-//                     }}
-//                     centerComponent={{
-//                         text: '诗词鉴赏',
-//                         style: { color: '#fff', fontSize: 18, fontWeight: 'bold' }
-//                     }}
-//                     rightComponent={{
-//                         icon: 'person',
-//                         color: '#fff',
-//                         onPress: () => console.log('个人中心点击')
-//                     }}
-//                     backgroundColor="#8B4513"
-//                 />
-
-//                 <ScrollView style={styles.scrollView}>
-//                     {/* 搜索栏 */}
-//                     <SearchBar
-//                         placeholder="搜索诗词、作者..."
-//                         onChangeText={this.updateSearch}
-//                         value={search}
-//                         containerStyle={styles.searchBar}
-//                         inputContainerStyle={styles.searchInput}
-//                         lightTheme
-//                         round
-//                     />
-
-//                     {/* 推荐诗词 */}
-//                     <Tile
-//                         imageSrc={{ uri: featuredPoetry.backgroundImage }}
-//                         title={featuredPoetry.title}
-//                         titleStyle={styles.featuredTitle}
-//                         caption={featuredPoetry.author + ' · ' + featuredPoetry.dynasty}
-//                         captionStyle={styles.featuredCaption}
-//                         featured
-//                         containerStyle={styles.featuredTile}
-//                         activeOpacity={0.8}
-//                     >
-//                         <View style={styles.featuredContent}>
-//                             <Text style={styles.featuredText} numberOfLines={2}>
-//                                 {featuredPoetry.content}
-//                             </Text>
-//                             <Button
-//                                 title="阅读全文"
-//                                 buttonStyle={styles.readButton}
-//                                 titleStyle={styles.readButtonText}
-//                             />
-//                         </View>
-//                     </Tile>
-
-//                     {/* 分类导航 */}
-//                     <View style={styles.section}>
-//                         <Text style={styles.sectionTitle}>诗词分类</Text>
-//                         <View style={styles.categoriesContainer}>
-//                             {categories.map(this.renderCategoryCard)}
-//                         </View>
-//                     </View>
-
-//                     {/* 最近更新 */}
-//                     <View style={styles.section}>
-//                         <View style={styles.sectionHeader}>
-//                             <Text style={styles.sectionTitle}>最近更新</Text>
-//                             <Button
-//                                 title="查看全部"
-//                                 type="clear"
-//                                 titleStyle={styles.moreButton}
-//                             />
-//                         </View>
-//                         {recentPoetry.map(this.renderPoetryCard)}
-//                     </View>
-//                 </ScrollView>
-//             </View>
-//         );
-//     }
-// }
-
-// const styles = StyleSheet.create({
-//     container: {
-//         flex: 1,
-//         backgroundColor: '#F5F5F5'
-//     },
-//     scrollView: {
-//         flex: 1
-//     },
-//     searchBar: {
-//         backgroundColor: 'transparent',
-//         borderTopWidth: 0,
-//         borderBottomWidth: 0,
-//         paddingHorizontal: 10,
-//         marginTop: 10
-//     },
-//     searchInput: {
-//         backgroundColor: '#FFF',
-//         borderRadius: 25
-//     },
-//     featuredTile: {
-//         margin: 10,
-//         borderRadius: 12,
-//         overflow: 'hidden'
-//     },
-//     featuredTitle: {
-//         fontSize: 24,
-//         fontWeight: 'bold',
-//         color: '#FFF',
-//         textShadowColor: 'rgba(0, 0, 0, 0.75)',
-//         textShadowOffset: { width: -1, height: 1 },
-//         textShadowRadius: 10
-//     },
-//     featuredCaption: {
-//         fontSize: 16,
-//         color: '#FFF',
-//         textShadowColor: 'rgba(0, 0, 0, 0.75)',
-//         textShadowOffset: { width: -1, height: 1 },
-//         textShadowRadius: 10
-//     },
-//     featuredContent: {
-//         padding: 10,
-//         backgroundColor: 'rgba(0, 0, 0, 0.6)',
-//         borderRadius: 8,
-//         marginTop: 10
-//     },
-//     featuredText: {
-//         color: '#FFF',
-//         fontSize: 14,
-//         lineHeight: 20,
-//         marginBottom: 10
-//     },
-//     readButton: {
-//         backgroundColor: '#8B4513',
-//         borderRadius: 20,
-//         paddingHorizontal: 20
-//     },
-//     readButtonText: {
-//         fontSize: 14,
-//         fontWeight: 'bold'
-//     },
-//     section: {
-//         marginVertical: 10,
-//         paddingHorizontal: 10
-//     },
-//     sectionHeader: {
-//         flexDirection: 'row',
-//         justifyContent: 'space-between',
-//         alignItems: 'center',
-//         marginBottom: 10
-//     },
-//     sectionTitle: {
-//         fontSize: 20,
-//         fontWeight: 'bold',
-//         color: '#333',
-//         marginBottom: 10
-//     },
-//     moreButton: {
-//         color: '#8B4513',
-//         fontSize: 14
-//     },
-//     categoriesContainer: {
-//         flexDirection: 'row',
-//         flexWrap: 'wrap',
-//         justifyContent: 'space-between'
-//     },
-//     categoryCard: {
-//         width: Dimensions.get('window').width / 2 - 20,
-//         borderRadius: 12,
-//         marginBottom: 10,
-//         padding: 15
-//     },
-//     categoryContent: {
-//         alignItems: 'center'
-//     },
-//     categoryName: {
-//         fontSize: 16,
-//         fontWeight: 'bold',
-//         color: '#333',
-//         marginTop: 8
-//     },
-//     categoryCount: {
-//         fontSize: 12,
-//         color: '#666',
-//         marginTop: 4
-//     },
-//     poetryCard: {
-//         borderRadius: 12,
-//         marginBottom: 10,
-//         padding: 15
-//     },
-//     poetryHeader: {
-//         flexDirection: 'row',
-//         alignItems: 'center',
-//         marginBottom: 10
-//     },
-//     avatar: {
-//         marginRight: 10,
-//         backgroundColor: '#8B4513'
-//     },
-//     poetryTitle: {
-//         fontSize: 18,
-//         fontWeight: 'bold',
-//         color: '#333'
-//     },
-//     poetryAuthor: {
-//         fontSize: 14,
-//         color: '#666',
-//         marginTop: 2
-//     },
-//     poetryContent: {
-//         fontSize: 16,
-//         lineHeight: 24,
-//         color: '#444',
-//         fontStyle: 'italic',
-//         marginBottom: 10
-//     },
-//     poetryFooter: {
-//         flexDirection: 'row',
-//         justifyContent: 'space-between',
-//         alignItems: 'center'
-//     },
-//     poetryType: {
-//         fontSize: 12,
-//         color: '#8B4513',
-//         backgroundColor: '#F0E6D2',
-//         paddingHorizontal: 8,
-//         paddingVertical: 4,
-//         borderRadius: 12
-//     },
-//     appreciateButton: {
-//         color: '#8B4513',
-//         fontSize: 14
-//     }
-// });
-
-// export default PoetryApp;

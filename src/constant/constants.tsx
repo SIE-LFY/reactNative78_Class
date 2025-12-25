@@ -121,8 +121,14 @@ export const THEMES:any = {
     },
 };
 
-// 74首唐诗的 JSON 数据（五言、七言律诗，含翻译）
-export const TANG_POETRY: any = require('../data/TangPoetry.json');
+// 唐诗
+export const TANG_POETRY: any = require('../data/poetryCi/TangPoetry.json');
+// 宋诗
+export const SONG_POETRY: any = require('../data/poetryCi/SongPoetry.json');
+// 唐词
+export const TANG_CI: any = require('../data/poetryCi/TangCi.json');
+// 宋词
+export const SONG_CI: any = require('../data/poetryCi/SongCi.json');
 
 // 中国历代年表
 export const DYNASTIES_MAJOR_EVENTS: any = require('../data/DynastiesAndMajorEvents.json');

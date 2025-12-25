@@ -113,7 +113,7 @@ class LyricPoetryList extends React.Component<Props, State> {
                             this.props.navigation.navigate('SearchPoetryList', {
                                 content: name,
                             })
-                        }} key={index} style={styles.commonItem}>
+                        }} key={'CommonCiPai'+'_'+index} style={styles.commonItem}>
                             <Text style={styles.commonText}>{name}</Text>
                         </TouchableOpacity>
                     ))}
