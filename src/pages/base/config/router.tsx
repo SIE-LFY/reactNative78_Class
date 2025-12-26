@@ -6,6 +6,8 @@ import Login from '../login/Login';
 import MyProfile from '../my/MyProfile';
 import DynastyList from '../dynasty/DynastyList';
 import DynastySong from '../dynasty/DynastySong';
+
+import PoetryGrid from '../poetry/PoetryGrid';
 import LyricPoetryList from '../poetry/LyricPoetryList';
 import PoetryDetail from '../poetry/PoetryDetail';
 import SearchPoetryList from '../poetry/SearchPoetryList';
@@ -64,6 +66,13 @@ const routes = [
     {
         name: 'LyricPoetryList',
         component: LyricPoetryList,
+        options: {
+            headerShown: false,
+        }
+    },
+    {
+        name: 'PoetryGrid',
+        component: PoetryGrid,
         options: {
             headerShown: false,
         }
