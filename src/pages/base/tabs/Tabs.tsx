@@ -33,8 +33,10 @@ class Tabs extends React.Component<Props, States> {
     render() {
         return (
             <LinearGradient
-                colors={['#8B4513', '#efd4b9']}
                 style={styles.container}
+                colors={['#8B4513', '#f5ede4', '#f2e6d9']}
+                start={{ x: 0, y: 0 }}
+                end={{ x: 0, y: 1 }}
             >
                 <SafeAreaView style={[styles.container,]}>
                     <Tab.Navigator
@@ -59,9 +61,11 @@ class Tabs extends React.Component<Props, States> {
                             component={Home}
                             options={{
                                 tabBarLabel: i18next.t('home'),
-                                tabBarIcon: ({ color }) => (
-                                    <SvgIcon name={'my'} size={22} color={color} />
-                                ),
+                                tabBarIcon: ({ color }) => {
+                                    console.log("======color:",color)
+                                return (
+                                    <SvgIcon name={'home'} size={26} color={color} />
+                                )},
                             }}
                         />
                         <Tab.Screen
@@ -70,7 +74,7 @@ class Tabs extends React.Component<Props, States> {
                             options={{
                                 tabBarLabel: i18next.t('category'),
                                 tabBarIcon: ({ color }) => (
-                                    <SvgIcon name={'my'} size={22} color={color} />
+                                    <SvgIcon name={'category'} size={26} color={color} />
                                 ),
                             }}
                         />
@@ -80,7 +84,7 @@ class Tabs extends React.Component<Props, States> {
                             options={{
                                 tabBarLabel: i18next.t('profile'),
                                 tabBarIcon: ({ color }) => (
-                                    <SvgIcon name={'my'} size={22} color={color} />
+                                    <SvgIcon name={'my'} size={26} color={color} />
                                 ),
                             }}
                         />
@@ -131,8 +135,8 @@ function CustomTabBar({ state, descriptors, navigation }:any) {
                         ]}
                     >
                         <View style={styles.tabContent}>
-                            {tabBarIcon && tabBarIcon({ color: isFocused ? '#222' : '#aaa', size: 22 })}
-                            <Text style={{ color: isFocused ? '#222' : '#aaa', fontSize: 14, fontWeight: '600', marginTop: 7 }}>
+                            {tabBarIcon && tabBarIcon({ color: isFocused ? '#8B4513' : '#aaa', size: 22 })}
+                            <Text style={{ color: isFocused ? '#8B4513' : '#aaa', fontSize: 14, fontWeight: '600', marginTop: 7 }}>
                                 {label}
                             </Text>
                         </View>
@@ -149,7 +153,6 @@ const styles = StyleSheet.create({
     },
     tabBar: {
         flexDirection: 'row',
-        backgroundColor: '#efd4b9',
     },
     tabItem: {
         flex: 1,
