@@ -99,6 +99,9 @@ class PoetryGrid extends Component<Props, State> {
 
     handleItemPress = (category:any) => {
         // 这里可以添加导航到详情页的逻辑
+        this.props.navigation.navigate("PoetryList",{
+            category
+        })
     };
 
     renderCategoryItem = (category:any) => {

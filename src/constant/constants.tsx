@@ -121,6 +121,8 @@ export const THEMES:any = {
     },
 };
 
+// 诗经
+export const CLASSIC_POETRY: any = require('../data/poetryCi/Shijing.json');
 // 唐诗
 export const TANG_POETRY: any = require('../data/poetryCi/TangPoetry.json');
 // 宋诗
