@@ -25,11 +25,13 @@ const poetryList = CLASSIC_POETRY;
 
 interface Props {
     navigation: any,
+    route: any,
 }
 
 interface State {
     searchText: any,
     poetryList: any,
+    category: any,
 }
 
 class PoetryList extends Component<Props, State>  {
@@ -38,6 +40,7 @@ class PoetryList extends Component<Props, State>  {
         this.state = {
             searchText: '',
             poetryList: [],
+            category: this.props.route && this.props.route.params && this.props.route.params.category ? this.props.route.params.category : {},
         };
     }
 
@@ -86,16 +89,16 @@ class PoetryList extends Component<Props, State>  {
                         </View>
                     </View>
 
-                    <Text style={styles.chapter}>{item.chapter}</Text>
+                    <Text style={styles.chapter}>{item.chapter} · {item.section}</Text>
 
                     <Divider style={styles.divider} />
 
                     <Text style={styles.content} numberOfLines={2}>
-                        {item.content}
+                        {item.detail_text}
                     </Text>
 
                     <Text style={styles.translation} numberOfLines={2}>
-                        {item.translation}
+                        {item.detail_background_text}
                     </Text>
 
                     <View style={styles.cardFooter}>
@@ -108,7 +111,7 @@ class PoetryList extends Component<Props, State>  {
                                 <Icon name="star" type="font-awesome" size={14} color="#F39C12" />
                                 <Text style={styles.metaText}>{item.rating}</Text>
                             </View>
-                            <Text style={styles.dynasty}>{item.dynasty}</Text>
+                            <Text style={styles.dynasty}>{item.detail_dynasty}</Text>
                         </View>
 
                         <Button
@@ -126,7 +129,6 @@ class PoetryList extends Component<Props, State>  {
 
     render() {
         const { searchText } = this.state;
-        console.log("=====", poetryList)
 
         return (
             <View style={styles.container}>

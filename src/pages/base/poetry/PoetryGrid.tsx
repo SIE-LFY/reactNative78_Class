@@ -9,6 +9,7 @@ import {
     Image
 } from 'react-native';
 import { Card, Icon, Header } from 'react-native-elements';
+import { CLASSIC_POETRY } from '../../../constant/constants';
 
 const { width } = Dimensions.get('window');
 const COLUMNS = 2;
