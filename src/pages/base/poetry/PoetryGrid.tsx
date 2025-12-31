@@ -39,6 +39,14 @@ class PoetryGrid extends Component<Props, State> {
                     color: '#FF6B6B'
                 },
                 {
+                    id: 9,
+                    title: '论语',
+                    count: '20篇',
+                    description: '孔子及其弟子言行录',
+                    icon: require('../../../assets/images/poetry/lunyu.png'),
+                    color: '#4ECDC4'
+                },
+                {
                     id: 2,
                     title: '尚书',
                     count: '58篇',

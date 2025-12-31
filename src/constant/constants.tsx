@@ -123,6 +123,10 @@ export const THEMES:any = {
 
 // 诗经
 export const CLASSIC_POETRY: any = require('../data/poetryCi/Shijing.json');
+// 论语
+export const LUN_YU: any = require('../data/poetryCi/Lunyu.json');
+// 尚书
+export const SHANG_SHU: any = require('../data/poetryCi/Shangshu.json');
 // 唐诗
 export const TANG_POETRY: any = require('../data/poetryCi/TangPoetry.json');
 // 宋诗

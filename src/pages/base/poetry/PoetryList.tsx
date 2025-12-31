@@ -19,9 +19,7 @@ import {
     Icon,
     Divider,
 } from 'react-native-elements';
-import { CLASSIC_POETRY } from '../../../constant/constants';
-
-const poetryList = CLASSIC_POETRY;
+import { CLASSIC_POETRY, LUN_YU } from '../../../constant/constants';
 
 interface Props {
     navigation: any,
@@ -45,6 +43,12 @@ class PoetryList extends Component<Props, State>  {
     }
 
     componentDidMount() {
+        let poetryList:any = [];
+        if (this.state.category.title=='诗经') {
+            poetryList = CLASSIC_POETRY
+        } else if (this.state.category.title == '论语') {
+            poetryList = LUN_YU
+        }
         this.setState({
             poetryList: poetryList,
         })
@@ -55,16 +59,16 @@ class PoetryList extends Component<Props, State>  {
     handleSearch = (text: any) => {
         this.setState({ searchText: text });
 
-        if (text.trim() === '') {
-            this.setState({ poetryList: poetryList });
-            return;
-        }
+        // if (text.trim() === '') {
+        //     this.setState({ poetryList: poetryList });
+        //     return;
+        // }
 
-        const filteredIdioms = poetryList.filter((poetry: any) =>
-            poetry.title.toLowerCase().includes(text.toLowerCase())
-        );
+        // const filteredIdioms = poetryList.filter((poetry: any) =>
+        //     poetry.title.toLowerCase().includes(text.toLowerCase())
+        // );
 
-        this.setState({ poetryList: filteredIdioms });
+        // this.setState({ poetryList: filteredIdioms });
     };
 
     // 显示详情
@@ -140,7 +144,7 @@ class PoetryList extends Component<Props, State>  {
                         onPress: () => this.props.navigation?.goBack()
                     }}
                     centerComponent={{
-                        text: "诗词歌赋",
+                        text: this.state.category.title || "诗词歌赋",
                         style: { color: '#fff', fontSize: 18, fontWeight: 'bold' }
                     }}
                     backgroundColor="#8B4513"
@@ -158,7 +162,7 @@ class PoetryList extends Component<Props, State>  {
 
                 {/* 诗词列表 */}
                 <FlatList
-                    data={poetryList}
+                    data={this.state.poetryList}
                     renderItem={this.renderPoetryItem}
                     keyExtractor={(item, index) => item.title + index}
                     contentContainerStyle={styles.listContainer}
