@@ -333,7 +333,8 @@ class AncientLiteratureApp extends Component<Props, State>  {
                             id: 5,
                             title: '道德经',
                             description: '道家哲学经典',
-                            image: 'https://via.placeholder.com/150x100/FECA57/FFFFFF?text=道德经'
+                            count: '81篇',
+                            image: require('../../../assets/images/poetry/daodejing.png'),
                         },
                         {
                             id: 6,

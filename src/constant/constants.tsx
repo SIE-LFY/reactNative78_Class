@@ -130,6 +130,8 @@ export const LUN_YU: any = require('../data/preQin/Lunyu.json');
 export const DA_XUE: any = require('../data/preQin/Daxue.json');
 // 尚书
 export const SHANG_SHU: any = require('../data/preQin/Shangshu.json');
+// 道德经
+export const DAO_DE_JING: any = require('../data/preQin/Daodejing.json');
 
 
 // 唐诗

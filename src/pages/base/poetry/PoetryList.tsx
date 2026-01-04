@@ -19,7 +19,7 @@ import {
     Icon,
     Divider,
 } from 'react-native-elements';
-import { CLASSIC_POETRY, LUN_YU, DA_XUE } from '../../../constant/constants';
+import { CLASSIC_POETRY, LUN_YU, DA_XUE, DAO_DE_JING } from '../../../constant/constants';
 
 interface Props {
     navigation: any,
@@ -50,6 +50,8 @@ class PoetryList extends Component<Props, State>  {
             poetryList = LUN_YU
         } else if (this.state.category.title == '大学') {
             poetryList = DA_XUE
+        } else if (this.state.category.title == '道德经') {
+            poetryList = DAO_DE_JING
         }
         this.setState({
             poetryList: poetryList,
@@ -89,45 +91,23 @@ class PoetryList extends Component<Props, State>  {
                 onPress={() => this.showPoetryDetail(item)}
             >
                 <Card containerStyle={styles.card}>
-                    <View style={styles.cardHeader}>
-                        <View style={styles.titleContainer}>
-                            <Text style={styles.poemTitle}>{item.title}</Text>
-                        </View>
-                    </View>
-
-                    <Text style={styles.chapter}>{item.chapter} · {item.section}</Text>
-
-                    <Divider style={styles.divider} />
-
-                    <Text style={styles.content} numberOfLines={2}>
-                        {item.detail_text}
-                    </Text>
-
-                    <Text style={styles.translation} numberOfLines={2}>
-                        {item.detail_background_text}
-                    </Text>
-
-                    <View style={styles.cardFooter}>
-                        <View style={styles.metaInfo}>
-                            <View style={styles.metaItem}>
-                                <Icon name="eye" type="font-awesome" size={14} color="#7F8C8D" />
-                                <Text style={styles.metaText}>{item.views}</Text>
+                    <TouchableOpacity onPress={() => this.showPoetryDetail(item)}>
+                        <View style={styles.cardHeader}>
+                            <View style={styles.titleContainer}>
+                                <Text style={styles.poemTitle}>{item.title}</Text>
+                                <Text style={styles.dynasty}>{item.detail_dynasty}</Text>
                             </View>
-                            <View style={styles.metaItem}>
-                                <Icon name="star" type="font-awesome" size={14} color="#F39C12" />
-                                <Text style={styles.metaText}>{item.rating}</Text>
-                            </View>
-                            <Text style={styles.dynasty}>{item.detail_dynasty}</Text>
                         </View>
+                        <Text style={styles.chapter}>{item.chapter} · {item.section}</Text>
 
-                        <Button
-                            title="阅读全文"
-                            type="clear"
-                            titleStyle={styles.readButtonText}
-                            buttonStyle={styles.readButton}
-                            onPress={() => this.showPoetryDetail(item)}
-                        />
-                    </View>
+                        <Text style={styles.content} numberOfLines={2}>
+                            {item.detail_text}
+                        </Text>
+
+                        <Text style={styles.translation} numberOfLines={2}>
+                            {item.detail_background_text}
+                        </Text>
+                    </TouchableOpacity>
                 </Card>
             </TouchableOpacity>
         );
@@ -201,15 +181,21 @@ const styles = StyleSheet.create({
         paddingBottom: 20,
     },
     card: {
-        borderRadius: 10,
+        margin: 0,
+        padding: 0,
+        marginHorizontal: 10,
+        marginBottom: 10,
+        paddingHorizontal: 15,
+        paddingTop: 15,
+        paddingBottom: 15,
+        borderRadius: 12,
+        borderWidth: 1,
+        elevation: 2,
         shadowColor: '#000',
-        shadowOffset: { width: 0, height: 2 },
+        shadowOffset: { width: 0, height: 1 },
         shadowOpacity: 0.1,
         shadowRadius: 4,
-        elevation: 3,
-        marginHorizontal: 10,
-        marginVertical: 5,
-        padding: 0,
+        alignItems: 'center',
         overflow: 'hidden',
     },
     listItem: {
@@ -320,26 +306,6 @@ const styles = StyleSheet.create({
         marginBottom: 12,
         fontStyle: 'italic',
     },
-    cardFooter: {
-        flexDirection: 'row',
-        justifyContent: 'space-between',
-        alignItems: 'center',
-        marginTop: 5,
-    },
-    metaInfo: {
-        flexDirection: 'row',
-        alignItems: 'center',
-    },
-    metaItem: {
-        flexDirection: 'row',
-        alignItems: 'center',
-        marginRight: 15,
-    },
-    metaText: {
-        fontSize: 13,
-        color: '#7F8C8D',
-        marginLeft: 4,
-    },
     dynasty: {
         fontSize: 13,
         color: '#27AE60',
@@ -347,15 +313,6 @@ const styles = StyleSheet.create({
         paddingHorizontal: 8,
         paddingVertical: 2,
         borderRadius: 10,
-        fontWeight: '500',
-    },
-    readButton: {
-        paddingHorizontal: 0,
-        paddingVertical: 0,
-    },
-    readButtonText: {
-        fontSize: 14,
-        color: '#3498DB',
         fontWeight: '500',
     },
 });
