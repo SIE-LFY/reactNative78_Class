@@ -371,13 +371,13 @@ class AncientLiteratureApp extends Component<Props, State>  {
                             id: 1,
                             title: '唐诗',
                             description: '唐代诗歌精华',
-                            image: 'https://via.placeholder.com/150x100/45B7D1/FFFFFF?text=唐诗'
+                            image: require('../../../assets/images/poetry/tangshi.png'),
                         },
                         {
                             id: 2,
                             title: '宋词',
                             description: '宋代词作经典',
-                            image: 'https://via.placeholder.com/150x100/96CEB4/FFFFFF?text=宋词'
+                            image: require('../../../assets/images/poetry/songci.png')
                         }
                     ]
                 }
