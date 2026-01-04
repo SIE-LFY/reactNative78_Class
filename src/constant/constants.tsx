@@ -125,6 +125,8 @@ export const THEMES:any = {
 export const CLASSIC_POETRY: any = require('../data/poetryCi/Shijing.json');
 // 论语
 export const LUN_YU: any = require('../data/poetryCi/Lunyu.json');
+// 大学
+export const DA_XUE: any = require('../data/poetryCi/Daxue.json');
 // 尚书
 export const SHANG_SHU: any = require('../data/poetryCi/Shangshu.json');
 // 唐诗
