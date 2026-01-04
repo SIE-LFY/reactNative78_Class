@@ -121,14 +121,17 @@ export const THEMES:any = {
     },
 };
 
+//先秦散文
 // 诗经
-export const CLASSIC_POETRY: any = require('../data/poetryCi/Shijing.json');
+export const CLASSIC_POETRY: any = require('../data/preQin/Shijing.json');
 // 论语
-export const LUN_YU: any = require('../data/poetryCi/Lunyu.json');
+export const LUN_YU: any = require('../data/preQin/Lunyu.json');
 // 大学
-export const DA_XUE: any = require('../data/poetryCi/Daxue.json');
+export const DA_XUE: any = require('../data/preQin/Daxue.json');
 // 尚书
-export const SHANG_SHU: any = require('../data/poetryCi/Shangshu.json');
+export const SHANG_SHU: any = require('../data/preQin/Shangshu.json');
+
+
 // 唐诗
 export const TANG_POETRY: any = require('../data/poetryCi/TangPoetry.json');
 // 宋诗

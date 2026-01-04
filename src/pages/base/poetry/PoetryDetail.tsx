@@ -75,7 +75,7 @@ class PoetryDetail extends Component<Props, States> {
     renderAnnotation = (item: any, index: number) => (
         <View key={'annotation_' + index}>
             <View style={styles.annotationItem}>
-                {(item.includes('译文') || item.includes('注释')) ? null : <View style={styles.annotationDot} />}
+                {(item.includes('译文') || item.includes('注释') || item.includes('【读解】')) ? null : <View style={styles.annotationDot} />}
                 <Text style={styles.annotationMeaning}>{item}</Text>
             </View>
         </View>
