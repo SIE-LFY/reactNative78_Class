@@ -348,42 +348,49 @@ class AncientLiteratureApp extends Component<Props, State>  {
                             "title": "离骚",
                             "description": "屈原代表作",
                             "count": "1篇",
-                            "image": "https://via.placeholder.com/150x100/FF6B6B/FFFFFF?text=离骚"
+                            "image": require('../../../assets/images/poetry/lisao.png')
                         },
                         {
                             "id": 2,
                             "title": "九歌",
                             "description": "屈原作品集",
                             "count": "11篇",
-                            "image": "https://via.placeholder.com/150x100/4ECDC4/FFFFFF?text=九歌"
+                            "image": require('../../../assets/images/poetry/jiuge.png')
                         },
                         {
                             "id": 3,
                             "title": "天问",
                             "description": "屈原哲理长诗",
                             "count": "1篇",
-                            "image": "https://via.placeholder.com/150x100/45B7D1/FFFFFF?text=天问"
+                            "image": require('../../../assets/images/poetry/tianwen.png')
                         },
                         {
                             "id": 4,
                             "title": "九章",
                             "description": "屈原九篇作品",
                             "count": "9篇",
-                            "image": "https://via.placeholder.com/150x100/96CEB4/FFFFFF?text=九章"
+                            "image": require('../../../assets/images/poetry/jiuzhang.png')
                         },
                         {
                             "id": 5,
                             "title": "子虚赋",
                             "description": "司马相如名篇",
                             "count": "1篇",
-                            "image": "https://via.placeholder.com/150x100/FECA57/FFFFFF?text=子虚赋"
+                            "image": require('../../../assets/images/poetry/zixufu.png')
                         },
                         {
                             "id": 6,
                             "title": "上林赋",
                             "description": "司马相如名篇",
                             "count": "1篇",
-                            "image": "https://via.placeholder.com/150x100/FF9FF3/FFFFFF?text=上林赋"
+                            "image": require('../../../assets/images/poetry/shanglinfu.png'),
+                        },
+                        {
+                            "id": 7,
+                            "title": "两都赋",
+                            "description": "班固名篇",
+                            "count": "1篇",
+                            "image": require('../../../assets/images/poetry/shanglinfu.png'),
                         }
                     ]
                 },

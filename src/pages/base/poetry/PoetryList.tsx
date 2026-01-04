@@ -19,7 +19,7 @@ import {
     Icon,
     Divider,
 } from 'react-native-elements';
-import { CLASSIC_POETRY, LUN_YU, DA_XUE, DAO_DE_JING, LI_SAO } from '../../../constant/constants';
+import { CLASSIC_POETRY, LUN_YU, DA_XUE, DAO_DE_JING, LI_SAO, TIAN_WEN, JIU_ZHANG, ZI_XU_FU, LIANG_DU_FU } from '../../../constant/constants';
 
 interface Props {
     navigation: any,
@@ -56,7 +56,16 @@ class PoetryList extends Component<Props, State>  {
             poetryList = DAO_DE_JING
         } else if (this.state.category.title == '离骚') {
             poetryList = LI_SAO
+        } else if (this.state.category.title == '天问') {
+            poetryList = TIAN_WEN
+        } else if (this.state.category.title == '九章') {
+            poetryList = JIU_ZHANG
+        } else if (this.state.category.title == '子虚赋') {
+            poetryList = ZI_XU_FU
+        } else if (this.state.category.title == '两都赋') {
+            poetryList = LIANG_DU_FU
         }
+        
         this.setState({
             poetryList: poetryList,
             fullPoetryList: poetryList,

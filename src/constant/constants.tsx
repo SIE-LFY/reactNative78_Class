@@ -135,6 +135,14 @@ export const DAO_DE_JING: any = require('../data/preQin/Daodejing.json');
 
 // 离骚
 export const LI_SAO: any = require('../data/chuHan/Lisao.json');
+// 天问
+export const TIAN_WEN: any = require('../data/chuHan/Tianwen.json');
+// 九章
+export const JIU_ZHANG: any = require('../data/chuHan/Jiuzhang.json');
+// 子虚赋
+export const ZI_XU_FU: any = require('../data/chuHan/Zixufu.json');
+// 两都赋
+export const LIANG_DU_FU: any = require('../data/chuHan/Liangdufu.json');
 
 
 // 唐诗
