@@ -29,6 +29,7 @@ interface Props {
 interface State {
     searchText: any,
     poetryList: any,
+    fullPoetryList: any,
     category: any,
 }
 
@@ -38,6 +39,7 @@ class PoetryList extends Component<Props, State>  {
         this.state = {
             searchText: '',
             poetryList: [],
+            fullPoetryList: [],
             category: this.props.route && this.props.route.params && this.props.route.params.category ? this.props.route.params.category : {},
         };
     }
@@ -55,24 +57,21 @@ class PoetryList extends Component<Props, State>  {
         }
         this.setState({
             poetryList: poetryList,
+            fullPoetryList: poetryList,
         })
-        console.log(poetryList)
     }
 
     // 搜索功能
     handleSearch = (text: any) => {
         this.setState({ searchText: text });
-
-        // if (text.trim() === '') {
-        //     this.setState({ poetryList: poetryList });
-        //     return;
-        // }
-
-        // const filteredIdioms = poetryList.filter((poetry: any) =>
-        //     poetry.title.toLowerCase().includes(text.toLowerCase())
-        // );
-
-        // this.setState({ poetryList: filteredIdioms });
+        if (text.trim() === '') {
+            this.setState({ poetryList: this.state.fullPoetryList });
+            return;
+        }
+        const filteredIdioms = this.state.fullPoetryList.filter((poetry: any) =>
+            poetry.title.toLowerCase().includes(text.toLowerCase())
+        );
+        this.setState({ poetryList: filteredIdioms });
     };
 
     // 显示详情
@@ -269,7 +268,7 @@ const styles = StyleSheet.create({
     poemTitle: {
         fontSize: 20,
         fontWeight: 'bold',
-        color: '#2C3E50',
+        color: '#8B4513',
         marginRight: 10,
     },
     typeBadge: {
