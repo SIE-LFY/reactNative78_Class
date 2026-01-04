@@ -320,7 +320,7 @@ class AncientLiteratureApp extends Component<Props, State>  {
                             title: '大学',
                             description: '儒家经典四书之一',
                             count: '1篇',
-                            image: require('../../../assets/images/poetry/shijing.png'),
+                            image: require('../../../assets/images/poetry/daxue.png'),
                         },
                         {
                             id: 3,
@@ -335,12 +335,6 @@ class AncientLiteratureApp extends Component<Props, State>  {
                             description: '道家哲学经典',
                             count: '81篇',
                             image: require('../../../assets/images/poetry/daodejing.png'),
-                        },
-                        {
-                            id: 6,
-                            title: '其他典籍',
-                            description: '更多先秦著作',
-                            image: 'https://via.placeholder.com/150x100/FF9FF3/FFFFFF?text=其他'
                         }
                     ]
                 },
@@ -350,16 +344,46 @@ class AncientLiteratureApp extends Component<Props, State>  {
                     breakthrough: '开创了赋体文学，实现了诗歌向散文的过渡',
                     subcategories: [
                         {
-                            id: 1,
-                            title: '离骚',
-                            description: '屈原代表作',
-                            image: 'https://via.placeholder.com/150x100/FF6B6B/FFFFFF?text=离骚'
+                            "id": 1,
+                            "title": "离骚",
+                            "description": "屈原代表作",
+                            "count": "1篇",
+                            "image": "https://via.placeholder.com/150x100/FF6B6B/FFFFFF?text=离骚"
                         },
                         {
-                            id: 2,
-                            title: '子虚赋',
-                            description: '司马相如名篇',
-                            image: 'https://via.placeholder.com/150x100/4ECDC4/FFFFFF?text=子虚赋'
+                            "id": 2,
+                            "title": "九歌",
+                            "description": "屈原作品集",
+                            "count": "11篇",
+                            "image": "https://via.placeholder.com/150x100/4ECDC4/FFFFFF?text=九歌"
+                        },
+                        {
+                            "id": 3,
+                            "title": "天问",
+                            "description": "屈原哲理长诗",
+                            "count": "1篇",
+                            "image": "https://via.placeholder.com/150x100/45B7D1/FFFFFF?text=天问"
+                        },
+                        {
+                            "id": 4,
+                            "title": "九章",
+                            "description": "屈原九篇作品",
+                            "count": "9篇",
+                            "image": "https://via.placeholder.com/150x100/96CEB4/FFFFFF?text=九章"
+                        },
+                        {
+                            "id": 5,
+                            "title": "子虚赋",
+                            "description": "司马相如名篇",
+                            "count": "1篇",
+                            "image": "https://via.placeholder.com/150x100/FECA57/FFFFFF?text=子虚赋"
+                        },
+                        {
+                            "id": 6,
+                            "title": "上林赋",
+                            "description": "司马相如名篇",
+                            "count": "1篇",
+                            "image": "https://via.placeholder.com/150x100/FF9FF3/FFFFFF?text=上林赋"
                         }
                     ]
                 },

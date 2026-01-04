@@ -133,6 +133,9 @@ export const SHANG_SHU: any = require('../data/preQin/Shangshu.json');
 // 道德经
 export const DAO_DE_JING: any = require('../data/preQin/Daodejing.json');
 
+// 离骚
+export const LI_SAO: any = require('../data/chuHan/Lisao.json');
+
 
 // 唐诗
 export const TANG_POETRY: any = require('../data/poetryCi/TangPoetry.json');
