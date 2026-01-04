@@ -137,6 +137,8 @@ export const DAO_DE_JING: any = require('../data/preQin/Daodejing.json');
 export const LI_SAO: any = require('../data/chuHan/Lisao.json');
 // 天问
 export const TIAN_WEN: any = require('../data/chuHan/Tianwen.json');
+// 九歌
+export const JIU_GE: any = require('../data/chuHan/Jiuge.json');
 // 九章
 export const JIU_ZHANG: any = require('../data/chuHan/Jiuzhang.json');
 // 子虚赋

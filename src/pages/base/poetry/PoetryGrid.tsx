@@ -390,7 +390,7 @@ class AncientLiteratureApp extends Component<Props, State>  {
                             "title": "两都赋",
                             "description": "班固名篇",
                             "count": "1篇",
-                            "image": require('../../../assets/images/poetry/shanglinfu.png'),
+                            "image": require('../../../assets/images/poetry/liangdufu.png'),
                         }
                     ]
                 },
