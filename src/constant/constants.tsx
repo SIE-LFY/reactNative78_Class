@@ -143,6 +143,8 @@ export const JIU_GE: any = require('../data/chuHan/Jiuge.json');
 export const JIU_ZHANG: any = require('../data/chuHan/Jiuzhang.json');
 // 子虚赋
 export const ZI_XU_FU: any = require('../data/chuHan/Zixufu.json');
+// 上林赋
+export const SHANG_LIN_FU: any = require('../data/chuHan/Shanglinfu.json');
 // 两都赋
 export const LIANG_DU_FU: any = require('../data/chuHan/Liangdufu.json');
 

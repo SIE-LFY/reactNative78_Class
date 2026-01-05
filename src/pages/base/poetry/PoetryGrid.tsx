@@ -403,14 +403,32 @@ class AncientLiteratureApp extends Component<Props, State>  {
                             id: 1,
                             title: '唐诗',
                             description: '唐代诗歌精华',
+                            count: '5.5万首',
                             image: require('../../../assets/images/poetry/tangshi.png'),
+                        },
+                        {
+                            id: 4,
+                            title: '唐词',
+                            count: '2千首',
+                            description: '唐代词作品',
+                            image: require('../../../assets/images/poetry/tangci.png'),
+                            color: '#96CEB4'
                         },
                         {
                             id: 2,
                             title: '宋词',
+                            count: '2万首',
                             description: '宋代词作经典',
                             image: require('../../../assets/images/poetry/songci.png')
-                        }
+                        },
+                        {
+                            id: 5,
+                            title: '宋诗',
+                            count: '27万首',
+                            description: '宋代诗歌作品',
+                            image: require('../../../assets/images/poetry/songshi.png'),
+                            color: '#FFEAA7'
+                        },
                     ]
                 }
             }

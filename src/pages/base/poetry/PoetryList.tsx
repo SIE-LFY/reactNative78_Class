@@ -9,6 +9,7 @@ import {
     Dimensions,
     Alert,
     TouchableOpacity,
+    Platform,
 } from 'react-native';
 import {
     Header,
@@ -19,7 +20,10 @@ import {
     Icon,
     Divider,
 } from 'react-native-elements';
-import { CLASSIC_POETRY, LUN_YU, DA_XUE, DAO_DE_JING, LI_SAO, TIAN_WEN, JIU_GE, JIU_ZHANG, ZI_XU_FU, LIANG_DU_FU } from '../../../constant/constants';
+import {
+    CLASSIC_POETRY, LUN_YU, DA_XUE, DAO_DE_JING, LI_SAO, TIAN_WEN, JIU_GE, JIU_ZHANG, ZI_XU_FU, SHANG_LIN_FU, LIANG_DU_FU,
+    TANG_POETRY, SONG_POETRY, TANG_CI, SONG_CI
+} from '../../../constant/constants';
 
 interface Props {
     navigation: any,
@@ -33,6 +37,25 @@ interface State {
     category: any,
 }
 
+// 诗词类别映射
+const CATEGORY_MAP: { [key: string]: any } = {
+    '诗经': CLASSIC_POETRY,
+    '论语': LUN_YU,
+    '大学': DA_XUE,
+    '道德经': DAO_DE_JING,
+    '离骚': LI_SAO,
+    '天问': TIAN_WEN,
+    '九歌': JIU_GE,
+    '九章': JIU_ZHANG,
+    '子虚赋': ZI_XU_FU,
+    '上林赋': SHANG_LIN_FU,
+    '两都赋': LIANG_DU_FU,
+    '唐诗': TANG_POETRY,
+    '宋诗': SONG_POETRY,
+    '唐词': TANG_CI,
+    '宋词': SONG_CI,
+};
+
 class PoetryList extends Component<Props, State>  {
     constructor(props: Props) {
         super(props);
@@ -45,29 +68,8 @@ class PoetryList extends Component<Props, State>  {
     }
 
     componentDidMount() {
-        let poetryList:any = [];
-        if (this.state.category.title=='诗经') {
-            poetryList = CLASSIC_POETRY
-        } else if (this.state.category.title == '论语') {
-            poetryList = LUN_YU
-        } else if (this.state.category.title == '大学') {
-            poetryList = DA_XUE
-        } else if (this.state.category.title == '道德经') {
-            poetryList = DAO_DE_JING
-        } else if (this.state.category.title == '离骚') {
-            poetryList = LI_SAO
-        } else if (this.state.category.title == '天问') {
-            poetryList = TIAN_WEN
-        } else if (this.state.category.title == '九歌') {
-            poetryList = JIU_GE
-        } else if (this.state.category.title == '九章') {
-            poetryList = JIU_ZHANG
-        } else if (this.state.category.title == '子虚赋') {
-            poetryList = ZI_XU_FU
-        } else if (this.state.category.title == '两都赋') {
-            poetryList = LIANG_DU_FU
-        }
-        
+        const { category } = this.state;
+        const poetryList = CATEGORY_MAP[category.title] || [];
         this.setState({
             poetryList: poetryList,
             fullPoetryList: poetryList,
@@ -82,9 +84,28 @@ class PoetryList extends Component<Props, State>  {
             return;
         }
         const filteredIdioms = this.state.fullPoetryList.filter((poetry: any) =>
-            poetry.title.toLowerCase().includes(text.toLowerCase())
+            poetry.title.toLowerCase().includes(text.toLowerCase()) ||
+            (poetry.detail_author && poetry.detail_author.some((author: string) =>
+                author.toLowerCase().includes(text.toLowerCase())
+            )) ||
+            (poetry.detail_text && poetry.detail_text.toLowerCase().includes(text.toLowerCase()))
         );
         this.setState({ poetryList: filteredIdioms });
+    };
+
+    // 获取朝代颜色
+    getDynastyColor = (dynasty: string) => {
+        const colorMap: { [key: string]: string } = {
+            '先秦': '#8B4513',  // 古典棕色
+            '汉': '#B8860B',    // 暗金色
+            '魏晋': '#2F4F4F',  // 石板灰
+            '唐代': '#CD5C5C',    // 印度红
+            '宋代': '#228B22',    // 森林绿
+            '元朝': '#8B7355',    // 褐石色
+            '明朝': '#8B3A3A',    // 砖红色
+            '清朝': '#4A708B',    // 天空蓝灰
+        };
+        return colorMap[dynasty] || '#8B4513';
     };
 
     // 显示详情
@@ -97,31 +118,90 @@ class PoetryList extends Component<Props, State>  {
     // 渲染列表项
     renderPoetryItem = ({ item }: any,) => {
         return (
-            <TouchableOpacity
-                key={item.title}
-                activeOpacity={0.7}
-                onPress={() => this.showPoetryDetail(item)}
-            >
-                <Card containerStyle={styles.card}>
-                    <TouchableOpacity onPress={() => this.showPoetryDetail(item)}>
-                        <View style={styles.cardHeader}>
-                            <View style={styles.titleContainer}>
-                                <Text style={styles.poemTitle}>{item.title}</Text>
-                                <Text style={styles.dynasty}>{item.detail_dynasty}</Text>
+            <Card containerStyle={styles.card} key={item.title}>
+                <TouchableOpacity
+                    activeOpacity={0.8}
+                    onPress={() => this.showPoetryDetail(item)}
+                >
+                    {/* 诗词标题区域 */}
+                    <View style={styles.cardHeader}>
+                        <View style={styles.titleSection}>
+                            <View>
+                                <Text style={styles.poemTitle} numberOfLines={1}>
+                                    {item.title}
+                                </Text>
                             </View>
+                            {item.chapter ? 
+                                <View style={styles.metaInfo}>
+                                    <View style={[styles.dynastyBadge, {
+                                        backgroundColor: this.getDynastyColor(item.detail_dynasty) + '20',
+                                        borderColor: this.getDynastyColor(item.detail_dynasty)
+                                    }]}>
+                                        <Text style={[styles.dynastyText, {
+                                            color: this.getDynastyColor(item.detail_dynasty)
+                                        }]}>
+                                            {item.detail_dynasty}
+                                        </Text>
+                                    </View>
+                                    <Text style={[styles.author, { color: this.getDynastyColor(item.detail_dynasty) }]}>
+                                        {item.detail_author && item.detail_author.length > 0 ? item.detail_author[0] : "佚名"}
+                                    </Text>
+                                </View>
+                                :
+                                null
+                            }
                         </View>
-                        <Text style={styles.chapter}>{item.chapter} · {item.section}</Text>
+                    </View>
 
-                        <Text style={styles.content} numberOfLines={2}>
+                    {/* 章节信息 */}
+                    {item.chapter ? 
+                        (
+                            <View style={styles.chapterSection}>
+                                <Icon name="bookmark-outline" size={14} color="#8B4513" />
+                                <Text style={styles.chapterText}>
+                                    {item.chapter} {item.section && <Text>· {item.section}</Text>}
+                                </Text>
+                            </View>
+                        )
+                        :
+                        <View style={[styles.metaInfo, {marginBottom: 10,}]}>
+                            <View style={[styles.dynastyBadge, {
+                                backgroundColor: this.getDynastyColor(item.detail_dynasty) + '20',
+                                borderColor: this.getDynastyColor(item.detail_dynasty)
+                            }]}>
+                                <Text style={[styles.dynastyText, {
+                                    color: this.getDynastyColor(item.detail_dynasty)
+                                }]}>
+                                    {item.detail_dynasty}
+                                </Text>
+                            </View>
+                            <Text style={[styles.author, { color: this.getDynastyColor(item.detail_dynasty) }]}>
+                                {item.detail_author && item.detail_author.length > 0 ? item.detail_author[0] : "佚名"}
+                            </Text>
+                        </View>
+                    }
+
+                    {/* 分隔线 */}
+                    <View style={styles.divider} />
+
+                    {/* 诗词内容 */}
+                    <View style={styles.contentSection}>
+                        <Text style={styles.contentText} numberOfLines={3}>
                             {item.detail_text}
                         </Text>
+                    </View>
 
-                        <Text style={styles.translation} numberOfLines={2}>
-                            {item.detail_background_text}
-                        </Text>
-                    </TouchableOpacity>
-                </Card>
-            </TouchableOpacity>
+                    {/* 诗词背景/翻译 */}
+                    {item.detail_background_text && (
+                        <View style={styles.translationSection}>
+                            <Icon name="translate" size={14} color="#708090" />
+                            <Text style={styles.translationText} numberOfLines={2}>
+                                {item.detail_background_text}
+                            </Text>
+                        </View>
+                    )}
+                </TouchableOpacity>
+            </Card>
         );
     };
 
@@ -131,7 +211,7 @@ class PoetryList extends Component<Props, State>  {
         return (
             <View style={styles.container}>
                 <Header
-                    placement="left" 
+                    placement="left"
                     leftComponent={{
                         icon: 'arrow-back',
                         color: '#fff',
@@ -199,15 +279,14 @@ const styles = StyleSheet.create({
         marginBottom: 10,
         paddingHorizontal: 15,
         paddingTop: 15,
-        paddingBottom: 15,
         borderRadius: 12,
         borderWidth: 1,
+        borderColor: '#f1f1f1',
         elevation: 2,
-        shadowColor: '#000',
+        shadowColor: '#333',
         shadowOffset: { width: 0, height: 1 },
         shadowOpacity: 0.1,
-        shadowRadius: 4,
-        alignItems: 'center',
+        shadowRadius: 5,
         overflow: 'hidden',
     },
     listItem: {
@@ -266,7 +345,6 @@ const styles = StyleSheet.create({
         color: '#999',
         textAlign: 'center',
     },
-
     cardHeader: {
         flexDirection: 'row',
         justifyContent: 'space-between',
@@ -278,12 +356,12 @@ const styles = StyleSheet.create({
         alignItems: 'center',
         flex: 1,
     },
-    poemTitle: {
-        fontSize: 20,
-        fontWeight: 'bold',
-        color: '#8B4513',
-        marginRight: 10,
-    },
+    // poemTitle: {
+    //     fontSize: 20,
+    //     fontWeight: 'bold',
+    //     color: '#8B4513',
+    //     marginRight: 10,
+    // },
     typeBadge: {
         height: 22,
         borderRadius: 11,
@@ -301,8 +379,10 @@ const styles = StyleSheet.create({
         marginBottom: 10,
     },
     divider: {
-        backgroundColor: '#ECF0F1',
-        marginVertical: 8,
+        height: 1,
+        backgroundColor: 'rgba(139, 69, 19, 0.1)',
+        marginBottom: 8,
+        marginHorizontal: -4,
     },
     content: {
         fontSize: 16,
@@ -326,6 +406,87 @@ const styles = StyleSheet.create({
         paddingVertical: 2,
         borderRadius: 10,
         fontWeight: '500',
+    },
+    titleSection: {
+        flexDirection: 'row',
+    },
+    titleContent: {
+        flex: 1,
+    },
+    poemTitle: {
+        fontSize: 22,
+        fontWeight: 'bold',
+        color: '#333',
+        marginBottom: 5,
+        letterSpacing: 0.5,
+        marginRight: 10,
+    },
+    metaInfo: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        flexWrap: 'wrap',
+    },
+    dynastyBadge: {
+        paddingHorizontal: 10,
+        paddingVertical: 4,
+        borderRadius: 12,
+        borderWidth: 1,
+        marginRight: 8,
+        marginBottom: 4,
+    },
+    dynastyText: {
+        fontSize: 12,
+        fontWeight: '600',
+    },
+    author: {
+        fontSize: 14,
+        color: '#795548',
+        fontStyle: 'italic',
+    },
+    chapterSection: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        marginBottom: 12,
+        paddingHorizontal: 8,
+        paddingVertical: 6,
+        backgroundColor: 'rgba(139, 69, 19, 0.05)',
+        borderRadius: 8,
+        alignSelf: 'flex-start',
+    },
+    chapterText: {
+        fontSize: 13,
+        color: '#8B4513',
+        marginLeft: 6,
+        fontStyle: 'italic',
+    },
+    contentSection: {
+        marginBottom: 16,
+    },
+    contentText: {
+        fontSize: 16,
+        color: '#4E342E',
+        lineHeight: 26,
+        fontFamily: Platform.OS === 'ios' ? 'Georgia' : 'serif',
+        paddingHorizontal: 16,
+        textAlign: 'left',
+    },
+    translationSection: {
+        flexDirection: 'row',
+        alignItems: 'flex-start',
+        padding: 12,
+        backgroundColor: 'rgba(112, 128, 144, 0.08)',
+        borderRadius: 10,
+        marginBottom: 16,
+        borderLeftWidth: 3,
+        borderLeftColor: '#708090',
+    },
+    translationText: {
+        flex: 1,
+        fontSize: 14,
+        color: '#546E7A',
+        lineHeight: 20,
+        marginLeft: 8,
+        fontStyle: 'italic',
     },
 });
 
