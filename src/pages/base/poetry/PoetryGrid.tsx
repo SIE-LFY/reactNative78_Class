@@ -389,8 +389,22 @@ class AncientLiteratureApp extends Component<Props, State>  {
                             "id": 7,
                             "title": "两都赋",
                             "description": "班固名篇",
-                            "count": "1篇",
+                            "count": "2篇",
                             "image": require('../../../assets/images/poetry/liangdufu.png'),
+                        },
+                        {
+                            "id": 8,
+                            "title": "两京赋",
+                            "description": "张衡名篇",
+                            "count": "2篇",
+                            "image": require('../../../assets/images/poetry/liangjingfu.png'),
+                        },
+                        {
+                            "id": 9,
+                            "title": "三都赋",
+                            "description": "左思名篇",
+                            "count": "3篇",
+                            "image": require('../../../assets/images/poetry/sandufu.png'),
                         }
                     ]
                 },

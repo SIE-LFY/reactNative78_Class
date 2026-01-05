@@ -147,6 +147,10 @@ export const ZI_XU_FU: any = require('../data/chuHan/Zixufu.json');
 export const SHANG_LIN_FU: any = require('../data/chuHan/Shanglinfu.json');
 // 两都赋
 export const LIANG_DU_FU: any = require('../data/chuHan/Liangdufu.json');
+// 两京赋
+export const LIANG_JING_FU: any = require('../data/chuHan/Liangjingfu.json');
+// 三都赋
+export const SAN_DU_FU: any = require('../data/chuHan/Sandufu.json');
 
 
 // 唐诗

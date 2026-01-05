@@ -22,7 +22,7 @@ import {
 } from 'react-native-elements';
 import {
     CLASSIC_POETRY, LUN_YU, DA_XUE, DAO_DE_JING, LI_SAO, TIAN_WEN, JIU_GE, JIU_ZHANG, ZI_XU_FU, SHANG_LIN_FU, LIANG_DU_FU,
-    TANG_POETRY, SONG_POETRY, TANG_CI, SONG_CI
+    TANG_POETRY, SONG_POETRY, TANG_CI, SONG_CI, SAN_DU_FU, LIANG_JING_FU
 } from '../../../constant/constants';
 
 interface Props {
@@ -50,6 +50,8 @@ const CATEGORY_MAP: { [key: string]: any } = {
     '子虚赋': ZI_XU_FU,
     '上林赋': SHANG_LIN_FU,
     '两都赋': LIANG_DU_FU,
+    '两京赋': LIANG_JING_FU,
+    '三都赋': SAN_DU_FU,
     '唐诗': TANG_POETRY,
     '宋诗': SONG_POETRY,
     '唐词': TANG_CI,
