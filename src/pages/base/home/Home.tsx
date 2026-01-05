@@ -249,7 +249,13 @@ class HomeScreen extends Component<Props,State> {
                             <View style={styles.sectionTitleContainer}>
                                 <Text style={styles.sectionTitle}>经典唐诗</Text>
                             </View>
-                            <TouchableOpacity style={styles.moreButton}>
+                            <TouchableOpacity style={styles.moreButton} onPress={()=>{
+                                this.props.navigation.navigate("PoetryList", {
+                                    category: {
+                                        title: '唐诗',
+                                    }
+                                })
+                            }}>
                                 <Text style={styles.moreText}>更多</Text>
                                 <Icon name="chevron-right" type="material" color="#8B4513" size={16} />
                             </TouchableOpacity>
@@ -263,7 +269,13 @@ class HomeScreen extends Component<Props,State> {
                             <View style={styles.sectionTitleContainer}>
                                 <Text style={styles.sectionTitle}>经典宋词</Text>
                             </View>
-                            <TouchableOpacity style={styles.moreButton}>
+                            <TouchableOpacity style={styles.moreButton} onPress={() => {
+                                this.props.navigation.navigate("PoetryList", {
+                                    category: {
+                                        title: '宋词',
+                                    }
+                                })
+                            }}>
                                 <Text style={styles.moreText}>更多</Text>
                                 <Icon name="chevron-right" type="material" color="#8B4513" size={16} />
                             </TouchableOpacity>
