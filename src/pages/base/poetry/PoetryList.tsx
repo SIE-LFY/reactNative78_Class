@@ -22,7 +22,7 @@ import {
 } from 'react-native-elements';
 import {
     CLASSIC_POETRY, LUN_YU, DA_XUE, DAO_DE_JING, LI_SAO, TIAN_WEN, JIU_GE, JIU_ZHANG, ZI_XU_FU, SHANG_LIN_FU, LIANG_DU_FU,
-    TANG_POETRY, SONG_POETRY, TANG_CI, SONG_CI, SAN_DU_FU, LIANG_JING_FU, SHANG_SHU
+    TANG_POETRY, SONG_POETRY, TANG_CI, SONG_CI, SAN_DU_FU, LIANG_JING_FU, SHANG_SHU, TAO_YUAN_MING
 } from '../../../constant/constants';
 
 interface Props {
@@ -53,6 +53,7 @@ const CATEGORY_MAP: { [key: string]: any } = {
     '两都赋': LIANG_DU_FU,
     '两京赋': LIANG_JING_FU,
     '三都赋': SAN_DU_FU,
+    '陶渊明诗文': TAO_YUAN_MING,
     '唐诗': TANG_POETRY,
     '宋诗': SONG_POETRY,
     '唐词': TANG_CI,
@@ -100,8 +101,9 @@ class PoetryList extends Component<Props, State>  {
     getDynastyColor = (dynasty: string) => {
         const colorMap: { [key: string]: string } = {
             '先秦': '#8B4513',  // 古典棕色
-            '汉': '#B8860B',    // 暗金色
-            '魏晋': '#2F4F4F',  // 石板灰
+            '西汉': '#B8860B',    // 暗金色
+            '东汉': '#B8860B',    // 暗金色
+            '魏晋': '#8B4513',  // 石板灰 2F4F4F
             '唐代': '#CD5C5C',    // 印度红
             '宋代': '#228B22',    // 森林绿
             '元朝': '#8B7355',    // 褐石色

@@ -152,6 +152,8 @@ export const LIANG_JING_FU: any = require('../data/chuHan/Liangjingfu.json');
 // 三都赋
 export const SAN_DU_FU: any = require('../data/chuHan/Sandufu.json');
 
+// 陶渊明诗文
+export const TAO_YUAN_MING: any = require('../data/weiJin/Taoyuanming.json');
 
 // 唐诗
 export const TANG_POETRY: any = require('../data/poetryCi/TangPoetry.json');

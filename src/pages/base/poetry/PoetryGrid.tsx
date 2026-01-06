@@ -10,6 +10,10 @@ import {
 } from 'react-native';
 import { Card, Icon, Header } from 'react-native-elements';
 
+import {
+    TAO_YUAN_MING
+} from '../../../constant/constants';
+
 const { width } = Dimensions.get('window');
 const COLUMNS = 2;
 const ITEM_WIDTH = (width - 50) / COLUMNS; // 减去左右padding
@@ -159,9 +163,9 @@ class AncientLiterature extends Component<Props, State>  {
                         {
                             id: 4,
                             title: '陶渊明诗文',
-                            count: '约160篇',
+                            count: '98篇',
                             description: '田园诗派开创者，自然质朴',
-                            image: require('../../../assets/images/poetry/sandufu.png'),
+                            image: require('../../../assets/images/poetry/taoyuanming.png'),
                             color: '#9CAF88'
                         },
                         {
