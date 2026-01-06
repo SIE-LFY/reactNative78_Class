@@ -158,12 +158,12 @@ class AncientLiterature extends Component<Props, State>  {
                             title: '建安文学',
                             description: '以三曹、七子为代表，风格慷慨悲凉',
                             count: '约1千篇',
-                            image: require('../../../assets/images/poetry/sandufu.png'),
+                            image: require('../../../assets/images/poetry/jiananwenxue.png'),
                         },
                         {
                             id: 4,
                             title: '陶渊明诗文',
-                            count: '98篇',
+                            count: '102篇',
                             description: '田园诗派开创者，自然质朴',
                             image: require('../../../assets/images/poetry/taoyuanming.png'),
                             color: '#9CAF88'
