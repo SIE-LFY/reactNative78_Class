@@ -1,269 +1,3 @@
-// import React, { Component } from 'react';
-// import {
-//     View,
-//     Text,
-//     StyleSheet,
-//     ScrollView,
-//     Dimensions,
-//     TouchableOpacity,
-//     Image
-// } from 'react-native';
-// import { Card, Icon, Header } from 'react-native-elements';
-// import { CLASSIC_POETRY } from '../../../constant/constants';
-
-// const { width } = Dimensions.get('window');
-// const COLUMNS = 2;
-// const ITEM_WIDTH = (width - 30) / COLUMNS; // 减去左右padding
-
-// interface Props {
-//     theme: any,
-//     navigation: any,
-//     route: any,
-// }
-
-// interface State {
-//     categories: any,
-// }
-
-// class PoetryGrid extends Component<Props, State> {
-//     constructor(props: Props) {
-//         super(props);
-//         this.state = {
-//             categories: [
-//                 {
-//                     id: 1,
-//                     title: '诗经',
-//                     count: '305首',
-//                     description: '中国最早的诗歌总集',
-//                     icon: require('../../../assets/images/poetry/shijing.png'),
-//                     color: '#FF6B6B'
-//                 },
-//                 {
-//                     id: 9,
-//                     title: '论语',
-//                     count: '20篇',
-//                     description: '孔子及其弟子言行录',
-//                     icon: require('../../../assets/images/poetry/lunyu.png'),
-//                     color: '#4ECDC4'
-//                 },
-//                 {
-//                     id: 2,
-//                     title: '尚书',
-//                     count: '58篇',
-//                     description: '上古历史文献汇编',
-//                     icon: require('../../../assets/images/poetry/shangshu.png'),
-//                     color: '#4ECDC4'
-//                 },
-//                 {
-//                     id: 3,
-//                     title: '唐诗',
-//                     count: '5.5万首',
-//                     description: '唐代诗歌精华',
-//                     icon: require('../../../assets/images/poetry/tangshi.png'),
-//                     color: '#45B7D1'
-//                 },
-//                 {
-//                     id: 4,
-//                     title: '唐词',
-//                     count: '2千首',
-//                     description: '唐代词作品',
-//                     icon: require('../../../assets/images/poetry/tangci.png'),
-//                     color: '#96CEB4'
-//                 },
-//                 {
-//                     id: 5,
-//                     title: '宋诗',
-//                     count: '27万首',
-//                     description: '宋代诗歌作品',
-//                     icon: require('../../../assets/images/poetry/songshi.png'),
-//                     color: '#FFEAA7'
-//                 },
-//                 {
-//                     id: 6,
-//                     title: '宋词',
-//                     count: '2万首',
-//                     description: '宋代词作巅峰',
-//                     icon: require('../../../assets/images/poetry/songci.png'),
-//                     color: '#DDA0DD'
-//                 },
-//                 {
-//                     id: 7,
-//                     title: '元曲',
-//                     count: '4千首',
-//                     description: '元代戏曲歌曲',
-//                     icon: require('../../../assets/images/poetry/yuanqu.png'),
-//                     color: '#98D8C8'
-//                 },
-//                 {
-//                     id: 8,
-//                     title: '其他诗词',
-//                     count: '10万+',
-//                     description: '其他朝代诗词',
-//                     icon: require('../../../assets/images/poetry/qita.png'),
-//                     color: '#F7DC6F'
-//                 }
-//             ],
-//         };
-//     }
-
-//     handleItemPress = (category:any) => {
-//         // 这里可以添加导航到详情页的逻辑
-//         this.props.navigation.navigate("PoetryList",{
-//             category
-//         })
-//     };
-
-//     renderCategoryItem = (category:any) => {
-//         return (
-//             <TouchableOpacity
-//                 key={category.id}
-//                 style={styles.itemContainer}
-//                 onPress={() => this.handleItemPress(category)}
-//                 activeOpacity={0.7}
-//             >
-//                 <Card containerStyle={[
-//                     styles.card,
-//                     // { borderColor: category.color }
-//                 ]}>
-//                     <View style={[styles.iconContainer, { backgroundColor: `${category.color}20` }]}>
-//                         <Image source={category.icon} style={styles.iconImage} />
-//                     </View>
-
-//                     <Text style={styles.title} numberOfLines={1}>
-//                         {category.title}
-//                     </Text>
-
-//                     <Text style={styles.count} numberOfLines={1}>
-//                         {category.count}
-//                     </Text>
-
-//                     <Text style={styles.description} numberOfLines={2}>
-//                         {category.description}
-//                     </Text>
-//                 </Card>
-//             </TouchableOpacity>
-//         );
-//     };
-
-//     render() {
-//         return (
-//             <View style={styles.container}>
-//                 <Header
-//                     placement="left"
-//                     leftComponent={{
-//                         icon: 'arrow-back',
-//                         color: '#fff',
-//                         onPress: () => this.props.navigation?.goBack()
-//                     }}
-//                     centerComponent={{
-//                         text: "诗词歌赋",
-//                         style: { color: '#fff', fontSize: 18, fontWeight: 'bold' }
-//                     }}
-//                     backgroundColor="#8B4513"
-//                 />
-//                 <ScrollView
-//                     contentContainerStyle={styles.gridContainer}
-//                     showsVerticalScrollIndicator={false}
-//                 >
-//                     {this.state.categories.map((category:any) =>
-//                         this.renderCategoryItem(category)
-//                     )}
-//                 </ScrollView>
-//             </View>
-//         );
-//     }
-// }
-
-// const styles = StyleSheet.create({
-//     container: {
-//         flex: 1,
-//         backgroundColor: '#F5F7FA',
-//     },
-//     header: {
-//         paddingHorizontal: 20,
-//         paddingBottom: 15,
-//         borderBottomWidth: 1,
-//         borderBottomColor: '#E0E0E0',
-//         marginBottom: 10,
-//     },
-//     headerTitle: {
-//         fontSize: 24,
-//         fontWeight: 'bold',
-//         color: '#2C3E50',
-//         textAlign: 'center',
-//     },
-//     headerSubtitle: {
-//         fontSize: 14,
-//         color: '#7F8C8D',
-//         textAlign: 'center',
-//         marginTop: 5,
-//     },
-//     gridContainer: {
-//         flexDirection: 'row',
-//         flexWrap: 'wrap',
-//         paddingHorizontal: 15,
-//         paddingTop: 15,
-//         paddingBottom: 40,
-//     },
-//     itemContainer: {
-//         width: ITEM_WIDTH,
-//         paddingHorizontal: 5,
-//         paddingVertical: 5,
-//     },
-//     card: {
-//         margin: 0,
-//         padding: 0,
-//         paddingHorizontal: 10,
-//         paddingTop: 10,
-//         paddingBottom: 10,
-//         borderRadius: 12,
-//         borderWidth: 1,
-//         elevation: 2,
-//         shadowColor: '#000',
-//         shadowOffset: { width: 0, height: 1 },
-//         shadowOpacity: 0.1,
-//         shadowRadius: 4,
-//         alignItems: 'center',
-//     },
-//     iconContainer: {
-//         width: (width - 100) / 2,
-//         height: (width - 100) / 2,
-//         borderRadius: 30,
-//         justifyContent: 'center',
-//         alignItems: 'center',
-//         marginBottom: 10,
-//         overflow: 'hidden',
-//     },
-//     iconImage: {
-//         width: (width-110)/2,
-//         height: (width - 110) / 2,
-//         resizeMode: 'contain',
-//     },
-//     title: {
-//         fontSize: 18,
-//         fontWeight: 'bold',
-//         color: '#2C3E50',
-//         textAlign: 'center',
-//         marginBottom: 3,
-//     },
-//     count: {
-//         fontSize: 13,
-//         fontWeight: '600',
-//         color: '#E74C3C',
-//         textAlign: 'center',
-//         marginBottom: 5,
-//     },
-//     description: {
-//         fontSize: 12,
-//         color: '#7F8C8D',
-//         textAlign: 'center',
-//         lineHeight: 16,
-//     },
-// });
-
-// export default PoetryGrid;
-
-
 import React, { Component } from 'react';
 import {
     ScrollView,
@@ -277,6 +11,8 @@ import {
 import { Card, Icon, Header } from 'react-native-elements';
 
 const { width } = Dimensions.get('window');
+const COLUMNS = 2;
+const ITEM_WIDTH = (width - 50) / COLUMNS; // 减去左右padding
 
 interface Props {
     theme: any,
@@ -289,7 +25,7 @@ interface State {
     selectedCategory: any,
 }
 
-class AncientLiteratureApp extends Component<Props, State>  {
+class AncientLiterature extends Component<Props, State>  {
     constructor(props: Props) {
         super(props);
 
@@ -408,20 +144,109 @@ class AncientLiteratureApp extends Component<Props, State>  {
                         }
                     ]
                 },
-                tangSong: {
-                    title: '唐诗宋词',
-                    description: '中国古典诗歌的黄金时代',
-                    breakthrough: '格律诗达到顶峰，词体文学繁荣发展',
+                weiJin: {
+                    title: '魏晋文学',
+                    description: '中国文学的自觉与觉醒时代',
+                    breakthrough: '五言诗成熟，文学理论系统化，玄言诗兴起',
                     subcategories: [
                         {
                             id: 1,
+                            title: '建安文学',
+                            description: '以三曹、七子为代表，风格慷慨悲凉',
+                            count: '约1千篇',
+                            image: require('../../../assets/images/poetry/sandufu.png'),
+                        },
+                        {
+                            id: 4,
+                            title: '陶渊明诗文',
+                            count: '约160篇',
+                            description: '田园诗派开创者，自然质朴',
+                            image: require('../../../assets/images/poetry/sandufu.png'),
+                            color: '#9CAF88'
+                        },
+                        {
+                            id: 2,
+                            title: '正始文学',
+                            description: '以竹林七贤为代表，玄学色彩浓厚',
+                            count: '约800篇',
+                            image: require('../../../assets/images/poetry/sandufu.png'),
+                            color: '#D4A5A5'
+                        },
+                        {
+                            id: 3,
+                            title: '太康文学',
+                            description: '形式主义文风盛行，追求辞藻华丽',
+                            count: '约1.5千篇',
+                            image: require('../../../assets/images/poetry/sandufu.png')
+                        }, 
+                    ]
+                },
+                nanBeiChao: {
+                    title: '南北朝文学',
+                    description: '南北文风交融，骈文与乐府诗并行发展',
+                    breakthrough: '永明体创立，声律说兴起，文学自觉深化',
+                    subcategories: [
+                        {
+                            id: 1,
+                            title: '南朝乐府',
+                            description: '吴声歌曲与西曲歌，多写男女恋情',
+                            count: '约500首',
+                            image: require('../../../assets/images/poetry/sandufu.png'),
+                        },
+                        {
+                            id: 2,
+                            title: '北朝乐府',
+                            description: '题材广泛，风格豪放刚健',
+                            count: '约70首',
+                            image: require('../../../assets/images/poetry/sandufu.png'),
+                            color: '#C2B2B4'
+                        },
+                        {
+                            id: 3,
+                            title: '南朝文人诗',
+                            count: '约3千首',
+                            description: '谢灵运、谢朓等，山水诗成熟',
+                            image: require('../../../assets/images/poetry/sandufu.png')
+                        },
+                        {
+                            id: 4,
+                            title: '庾信与北朝文',
+                            count: '约200篇',
+                            description: '南北文风融合的代表',
+                            image: require('../../../assets/images/poetry/sandufu.png'),
+                            color: '#95B8D1'
+                        },
+                        {
+                            id: 5,
+                            title: '《文选》与《文心雕龙》',
+                            count: '2部',
+                            description: '文学总集与理论巨著',
+                            image: require('../../../assets/images/poetry/sandufu.png'),
+                            color: '#EAC4D5'
+                        }
+                    ]
+                },
+                suiTang: {
+                    title: '隋唐五代十国文学',
+                    description: '诗歌黄金时代的准备与过渡期',
+                    breakthrough: '近体诗格律定型，词体开始兴起',
+                    subcategories: [
+                        {
+                            id: 1,
+                            title: '隋代文学',
+                            description: '南北文风初步融合，骈文仍盛',
+                            count: '约1千篇',
+                            image: require('../../../assets/images/poetry/tangshi.png'),
+                        },
+                        {
+                            id: 2,
                             title: '唐诗',
                             description: '唐代诗歌精华',
                             count: '5.5万首',
                             image: require('../../../assets/images/poetry/tangshi.png'),
                         },
                         {
-                            id: 4,
+                            id: 5,
                             title: '唐词',
                             count: '2千首',
                             description: '唐代词作品',
@@ -429,20 +254,167 @@ class AncientLiteratureApp extends Component<Props, State>  {
                             color: '#96CEB4'
                         },
                         {
-                            id: 2,
+                            id: 3,
+                            title: '五代十国词',
+                            count: '约1.5千首',
+                            description: '花间词派与南唐词人',
+                            image: require('../../../assets/images/poetry/tangci.png'),
+                            color: '#FFC09F'
+                        },
+                        {
+                            id: 4,
+                            title: '敦煌文学',
+                            count: '约5万卷',
+                            description: '变文、曲子词等民间文学',
+                            image: require('../../../assets/images/poetry/tangci.png'),
+                            color: '#F4E4AA'
+                        }
+                    ]
+                },
+                songDynasty: {
+                    title: '宋代文学',
+                    description: '词体巅峰，古文运动完成，话本兴起',
+                    breakthrough: '宋词成为一代之文学，散文平易自然',
+                    subcategories: [
+                        {
+                            id: 1,
                             title: '宋词',
-                            count: '2万首',
-                            description: '宋代词作经典',
-                            image: require('../../../assets/images/poetry/songci.png')
+                            description: '婉约与豪放并存，题材广泛',
+                            count: '约2万首',
+                            image: require('../../../assets/images/poetry/songci.png'),
+                        },
+                        {
+                            id: 2,
+                            title: '宋诗',
+                            description: '以文为诗，重理趣',
+                            count: '约27万首',
+                            image: require('../../../assets/images/poetry/songshi.png'),
+                            color: '#B5DDA4'
+                        },
+                        {
+                            id: 3,
+                            title: '宋文',
+                            count: '约3万篇',
+                            description: '古文六家，平易畅达',
+                            image: require('../../../assets/images/poetry/songci.png'),
+                            color: '#CCB7EA'
+                        },
+                        // {
+                        //     id: 4,
+                        //     title: '宋话本',
+                        //     count: '约200篇',
+                        //     description: '白话小说雏形，市井气息浓厚',
+                        //     image: require('../../../assets/images/poetry/songci.png'),
+                        //     color: '#FFA5A5'
+                        // }
+                    ]
+                },
+                yuanDynasty: {
+                    title: '元代文学',
+                    description: '俗文学兴盛，戏曲与散曲成就卓著',
+                    breakthrough: '元曲成为一代之文学，杂剧体制成熟',
+                    subcategories: [
+                        {
+                            id: 1,
+                            title: '元杂剧',
+                            description: '四折一楔子，曲白相生，情节完整',
+                            count: '现存约160种',
+                            image: require('../../../assets/images/poetry/sandufu.png'),
+                        },
+                        {
+                            id: 2,
+                            title: '散曲',
+                            description: '包括小令和套数，语言通俗活泼',
+                            count: '约4千首',
+                            image: require('../../../assets/images/poetry/sandufu.png'),
+                            color: '#A0D2DB'
+                        },
+                        {
+                            id: 3,
+                            title: '南戏',
+                            count: '现存约20种',
+                            description: '南方戏曲，篇幅灵活，声腔丰富',
+                            image: require('../../../assets/images/poetry/sandufu.png'),
+                            color: '#F4D06F'
+                        },
+                        {
+                            id: 4,
+                            title: '元代诗歌',
+                            count: '约3万首',
+                            description: '延续唐宋诗风，宗唐复古',
+                            image: require('../../../assets/images/poetry/sandufu.png'),
+                            color: '#C9A8E6'
                         },
                         {
                             id: 5,
-                            title: '宋诗',
-                            count: '27万首',
-                            description: '宋代诗歌作品',
-                            image: require('../../../assets/images/poetry/songshi.png'),
-                            color: '#FFEAA7'
+                            title: '元代散文',
+                            count: '约5千篇',
+                            description: '受理学影响，风格平实',
+                            image: require('../../../assets/images/poetry/sandufu.png'),
+                            color: '#9CAF88'
                         },
+                        {
+                            id: 6,
+                            title: '话本与小说',
+                            count: '话本约100种',
+                            description: '承宋余绪，为明清小说奠基',
+                            image: require('../../../assets/images/poetry/sandufu.png'),
+                            color: '#FFA5A5'
+                        }
+                    ]
+                },
+                mingQingLiterature: {
+                    title: '明清文学',
+                    description: '古典文学的总结与转型，小说戏曲达到巅峰',
+                    breakthrough: '章回小说成熟，传奇戏曲繁荣，文学理论系统化',
+                    subcategories: [
+                        {
+                            id: 1,
+                            title: '明清小说',
+                            description: '章回体成熟，白话长篇与文言短篇并盛',
+                            count: '小说约3000部',
+                            image: require('../../../assets/images/poetry/sandufu.png'),
+                        },
+                        {
+                            id: 2,
+                            title: '明清戏曲',
+                            description: '昆曲兴盛，传奇与杂剧形式完备',
+                            count: '剧本约4000种',
+                            image: require('../../../assets/images/poetry/sandufu.png'),
+                            color: '#B8E0D2'
+                        },
+                        {
+                            id: 3,
+                            title: '明清诗文',
+                            count: '诗作约750万首',
+                            description: '流派纷呈，复古与创新交织',
+                            image: require('../../../assets/images/poetry/sandufu.png'),
+                            color: '#E6B8B8'
+                        },
+                        {
+                            id: 4,
+                            title: '文学批评',
+                            count: '理论著作逾千部',
+                            description: '诗话、词语、小说评点繁荣',
+                            image: require('../../../assets/images/poetry/sandufu.png'),
+                            color: '#D4A5A5'
+                        },
+                        {
+                            id: 5,
+                            title: '文言笔记',
+                            count: '笔记体著作约3000种',
+                            description: '题材广泛，内容博杂',
+                            image: require('../../../assets/images/poetry/sandufu.png'),
+                            color: '#95B8D1'
+                        },
+                        {
+                            id: 6,
+                            title: '民间文学',
+                            count: '弹词、宝卷等数万种',
+                            description: '说唱艺术与地方戏曲繁荣',
+                            image: require('../../../assets/images/poetry/sandufu.png'),
+                            color: '#EAC4D5'
+                        }
                     ]
                 }
             }
@@ -459,25 +431,27 @@ class AncientLiteratureApp extends Component<Props, State>  {
         const { categories, selectedCategory } = this.state;
 
         return (
-            <View style={styles.categoryContainer}>
-                {Object.keys(categories).map((key) => (
-                    <TouchableOpacity
-                        key={key}
-                        style={[
-                            styles.categoryButton,
-                            selectedCategory === key && styles.selectedCategoryButton
-                        ]}
-                        onPress={() => this.selectCategory(key)}
-                    >
-                        <Text style={[
-                            styles.categoryButtonText,
-                            selectedCategory === key && styles.selectedCategoryButtonText
-                        ]}>
-                            {categories[key].title}
-                        </Text>
-                    </TouchableOpacity>
-                ))}
-            </View>
+            <ScrollView horizontal showsHorizontalScrollIndicator = {false} >
+                <View style={styles.categoryContainer}>
+                    {Object.keys(categories).map((key) => (
+                        <TouchableOpacity
+                            key={key}
+                            style={[
+                                styles.categoryButton,
+                                selectedCategory === key && styles.selectedCategoryButton
+                            ]}
+                            onPress={() => this.selectCategory(key)}
+                        >
+                            <Text style={[
+                                styles.categoryButtonText,
+                                selectedCategory === key && styles.selectedCategoryButtonText
+                            ]}>
+                                {categories[key].title}
+                            </Text>
+                        </TouchableOpacity>
+                    ))}
+                </View>
+            </ScrollView>
         );
     }
 
@@ -529,11 +503,7 @@ class AncientLiteratureApp extends Component<Props, State>  {
         return (
             <View style={styles.subcategoryContainer}>
                 <Text style={styles.subcategoryTitle}>作品分类</Text>
-                <ScrollView
-                    horizontal
-                    showsHorizontalScrollIndicator={false}
-                    style={styles.horizontalScroll}
-                >
+                <View style={styles.gridContainer}>
                     {subcategories.map((item:any) => (
                         <Card key={item.id} containerStyle={[styles.subcategoryCard]}>
                             <TouchableOpacity onPress={() => this.handleItemPress(item)} activeOpacity={0.7}>
@@ -554,7 +524,7 @@ class AncientLiteratureApp extends Component<Props, State>  {
                             </TouchableOpacity>
                         </Card>
                     ))}
-                </ScrollView>
+                </View>
             </View>
         );
     }
@@ -582,7 +552,7 @@ class AncientLiteratureApp extends Component<Props, State>  {
                     }}
                     backgroundColor="#8B4513"
                 />
-                <ScrollView>
+                <ScrollView showsVerticalScrollIndicator={false}>
                     <View style={styles.header}>
                         <Text style={styles.headerTitle}>中国古代文学经典</Text>
                         <Text style={styles.headerSubtitle}>传承千年的文化瑰宝</Text>
@@ -631,6 +601,7 @@ const styles = StyleSheet.create({
         paddingHorizontal: 20,
         borderRadius: 20,
         backgroundColor: '#ecf0f1',
+        marginRight: 10,
     },
     selectedCategoryButton: {
         backgroundColor: '#3498db',
@@ -696,8 +667,14 @@ const styles = StyleSheet.create({
     horizontalScroll: {
         paddingHorizontal: 10,
     },
+    gridContainer: {
+        flexDirection: 'row',
+        flexWrap: 'wrap',
+        paddingHorizontal: 15,
+        paddingBottom: 40,
+    },
     subcategoryCard: {
-        width: 180,
+        width: ITEM_WIDTH,
         borderRadius: 8,
         padding: 10,
         marginHorizontal: 5,
@@ -706,10 +683,10 @@ const styles = StyleSheet.create({
         overflow: 'hidden',
     },
     subcategoryImage: {
-        width: 160,
-        height: 160,
+        width: (width - 94) / COLUMNS,
+        height: (width - 94) / COLUMNS,
         borderRadius: 6,
-        marginBottom: 15,
+        marginBottom: 12,
     },
     subcategoryCardTitle: {
         fontSize: 16,
@@ -745,4 +722,4 @@ const styles = StyleSheet.create({
     },
 });
 
-export default AncientLiteratureApp;
+export default AncientLiterature;
