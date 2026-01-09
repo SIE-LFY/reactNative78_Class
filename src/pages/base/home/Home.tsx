@@ -34,14 +34,12 @@ class HomeScreen extends Component<Props,State> {
                 { id: 3, image: require('./../../../assets/images/banner3.jpg'), title: '' },
             ],
             categories: [
-                { id: 1, name: '中国历史年表', icon: 'book-reader', color: '#7cba59', url: 'DynastyList' },
-                { id: 2, name: '中国朝代歌', icon: 'laptop', color: '#ff7675', url: 'DynastySong' },
-                { id: 3, name: '词牌名大全', icon: 'utensils', color: '#55efc4', url: 'LyricPoetryList' },
-                { id: 4, name: '诗人大全', icon: 'home', color: '#a29bfe', url: 'PoetList' },
-                { id: 5, name: '中国古典文学', icon: 'trophy', color: '#fd79a8', url: 'PoetryGrid' },
-                { id: 6, name: '故事大全', icon: 'tint', color: '#fdcb6e', url:'StoryList' },
-                { id: 7, name: '宋诗', icon: 'basketball-ball', color: '#00b894', url: 'FairyTaleList' },
-                { id: 8, name: '宋词', icon: 'music', color: '#6c5ce7' },
+                { id: 1, name: '中国历史年表', image: require('./../../../assets/images/home/lishinianbiao.png'), color: '#7cba59', url: 'DynastyList' },
+                { id: 2, name: '中国朝代歌', image: require('./../../../assets/images/home/chaodaige.png'), color: '#ff7675', url: 'DynastySong' },
+                { id: 3, name: '词牌名大全', image: require('./../../../assets/images/home/cipaiming.png'), color: '#55efc4', url: 'LyricPoetryList' },
+                { id: 4, name: '诗人大全', image: require('./../../../assets/images/home/shiren.png'), color: '#a29bfe', url: 'PoetList' },
+                { id: 5, name: '中国古典文学', image: require('./../../../assets/images/home/gudianwenxue.png'), color: '#fd79a8', url: 'PoetryGrid' },
+                { id: 6, name: '故事大全', image: require('./../../../assets/images/home/gushi.png'), color: '#fdcb6e', url:'StoryList' },
             ],
             recentPoetry: [],
             recentCi: [],
@@ -108,11 +106,10 @@ class HomeScreen extends Component<Props,State> {
                 onPress={() => this.handleCategoryPress(category)}
             >
                 <View style={[styles.categoryIcon, { backgroundColor: category.color }]}>
-                    <Icon
-                        name={category.icon}
-                        type="font-awesome-5"
-                        size={24}
-                        color="white"
+                    <Image
+                        source={category.image}
+                        style={{ width: 70, height: 70 }}
+                        resizeMode="cover"
                     />
                 </View>
                 <Text style={styles.categoryName}>{category.name}</Text>
@@ -230,7 +227,7 @@ class HomeScreen extends Component<Props,State> {
                     {/* 分类导航 */}
                     <Card containerStyle={[styles.card, { backgroundColor: currentTheme.colors.cardBackground }]}>
                         <Text style={[styles.sectionTitle, { color: currentTheme.colors.text }]}>类别</Text>
-                        <View style={[styles.categoriesContainer, styles.mt10]}>
+                        <View style={[styles.categoriesContainer, styles.mt15]}>
                             {this.state.categories.map(this.renderCategoryItem)}
                         </View>
                     </Card>
@@ -351,23 +348,24 @@ const styles = StyleSheet.create({
     categoriesContainer: {
         flexDirection: 'row',
         flexWrap: 'wrap',
-        justifyContent: 'space-between',
     },
     categoryItem: {
-        width: '23%',
+        width: '25%',
         alignItems: 'center',
-        marginBottom: 15,
+        marginBottom: 18,
     },
     categoryIcon: {
-        width: 50,
-        height: 50,
-        borderRadius: 25,
+        width: 70,
+        height: 70,
+        borderRadius: 35,
         justifyContent: 'center',
         alignItems: 'center',
-        marginBottom: 5,
+        marginBottom: 8,
+        overflow: 'hidden'
     },
     categoryName: {
         fontSize: 12,
+        fontWeight: '500',
         textAlign: 'center',
     },
     poetryCard: {

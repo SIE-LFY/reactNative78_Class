@@ -93,7 +93,7 @@ class PoetryList extends Component<Props, State>  {
             (poetry.detail_author && poetry.detail_author.some((author: string) =>
                 author.toLowerCase().includes(text.toLowerCase())
             )) ||
-            (poetry.detail_text && poetry.detail_text.toLowerCase().includes(text.toLowerCase()))
+            (poetry.detail_text && poetry.detail_text.includes(text.toLowerCase()))
         );
         this.setState({ poetryList: filteredIdioms });
     };

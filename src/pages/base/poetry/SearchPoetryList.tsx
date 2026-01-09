@@ -15,66 +15,12 @@ import {
     Header,
 } from 'react-native-elements';
 import publicStyles from '../../styles/publicStyles';
-
-// 模拟数据
-const mockPoetryData = [
-    {
-        id: 1,
-        title: '水调歌头·明月几时有',
-        author: '苏轼',
-        dynasty: '宋',
-        content: '明月几时有？把酒问青天...',
-        cipai: '水调歌头'
-    },
-    {
-        id: 2,
-        title: '水调歌头·游览',
-        author: '黄庭坚',
-        dynasty: '宋',
-        content: '瑶草一何碧，春入武陵溪...',
-        cipai: '水调歌头'
-    },
-    {
-        id: 3,
-        title: '念奴娇·赤壁怀古',
-        author: '苏轼',
-        dynasty: '宋',
-        content: '大江东去，浪淘尽...',
-        cipai: '念奴娇'
-    },
-    {
-        id: 4,
-        title: '念奴娇·中秋',
-        author: '苏轼',
-        dynasty: '宋',
-        content: '凭高眺远，见长空万里...',
-        cipai: '念奴娇'
-    },
-    {
-        id: 5,
-        title: '蝶恋花·春景',
-        author: '苏轼',
-        dynasty: '宋',
-        content: '花褪残红青杏小...',
-        cipai: '蝶恋花'
-    },
-    {
-        id: 6,
-        title: '蝶恋花·庭院深深深几许',
-        author: '欧阳修',
-        dynasty: '宋',
-        content: '庭院深深深几许...',
-        cipai: '蝶恋花'
-    },
-    {
-        id: 7,
-        title: '浣溪沙·一曲新词酒一杯',
-        author: '晏殊',
-        dynasty: '宋',
-        content: '一曲新词酒一杯...',
-        cipai: '浣溪沙'
-    }
-];
+import {
+    TANG_POETRY,
+    TANG_CI, 
+    SONG_CI,
+    SONG_POETRY,
+} from '../../../constant/constants';
 
 interface Props {
     theme: any,
@@ -85,7 +31,6 @@ interface Props {
 interface State {
     title: any,
     search: any,
-    selectedCipai: any,
     poetryData: any,
     filteredData: any,
 }
@@ -96,16 +41,17 @@ class SearchPoetryList extends Component<Props, State>  {
         this.state = {
             title: '诗词搜索',
             search: this.props.route && this.props.route.params && this.props.route.params.content ? this.props.route.params.content : '',
-            selectedCipai: null,
             poetryData: [],
             filteredData: []
         };
     }
 
     componentDidMount() {
+        const poetryData = [...TANG_POETRY, ...TANG_CI, ...SONG_CI, ...SONG_POETRY];
         this.setState({
-            poetryData: mockPoetryData,
-            filteredData: mockPoetryData,
+            poetryData: poetryData,
+        },()=>{
+            this.handleSearch(this.state.search)
         });
     }
 
@@ -113,12 +59,31 @@ class SearchPoetryList extends Component<Props, State>  {
     handleSearch = (text:any) => {
         this.setState({ search: text });
 
-        const filtered = this.state.poetryData.filter((item:any) =>
-            item.author.toLowerCase().includes(text.toLowerCase()) ||
-            item.title.toLowerCase().includes(text.toLowerCase())
+        const filtered = this.state.poetryData.filter((poetry: any) =>
+            poetry.title.toLowerCase().includes(text.toLowerCase()) ||
+            (poetry.detail_author && poetry.detail_author.some((author: string) =>
+                author.toLowerCase().includes(text.toLowerCase())
+            )) ||
+            (poetry.detail_text && poetry.detail_text.includes(text.toLowerCase()))
         );
 
         this.setState({ filteredData: filtered });
+    };
+
+    // 获取朝代颜色
+    getDynastyColor = (dynasty: string) => {
+        const colorMap: { [key: string]: string } = {
+            '先秦': '#8B4513',  // 古典棕色
+            '西汉': '#B8860B',    // 暗金色
+            '东汉': '#B8860B',    // 暗金色
+            '魏晋': '#8B4513',  // 石板灰 2F4F4F
+            '唐代': '#CD5C5C',    // 印度红
+            '宋代': '#228B22',    // 森林绿
+            '元朝': '#8B7355',    // 褐石色
+            '明朝': '#8B3A3A',    // 砖红色
+            '清朝': '#4A708B',    // 天空蓝灰
+        };
+        return colorMap[dynasty] || '#8B4513';
     };
 
     // 渲染每个列表项
@@ -127,8 +92,9 @@ class SearchPoetryList extends Component<Props, State>  {
             <ListItem
                 bottomDivider
                 onPress={() => {
-                    // 点击项目时的处理
-                    console.log('点击了:', item.title, item.author);
+                    this.props.navigation.navigate('PoetryDetail', {
+                        poetryInfo: item,
+                    });
                 }}
             >
                 <ListItem.Content>
@@ -136,8 +102,22 @@ class SearchPoetryList extends Component<Props, State>  {
                         {item.title}
                     </ListItem.Title>
                     <ListItem.Subtitle style={styles.subtitle}>
-                        {item.dynasty} · {item.author}
-                    </ListItem.Subtitle>
+                        <View style={[styles.metaInfo]}>
+                            <View style={[styles.dynastyBadge, {
+                                backgroundColor: this.getDynastyColor(item.detail_dynasty) + '20',
+                                borderColor: this.getDynastyColor(item.detail_dynasty)
+                            }]}>
+                                <Text style={[styles.dynastyText, {
+                                    color: this.getDynastyColor(item.detail_dynasty)
+                                }]}>
+                                    {item.detail_dynasty}
+                                </Text>
+                            </View>
+                            <Text style={[styles.author, { color: this.getDynastyColor(item.detail_dynasty) }]}>
+                                {item.detail_author && item.detail_author.length > 0 ? item.detail_author[0] : "佚名"}
+                            </Text>
+                        </View>
+                    </ListItem.Subtitle>    
                 </ListItem.Content>
                 <ListItem.Chevron />
             </ListItem>
@@ -219,9 +199,10 @@ const styles = StyleSheet.create({
         fontWeight: 'bold',
     },
     title: {
-        fontSize: 16,
+        fontSize: 18,
         fontWeight: 'bold',
         color: '#333',
+        marginBottom: 5,
     },
     subtitle: {
         fontSize: 14,
@@ -252,6 +233,27 @@ const styles = StyleSheet.create({
         backgroundColor: '#eee',
         borderRadius: 10,
         paddingLeft: 8,
+    },
+    metaInfo: {
+        flexDirection: 'row',
+        alignItems: 'center',
+    },
+    dynastyText: {
+        fontSize: 12,
+        fontWeight: '600',
+    },
+    author: {
+        fontSize: 14,
+        color: '#795548',
+        fontStyle: 'italic',
+    },
+    dynastyBadge: {
+        paddingHorizontal: 10,
+        paddingVertical: 4,
+        borderRadius: 12,
+        borderWidth: 1,
+        marginRight: 8,
+        marginBottom: 4,
     },
 });
 
