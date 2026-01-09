@@ -2,7 +2,7 @@ import { RouteConfig, NavigationState, EventMapBase } from '@react-navigation/na
 import { StackNavigationOptions } from '@react-navigation/stack';
 import Tabs from '../tabs/Tabs';
 import RNWebView from '../public/RNWebView';
-import Login from '../login/Login';
+import Login from '../my/Login';
 import MyProfile from '../my/MyProfile';
 import DynastyList from '../dynasty/DynastyList';
 import DynastySong from '../dynasty/DynastySong';

@@ -108,7 +108,7 @@ class HomeScreen extends Component<Props,State> {
                 <View style={[styles.categoryIcon, { backgroundColor: category.color }]}>
                     <Image
                         source={category.image}
-                        style={{ width: 70, height: 70 }}
+                        style={{ width: 60, height: 60 }}
                         resizeMode="cover"
                     />
                 </View>
@@ -355,17 +355,17 @@ const styles = StyleSheet.create({
         marginBottom: 18,
     },
     categoryIcon: {
-        width: 70,
-        height: 70,
-        borderRadius: 35,
+        width: 60,
+        height: 60,
+        borderRadius: 30,
         justifyContent: 'center',
         alignItems: 'center',
-        marginBottom: 8,
+        marginBottom: 5,
         overflow: 'hidden'
     },
     categoryName: {
         fontSize: 12,
-        fontWeight: '500',
+        fontWeight: '400',
         textAlign: 'center',
     },
     poetryCard: {
