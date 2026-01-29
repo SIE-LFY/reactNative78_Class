@@ -8,7 +8,8 @@ import LinearGradient from 'react-native-linear-gradient';
 import SvgIcon from '../../../common/SvgIcon';
 import Home from '../home/Home';
 import MyProfile from '../my/MyProfile';
-import AllCategoryList from '../category/AllCategoryList';
+// import AllCategoryList from '../category/AllCategoryList';
+import QuestionBankList from '../question/QuestionBankList';
 
 
 const Tab = createBottomTabNavigator();
@@ -62,17 +63,16 @@ class Tabs extends React.Component<Props, States> {
                             options={{
                                 tabBarLabel: i18next.t('home'),
                                 tabBarIcon: ({ color }) => {
-                                    console.log("======color:",color)
                                 return (
                                     <SvgIcon name={'home'} size={26} color={color} />
                                 )},
                             }}
                         />
                         <Tab.Screen
-                            name="AllCategoryList"
-                            component={AllCategoryList}
+                            name="QuestionBankList"
+                            component={QuestionBankList}
                             options={{
-                                tabBarLabel: i18next.t('category'),
+                                tabBarLabel: '题库',
                                 tabBarIcon: ({ color }) => (
                                     <SvgIcon name={'category'} size={26} color={color} />
                                 ),

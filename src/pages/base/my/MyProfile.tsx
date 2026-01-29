@@ -1,42 +1,205 @@
 // import React, { Component } from 'react';
-// import { StyleSheet, Text, View, Image, StatusBar, TouchableOpacity, Dimensions, ScrollView, } from 'react-native';
-// import { connect } from 'react-redux';
-
+// import {
+//     View,
+//     ScrollView,
+//     StyleSheet,
+//     Dimensions,
+//     StatusBar,
+//     Text,
+//     Image
+// } from 'react-native';
+// import {
+//     Card,
+//     Avatar,
+//     Badge,
+//     Icon,
+//     Divider
+// } from 'react-native-elements';
 
 // const { width, height } = Dimensions.get('window');
+
 // interface Props {
-//     route: any,
+//     theme: any,
 //     navigation: any,
-//     userInfo: any,
-//     logoutApp: Function,
-//     serviceHost: any,
 // }
+
 // interface State {
+//     userInfo: any,
+//     stats: any,
+//     recentActivities: any,
 // }
-// class MyProfile extends Component<Props, State> {
-//     constructor(props) {
+
+// class PersonalPage extends Component<Props, State> {
+//     constructor(props: Props) {
 //         super(props);
 //         this.state = {
+//             userInfo: {
+//                 name: '墨染书香',
+//                 avatar: 'https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=400',
+//                 level: '翰林学士',
+//                 points: 2850
+//             },
+//             stats: {
+//                 readArticles: 0,
+//                 collectedBooks: 0,
+//                 answeredQuestions: 0,
+//                 wrongQuestions: 0,
+//             },
+//             recentActivities: [
+//                 { id: 1, type: 'article', title: '《诗经》中的情感表达', time: '2小时前' },
+//                 { id: 2, type: 'book', title: '收藏《古文观止》', time: '昨日' },
+//                 { id: 3, type: 'quiz', title: '完成诗词大会挑战', time: '3日前' }
+//             ]
 //         };
 //     }
 
-//     componentDidMount() {
-//     }
+//     renderHeader = () => {
+//         const { userInfo } = this.state;
 
-//     logout() {
-//         this.props.navigation.navigate('Login');
-//     }
+//         return (
+//             <Card containerStyle={styles.headerCard}>
+//                 <View style={styles.headerContent}>
+//                     <Avatar
+//                         rounded
+//                         size="large"
+//                         source={{ uri: userInfo.avatar }}
+//                         containerStyle={styles.avatar}
+//                         avatarStyle={{ borderWidth: 2, borderColor: '#8B7355' }}
+//                     />
+//                     <View style={styles.userInfo}>
+//                         <Text style={styles.userName}>{userInfo.name}</Text>
+//                         <View style={styles.levelContainer}>
+//                             <Text style={styles.levelText}>{userInfo.level}</Text>
+//                             <View style={styles.pointsContainer}>
+//                                 <Icon name="star" type="feather" size={14} color="#D4AF37" />
+//                                 <Text style={styles.pointsText}>{userInfo.points}</Text>
+//                             </View>
+//                         </View>
+//                     </View>
+//                 </View>
+//             </Card>
+//         );
+//     };
 
+//     renderStatCard = (title:any, count:any, iconName:any, color:any, subtitle:any) => {
+//         return (
+//             <Card containerStyle={[styles.statCard, { borderLeftColor: color }]}>
+//                 <View style={styles.statContent}>
+//                     <View style={[styles.iconContainer, { backgroundColor: color + '20' }]}>
+//                         <Icon
+//                             name={iconName}
+//                             type="feather"
+//                             size={24}
+//                             color={color}
+//                         />
+//                     </View>
+//                     <View style={styles.statTextContainer}>
+//                         <Text style={styles.statCount}>{count}</Text>
+//                         <Text style={styles.statTitle}>{title}</Text>
+//                         {subtitle && <Text style={styles.statSubtitle}>{subtitle}</Text>}
+//                     </View>
+//                 </View>
+//             </Card>
+//         );
+//     };
+
+//     renderStatsGrid = () => {
+//         const { stats } = this.state;
+
+//         return (
+//             <View style={styles.statsGrid}>
+//                 <View style={styles.row}>
+//                     {this.renderStatCard('已读文章', stats.readArticles, 'book-open', '#8B4513', '')}
+//                     {this.renderStatCard('收藏书籍', stats.collectedBooks, 'bookmark', '#8B7355', '')}
+//                 </View>
+//                 <View style={styles.row}>
+//                     {this.renderStatCard('已答题数', stats.answeredQuestions, 'edit', '#556B2F', '')}
+//                     {this.renderStatCard('错题记录', stats.wrongQuestions, 'alert-circle', '#8B0000', '')}
+//                 </View>
+//             </View>
+//         );
+//     };
+
+//     renderActivityItem = (activity:any, index:number) => {
+//         const iconMap:any = {
+//             article: { name: 'file-text', color: '#8B4513' },
+//             book: { name: 'book', color: '#8B7355' },
+//             quiz: { name: 'award', color: '#556B2F' }
+//         };
+
+//         const icon = iconMap[activity.type];
+
+//         return (
+//             <View key={activity.id}>
+//                 <View style={styles.activityItem}>
+//                     <View style={[styles.activityIcon, { backgroundColor: icon.color + '20' }]}>
+//                         <Icon
+//                             name={icon.name}
+//                             type="feather"
+//                             size={20}
+//                             color={icon.color}
+//                         />
+//                     </View>
+//                     <View style={styles.activityContent}>
+//                         <Text style={styles.activityTitle}>{activity.title}</Text>
+//                         <Text style={styles.activityTime}>{activity.time}</Text>
+//                     </View>
+//                     <Icon
+//                         name="chevron-right"
+//                         type="feather"
+//                         size={20}
+//                         color="#8B7355"
+//                     />
+//                 </View>
+//                 {index < this.state.recentActivities.length - 1 && (
+//                     <Divider color="#F5F1E8" />
+//                 )}
+//             </View>
+//         );
+//     };
+
+//     renderRecentActivities = () => {
+//         return (
+//             <Card containerStyle={styles.activitiesCard}>
+//                 <View style={styles.sectionHeader}>
+//                     <Text style={styles.sectionTitle}>近期动态</Text>
+//                 </View>
+//                 <Divider color="#F5F1E8" />
+//                 {this.state.recentActivities.map(this.renderActivityItem)}
+//             </Card>
+//         );
+//     };
+
+//     renderDecoration = () => {
+//         return (
+//             <>
+//                 {/* 顶部装饰线条 */}
+//                 <View style={styles.topDecoration}>
+//                     <View style={styles.decorationLine} />
+//                     <Icon name="book-open" type="feather" size={20} color="#8B7355" />
+//                     <View style={styles.decorationLine} />
+//                 </View>
+
+//                 {/* 底部装饰 */}
+//                 <View style={styles.bottomDecoration}>
+//                     <Text style={styles.decorationText}>腹有诗书气自华</Text>
+//                 </View>
+//             </>
+//         );
+//     };
 
 //     render() {
 //         return (
-//             <View style={styles.viewContainer}>
-//                 <ScrollView style={[styles.mlr16, styles.mt20,]} showsVerticalScrollIndicator={false}>
-//                     <View style={[styles.mt50, styles.pt20, styles.mlr16]}>
-//                         <TouchableOpacity style={[styles.loginTouchableOpacity]} onPress={() => this.logout()}>
-//                             <Text style={[styles.loginTouchableOpacityText]}>退出登录</Text>
-//                         </TouchableOpacity>
-//                     </View>
+//             <View style={styles.container}>
+//                 <StatusBar backgroundColor="#F5F1E8" barStyle="dark-content" />
+//                 <ScrollView
+//                     style={styles.scrollView}
+//                     showsVerticalScrollIndicator={false}
+//                 >
+//                     {this.renderHeader()}
+//                     {this.renderStatsGrid()}
+//                     {this.renderRecentActivities()}
+//                     {this.renderDecoration()}
 //                 </ScrollView>
 //             </View>
 //         );
@@ -44,328 +207,507 @@
 // }
 
 // const styles = StyleSheet.create({
-//     viewContainer: {
-//         flex: 1,
-//         backgroundColor: '#fff',
-//     },
-// })
-
-// export default connect(
-//     (state: any) => ({
-//         userInfo: state.user.userInfo,
-//         serviceHost: state.user.serviceHost,
-//     }),
-//     (dispatch: any) => ({
-//     })
-// )(MyProfile)
-
-// import React from 'react';
-// import { View, Text, StyleSheet, ScrollView, Image, TouchableOpacity } from 'react-native';
-// import Icon from 'react-native-vector-icons/MaterialIcons';
-
-// const ProfileScreen = () => {
-//     // 用户数据
-//     const userInfo = {
-//         name: '用户名',
-//         avatar: require('../../../assets/images/avatar.jpg'),
-//         level: '黄金会员',
-//         points: 1280,
-//     };
-
-//     // 功能列表
-//     const menuItems = [
-//         { icon: 'shopping-bag', label: '我的订单', key: 'orders' },
-//         { icon: 'favorite', label: '我的收藏', key: 'favorites' },
-//         { icon: 'card-giftcard', label: '优惠券', key: 'coupons' },
-//         { icon: 'account-balance-wallet', label: '钱包', key: 'wallet' },
-//         { icon: 'location-on', label: '地址管理', key: 'address' },
-//         { icon: 'settings', label: '设置', key: 'settings' },
-//         { icon: 'help', label: '帮助与反馈', key: 'help' },
-//         { icon: 'info', label: '关于我们', key: 'about' },
-//     ];
-
-//     return (
-//         <View style={styles.container}>
-//             <ScrollView>
-//                 {/* 用户信息头部 */}
-//                 <View style={styles.header}>
-//                     <Image source={userInfo.avatar} style={styles.avatar} />
-//                     <View style={styles.userInfo}>
-//                         <Text style={styles.userName}>{userInfo.name}</Text>
-//                         <View style={styles.badgeContainer}>
-//                             <Text style={styles.levelBadge}>{userInfo.level}</Text>
-//                             <Text style={styles.points}>积分: {userInfo.points}</Text>
-//                         </View>
-//                     </View>
-//                     <TouchableOpacity style={styles.editButton}>
-//                         <Icon name="edit" size={20} color="#666" />
-//                     </TouchableOpacity>
-//                 </View>
-
-//                 {/* 功能菜单 */}
-//                 <View style={styles.menuContainer}>
-//                     {menuItems.map((item, index) => (
-//                         <TouchableOpacity
-//                             key={item.key}
-//                             style={[
-//                                 styles.menuItem,
-//                                 index % 2 === 0 && styles.menuItemEven
-//                             ]}
-//                         >
-//                             <Icon name={item.icon} size={24} color="#397afc" style={styles.menuIcon} />
-//                             <Text style={styles.menuLabel}>{item.label}</Text>
-//                             <Icon name="chevron-right" size={20} color="#ccc" />
-//                         </TouchableOpacity>
-//                     ))}
-//                 </View>
-
-//                 {/* 底部信息 */}
-//                 <View style={styles.footer}>
-//                     <Text style={styles.version}>版本号: 1.0.0</Text>
-//                 </View>
-//             </ScrollView>
-//         </View>
-//     );
-// };
-
-// const styles = StyleSheet.create({
 //     container: {
 //         flex: 1,
-//         backgroundColor: '#f5f5f5',
+//         backgroundColor: '#F5F1E8',
 //     },
-//     header: {
-//         backgroundColor: '#fff',
-//         padding: 20,
+//     scrollView: {
+//         flex: 1,
+//     },
+//     topDecoration: {
 //         flexDirection: 'row',
 //         alignItems: 'center',
-//         marginBottom: 10,
+//         justifyContent: 'center',
+//         paddingTop: 10,
+//     },
+//     decorationLine: {
+//         width: 40,
+//         height: 1,
+//         backgroundColor: '#8B7355',
+//         marginHorizontal: 15,
+//     },
+//     headerCard: {
+//         backgroundColor: '#FFFFFF',
+//         borderRadius: 15,
+//         borderWidth: 1,
+//         borderColor: '#E8DFCA',
+//         marginHorizontal: 15,
+//         marginBottom: 5,
+//         padding: 20,
+//         shadowColor: '#8B7355',
+//         shadowOffset: { width: 0, height: 2 },
+//         shadowOpacity: 0.1,
+//         shadowRadius: 6,
+//         elevation: 3,
+//     },
+//     headerContent: {
+//         flexDirection: 'row',
+//         alignItems: 'center',
 //     },
 //     avatar: {
-//         width: 60,
-//         height: 60,
-//         borderRadius: 30,
 //         marginRight: 15,
 //     },
 //     userInfo: {
 //         flex: 1,
 //     },
 //     userName: {
-//         fontSize: 18,
+//         fontSize: 24,
 //         fontWeight: 'bold',
+//         color: '#5D4037',
+//         fontFamily: 'System',
+//         marginBottom: 4,
+//     },
+//     levelContainer: {
+//         flexDirection: 'row',
+//         alignItems: 'center',
+//         justifyContent: 'space-between',
+//     },
+//     levelText: {
+//         fontSize: 16,
+//         color: '#8B7355',
+//         fontFamily: 'System',
+//         fontStyle: 'italic',
+//     },
+//     pointsContainer: {
+//         flexDirection: 'row',
+//         alignItems: 'center',
+//         backgroundColor: '#FFF8E1',
+//         paddingHorizontal: 10,
+//         paddingVertical: 4,
+//         borderRadius: 12,
+//     },
+//     pointsText: {
+//         fontSize: 14,
+//         color: '#D4AF37',
+//         marginLeft: 4,
+//         fontWeight: '600',
+//     },
+//     statsGrid: {
+//         paddingHorizontal: 15,
 //         marginBottom: 5,
 //     },
-//     badgeContainer: {
+//     row: {
 //         flexDirection: 'row',
-//         alignItems: 'center',
+//         justifyContent: 'space-between',
+//         marginBottom: 5,
 //     },
-//     levelBadge: {
-//         backgroundColor: '#FFD700',
-//         color: '#000',
-//         paddingHorizontal: 8,
-//         paddingVertical: 2,
-//         borderRadius: 10,
-//         fontSize: 12,
-//         marginRight: 10,
-//     },
-//     points: {
-//         color: '#666',
-//         fontSize: 14,
-//     },
-//     editButton: {
-//         padding: 5,
-//     },
-//     menuContainer: {
-//         backgroundColor: '#fff',
-//         borderRadius: 10,
-//         margin: 10,
-//         overflow: 'hidden',
-//     },
-//     menuItem: {
-//         flexDirection: 'row',
-//         alignItems: 'center',
-//         padding: 15,
-//         borderBottomWidth: 1,
-//         borderBottomColor: '#f0f0f0',
-//     },
-//     menuItemEven: {
-//         backgroundColor: '#fafafa',
-//     },
-//     menuIcon: {
-//         marginRight: 15,
-//         width: 24,
-//     },
-//     menuLabel: {
+//     statCard: {
 //         flex: 1,
-//         fontSize: 16,
+//         marginHorizontal: 5,
+//         borderRadius: 12,
+//         borderWidth: 1,
+//         borderColor: '#E8DFCA',
+//         backgroundColor: '#FFFFFF',
+//         borderLeftWidth: 4,
+//         padding: 15,
+//         shadowColor: '#8B7355',
+//         shadowOffset: { width: 0, height: 1 },
+//         shadowOpacity: 0.05,
+//         shadowRadius: 4,
+//         elevation: 2,
+//         overflow: 'hidden'
 //     },
-//     footer: {
+//     statContent: {
+//         flexDirection: 'row',
 //         alignItems: 'center',
-//         padding: 20,
 //     },
-//     version: {
-//         color: '#999',
+//     iconContainer: {
+//         width: 48,
+//         height: 48,
+//         borderRadius: 24,
+//         justifyContent: 'center',
+//         alignItems: 'center',
+//         marginRight: 12,
+//     },
+//     statTextContainer: {
+//         flex: 1,
+//     },
+//     statCount: {
+//         fontSize: 24,
+//         fontWeight: 'bold',
+//         color: '#5D4037',
+//         marginBottom: 2,
+//     },
+//     statTitle: {
+//         fontSize: 14,
+//         color: '#8B7355',
+//         marginBottom: 2,
+//     },
+//     statSubtitle: {
 //         fontSize: 12,
+//         color: '#A1887F',
+//         fontStyle: 'italic',
+//     },
+//     activitiesCard: {
+//         backgroundColor: '#FFFFFF',
+//         borderRadius: 15,
+//         borderWidth: 1,
+//         borderColor: '#E8DFCA',
+//         marginHorizontal: 15,
+//         marginBottom: 20,
+//         padding: 20,
+//         shadowColor: '#8B7355',
+//         shadowOffset: { width: 0, height: 2 },
+//         shadowOpacity: 0.1,
+//         shadowRadius: 6,
+//         elevation: 3,
+//     },
+//     sectionHeader: {
+//         flexDirection: 'row',
+//         justifyContent: 'space-between',
+//         alignItems: 'center',
+//         marginBottom: 15,
+//     },
+//     sectionTitle: {
+//         fontSize: 18,
+//         fontWeight: 'bold',
+//         color: '#5D4037',
+//         fontFamily: 'System',
+//     },
+//     activityItem: {
+//         flexDirection: 'row',
+//         alignItems: 'center',
+//         paddingVertical: 12,
+//     },
+//     activityIcon: {
+//         width: 40,
+//         height: 40,
+//         borderRadius: 20,
+//         justifyContent: 'center',
+//         alignItems: 'center',
+//         marginRight: 12,
+//     },
+//     activityContent: {
+//         flex: 1,
+//     },
+//     activityTitle: {
+//         fontSize: 16,
+//         color: '#5D4037',
+//         marginBottom: 4,
+//     },
+//     activityTime: {
+//         fontSize: 12,
+//         color: '#A1887F',
+//         fontStyle: 'italic',
+//     },
+//     bottomDecoration: {
+//         alignItems: 'center',
+//         paddingVertical: 20,
+//         paddingBottom: 30,
+//     },
+//     decorationText: {
+//         fontSize: 14,
+//         color: '#8B7355',
+//         fontStyle: 'italic',
+//         textAlign: 'center',
+//         letterSpacing: 2,
 //     },
 // });
 
-// export default ProfileScreen;
+// export default PersonalPage;
 
 import React, { Component } from 'react';
-import { View, Text, StyleSheet, ScrollView, Image, TouchableOpacity, Alert } from 'react-native';
-import { Avatar, Card, Divider, Icon, Badge, Button } from 'react-native-elements';
-import { connect } from 'react-redux';
-import { THEMES } from '../../../constant/constants';
+import {
+    View,
+    ScrollView,
+    StyleSheet,
+    Dimensions,
+    StatusBar,
+    Text,
+    Image,
+    Animated,
+    Easing
+} from 'react-native';
+import {
+    Button,
+    Icon,
+    Card,
+    Divider
+} from 'react-native-elements';
 
-class MyProfile extends Component<Props, State>  {
-    constructor(props) {
+const { width, height } = Dimensions.get('window');
+
+interface Props {
+    theme: any,
+    navigation: any,
+}
+
+interface State {
+    fadeAnim: any,
+    slideAnim: any,
+    rotateAnim: any,
+}
+
+class UnloggedPersonalPage extends Component<Props, State> {
+    constructor(props: Props) {
         super(props);
         this.state = {
-            userInfo: {
-                name: '用户姓名',
-                avatar: 'https://randomuser.me/api/portraits/men/1.jpg',
-                level: '黄金会员',
-                points: 1280,
-                phone: '138****1234'
-            },
-            menuItems: [
-                { icon: 'shopping-bag', label: '我的订单', key: 'orders', badge: 2 },
-                { icon: 'favorite', label: '我的收藏', key: 'favorites' },
-                { icon: 'card-giftcard', label: '优惠券', key: 'coupons', badge: 5 },
-                { icon: 'account-balance-wallet', label: '钱包', key: 'wallet' },
-                { icon: 'location-on', label: '地址管理', key: 'address' },
-                { icon: 'settings', label: '设置', key: 'Settings' },
-                { icon: 'help', label: '帮助与反馈', key: 'help' },
-                { icon: 'info', label: '关于我们', key: 'about' },
-            ],
-            stats: [
-                { label: '待付款', value: 2, icon: 'credit-card' },
-                { label: '待发货', value: 1, icon: 'local-shipping' },
-                { label: '待收货', value: 3, icon: 'local-post-office' },
-                { label: '待评价', value: 5, icon: 'rate-review' },
-            ]
+            fadeAnim: new Animated.Value(0),
+            slideAnim: new Animated.Value(30),
+            rotateAnim: new Animated.Value(0),
         };
     }
 
     componentDidMount() {
-        console.log('ProfileScreen mounted');
+        // 启动动画
+        Animated.parallel([
+            Animated.timing(this.state.fadeAnim, {
+                toValue: 1,
+                duration: 1000,
+                easing: Easing.out(Easing.cubic),
+                useNativeDriver: true,
+            }),
+            Animated.timing(this.state.slideAnim, {
+                toValue: 0,
+                duration: 800,
+                easing: Easing.out(Easing.cubic),
+                useNativeDriver: true,
+            }),
+            Animated.loop(
+                Animated.sequence([
+                    Animated.timing(this.state.rotateAnim, {
+                        toValue: 1,
+                        duration: 15000,
+                        easing: Easing.linear,
+                        useNativeDriver: true,
+                    }),
+                    Animated.timing(this.state.rotateAnim, {
+                        toValue: 0,
+                        duration: 15000,
+                        easing: Easing.linear,
+                        useNativeDriver: true,
+                    }),
+                ])
+            ),
+        ]).start();
     }
 
-    handleMenuItemPress = (key) => {
-        Alert.alert('提示', `您点击了: ${key}`);
-        // 实际项目中这里可以导航到对应页面
-        this.props.navigation.navigate('CategoryProductsList')
-    }
-
-    handleStatItemPress = (label) => {
-        Alert.alert('提示', `查看${label}`);
-    }
-
-    // 获取当前主题配置
-    getCurrentTheme = () => {
-        const { theme } = this.props;
-        return THEMES[theme] || THEMES.light; // 默认使用浅色主题
-    }
-
-    render() {
-        
-        const { theme } = this.props;
-        const { userInfo, menuItems, stats } = this.state;
-        const currentTheme = this.getCurrentTheme();
+    renderHeader = () => {
+        const rotate = this.state.rotateAnim.interpolate({
+            inputRange: [0, 1],
+            outputRange: ['0deg', '360deg'],
+        });
 
         return (
-            <View style={[styles.container, { backgroundColor: currentTheme.colors.background }]}>
-                <ScrollView>
-                    {/* 用户信息头部 */}
-                    <Card containerStyle={[styles.headerCard, { backgroundColor: currentTheme.colors.cardBackground }]}>
-                        <View style={styles.header}>
-                            <Avatar
-                                rounded
-                                size="large"
-                                source={{ uri: userInfo.avatar }}
-                                containerStyle={styles.avatar}
-                            />
-                            <View style={styles.userInfo}>
-                                <Text style={[styles.userName, { color: currentTheme.colors.text }]}>{userInfo.name}</Text>
-                                <View style={styles.badgeContainer}>
-                                    <Badge
-                                        value={userInfo.level}
-                                        status="success"
-                                        badgeStyle={styles.levelBadge}
-                                        textStyle={styles.levelText}
-                                    />
-                                    <Text style={[styles.points, { color: currentTheme.colors.text }]}>积分: {userInfo.points}</Text>
-                                </View>
-                                <Text style={styles.phone}>{userInfo.phone}</Text>
-                            </View>
-                            <TouchableOpacity
-                                style={styles.editButton}
-                                onPress={() => this.handleMenuItemPress('edit')}
-                            >
-                                <Icon name="edit" size={20} color={currentTheme.colors.primary} />
-                            </TouchableOpacity>
-                        </View>
-                    </Card>
-
-                    {/* 订单状态统计 */}
-                    <Card containerStyle={[styles.statsCard, { backgroundColor: currentTheme.colors.cardBackground }]}>
-                        <View style={styles.statsContainer}>
-                            {stats.map((stat, index) => (
-                                <TouchableOpacity
-                                    key={index}
-                                    style={styles.statItem}
-                                    onPress={() => this.handleStatItemPress(stat.label)}
-                                >
-                                    <Badge
-                                        value={stat.value}
-                                        status="error"
-                                        containerStyle={styles.statBadge}
-                                    />
-                                    <Icon name={stat.icon} size={24} color={currentTheme.colors.primary} />
-                                    <Text style={[styles.statLabel, { color: currentTheme.colors.text }]}>{stat.label}</Text>
-                                </TouchableOpacity>
-                            ))}
-                        </View>
-                    </Card>
-
-                    {/* 功能菜单 */}
-                    <Card containerStyle={[styles.menuCard, { backgroundColor: currentTheme.colors.cardBackground }]}>
-                        {menuItems.map((item, index) => (
-                            <View key={item.key}>
-                                <TouchableOpacity
-                                    style={styles.menuItem}
-                                    onPress={() => this.handleMenuItemPress(item.key)}
-                                >
-                                    <View style={styles.menuLeft}>
-                                        <Icon name={item.icon} size={20} color={currentTheme.colors.primary} style={styles.menuIcon} />
-                                        <Text style={[styles.menuLabel, { color: currentTheme.colors.text }]}>{item.label}</Text>
-                                    </View>
-                                    <View style={styles.menuRight}>
-                                        {item.badge && (
-                                            <Badge
-                                                value={item.badge}
-                                                status="primary"
-                                                containerStyle={styles.badgeContainer}
-                                            />
-                                        )}
-                                        <Icon name="chevron-right" size={20} color="#ccc" />
-                                    </View>
-                                </TouchableOpacity>
-                                {index < menuItems.length - 1 && <Divider style={[styles.divider, { backgroundColor: currentTheme.colors.border }]} />}
-                            </View>
-                        ))}
-                    </Card>
-
-                    {/* 底部操作按钮 */}
-                    <Card containerStyle={[styles.footerCard, { backgroundColor: currentTheme.colors.cardBackground }]}>
-                        <Button
-                            title="退出登录"
-                            type="outline"
-                            buttonStyle={[styles.logoutButton, { borderColor: currentTheme.colors.primary }]}
-                            titleStyle={{ color: currentTheme.colors.primary }}
-                            onPress={() => Alert.alert('提示', '确定要退出登录吗?')}
+            <Animated.View
+                style={[
+                    styles.headerContainer,
+                    {
+                        opacity: this.state.fadeAnim,
+                        transform: [{ translateY: this.state.slideAnim }]
+                    }
+                ]}
+            >
+                <View style={styles.avatarPlaceholder}>
+                    <Animated.View style={{ transform: [{ rotate }] }}>
+                        <Icon
+                            name="user"
+                            type="feather"
+                            size={80}
+                            color="#8B7355"
                         />
-                        <Text style={[styles.version, { color: currentTheme.colors.text }]}>版本号: 1.0.0</Text>
-                    </Card>
+                    </Animated.View>
+                    <View style={styles.avatarRing} />
+                </View>
+
+                <Text style={styles.title}>欢迎来到爱学习</Text>
+                <Text style={styles.subtitle}>登录以查看您的个人空间</Text>
+            </Animated.View>
+        );
+    };
+
+    renderLoginButtons = () => {
+        return (
+            <Animated.View
+                style={[
+                    styles.buttonsContainer,
+                    {
+                        opacity: this.state.fadeAnim,
+                        transform: [{ translateY: this.state.slideAnim }]
+                    }
+                ]}
+            >
+                <Button
+                    title="立即登录"
+                    icon={
+                        <Icon
+                            name="log-in"
+                            type="feather"
+                            size={20}
+                            color="#FFFFFF"
+                            style={{ marginRight: 10 }}
+                        />
+                    }
+                    buttonStyle={styles.loginButton}
+                    containerStyle={styles.buttonContainer}
+                    titleStyle={styles.buttonTitle}
+                    onPress={() => this.props.navigation.navigate("Login")}
+                    raised
+                />
+            </Animated.View>
+        );
+    };
+
+    renderFeatures = () => {
+        const features = [
+            {
+                icon: 'book-open',
+                title: '已读文章',
+                description: '记录您的阅读历程',
+                count: '',
+                color: '#8B4513'
+            },
+            {
+                icon: 'bookmark',
+                title: '收藏书籍',
+                description: '建立个人藏书阁',
+                count: '',
+                color: '#8B7355'
+            },
+            {
+                icon: 'edit',
+                title: '已答题库',
+                description: '积累知识智慧',
+                count: '',
+                color: '#556B2F'
+            },
+            {
+                icon: 'alert-circle',
+                title: '错题本',
+                description: '温故而知新',
+                count: '',
+                color: '#8B0000'
+            },
+        ];
+
+        return (
+            <Animated.View
+                style={[
+                    styles.featuresContainer,
+                    {
+                        opacity: this.state.fadeAnim,
+                    }
+                ]}
+            >
+                <Text style={styles.featuresTitle}>登录后可享功能</Text>
+
+                <View style={styles.featuresGrid}>
+                    {features.map((feature, index) => (
+                        <Card
+                            key={index}
+                            containerStyle={[
+                                styles.featureCard,
+                                { borderTopColor: feature.color }
+                            ]}
+                        >
+                            <View style={styles.featureContent}>
+                                <View style={[styles.featureIcon, { backgroundColor: feature.color + '20' }]}>
+                                    <Icon
+                                        name={feature.icon}
+                                        type="feather"
+                                        size={22}
+                                        color={feature.color}
+                                    />
+                                </View>
+                                <Text style={styles.featureCardTitle}>{feature.title}</Text>
+                                <Text style={styles.featureDescription}>{feature.description}</Text>
+                            </View>
+                        </Card>
+                    ))}
+                </View>
+            </Animated.View>
+        );
+    };
+
+    renderBenefits = () => {
+        const benefits = [
+            { icon: 'award', text: '个性化学习进度跟踪' },
+            { icon: 'star', text: '解锁更多古典文献' },
+            { icon: 'users', text: '加入文人雅士交流圈' },
+            { icon: 'trending-up', text: '记录成长与成就' },
+        ];
+
+        return (
+            <Card containerStyle={styles.benefitsCard}>
+                <View style={styles.benefitsHeader}>
+                    <Icon name="gift" type="feather" size={24} color="#D4AF37" />
+                    <Text style={styles.benefitsTitle}>登录后可获得</Text>
+                </View>
+                <Divider color="#F5F1E8" style={{ marginVertical: 15 }} />
+
+                {benefits.map((benefit, index) => (
+                    <View key={index} style={styles.benefitItem}>
+                        <View style={styles.benefitIcon}>
+                            <Icon
+                                name={benefit.icon}
+                                type="feather"
+                                size={18}
+                                color="#8B7355"
+                            />
+                        </View>
+                        <Text style={styles.benefitText}>{benefit.text}</Text>
+                    </View>
+                ))}
+            </Card>
+        );
+    };
+
+    renderClassicQuote = () => {
+        const quotes = [
+            "书中自有黄金屋，书中自有颜如玉",
+            "学而不思则罔，思而不学则殆",
+            "读书破万卷，下笔如有神",
+            "腹有诗书气自华"
+        ];
+        const randomQuote = quotes[Math.floor(Math.random() * quotes.length)];
+
+        return (
+            <Animated.View
+                style={[
+                    styles.quoteContainer,
+                    {
+                        opacity: this.state.fadeAnim,
+                    }
+                ]}
+            >
+                <Icon
+                    name="quote-left"
+                    type="font-awesome"
+                    size={20}
+                    color="#8B7355"
+                    style={{ marginRight: 10 }}
+                />
+                <Text style={styles.quoteText}>{randomQuote}</Text>
+                <Icon
+                    name="quote-right"
+                    type="font-awesome"
+                    size={20}
+                    color="#8B7355"
+                    style={{ marginLeft: 10 }}
+                />
+            </Animated.View>
+        );
+    };
+
+    render() {
+        return (
+            <View style={styles.container}>
+                <StatusBar backgroundColor="#F5F1E8" barStyle="dark-content" />
+                <ScrollView
+                    style={styles.scrollView}
+                    showsVerticalScrollIndicator={false}
+                    contentContainerStyle={styles.scrollContent}
+                >
+                    {this.renderHeader()}
+                    {this.renderLoginButtons()}
+                    {this.renderClassicQuote()}
+                    {this.renderFeatures()}
+                    {this.renderBenefits()}
+
+                    {/* 底部装饰 */}
+                    <View style={styles.bottomDecoration}>
+                        <Text style={styles.bottomText}>开启您的古典文学之旅</Text>
+                    </View>
                 </ScrollView>
             </View>
         );
@@ -375,124 +717,276 @@ class MyProfile extends Component<Props, State>  {
 const styles = StyleSheet.create({
     container: {
         flex: 1,
+        backgroundColor: '#F5F1E8',
     },
-    headerCard: {
-        borderRadius: 10,
-        margin: 10,
-        padding: 15,
-        marginBottom: 10,
-    },
-    header: {
-        flexDirection: 'row',
-        alignItems: 'center',
-    },
-    avatar: {
-        marginRight: 15,
-    },
-    userInfo: {
+    scrollView: {
         flex: 1,
     },
-    userName: {
+    scrollContent: {
+        paddingBottom: 40,
+    },
+    headerContainer: {
+        alignItems: 'center',
+        paddingTop: 40,
+        paddingHorizontal: 20,
+    },
+    avatarPlaceholder: {
+        width: 120,
+        height: 120,
+        borderRadius: 60,
+        backgroundColor: '#FFFFFF',
+        justifyContent: 'center',
+        alignItems: 'center',
+        borderWidth: 2,
+        borderColor: '#E8DFCA',
+        marginBottom: 20,
+        position: 'relative',
+        shadowColor: '#8B7355',
+        shadowOffset: { width: 0, height: 4 },
+        shadowOpacity: 0.1,
+        shadowRadius: 8,
+        elevation: 5,
+    },
+    avatarRing: {
+        position: 'absolute',
+        width: 130,
+        height: 130,
+        borderRadius: 65,
+        borderWidth: 1,
+        borderColor: '#8B7355',
+        borderStyle: 'dashed',
+    },
+    title: {
+        fontSize: 28,
+        fontWeight: 'bold',
+        color: '#5D4037',
+        marginBottom: 8,
+        fontFamily: 'System',
+        letterSpacing: 1,
+    },
+    subtitle: {
+        fontSize: 16,
+        color: '#8B7355',
+        marginBottom: 20,
+        fontStyle: 'italic',
+    },
+    decorationLine: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        justifyContent: 'center',
+        paddingVertical: 10,
+    },
+    line: {
+        width: 30,
+        height: 1,
+        backgroundColor: '#8B7355',
+        marginHorizontal: 15,
+        opacity: 0.6,
+    },
+    buttonsContainer: {
+        paddingHorizontal: 40,
+        marginTop: 20,
+        alignItems: 'center',
+    },
+    buttonContainer: {
+        width: '100%',
+        marginBottom: 12,
+    },
+    loginButton: {
+        backgroundColor: '#8B7355',
+        // borderRadius: 25,
+        height: 50,
+        borderWidth: 1,
+        borderColor: '#8B7355',
+        overflow: 'hidden',
+    },
+    registerButton: {
+        backgroundColor: 'transparent',
+        // borderRadius: 25,
+        height: 50,
+        borderWidth: 1,
+        borderColor: '#8B7355',
+        overflow: 'hidden',
+    },
+    buttonTitle: {
+        fontSize: 16,
+        fontWeight: '600',
+        letterSpacing: 1,
+    },
+    registerTitle: {
+        fontSize: 16,
+        color: '#8B7355',
+        fontWeight: '600',
+        letterSpacing: 1,
+    },
+    guestTitle: {
+        fontSize: 14,
+        color: '#8B7355',
+        fontStyle: 'italic',
+    },
+    orText: {
+        color: '#A1887F',
+        marginVertical: 8,
+        fontSize: 14,
+    },
+    quoteContainer: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        justifyContent: 'center',
+        paddingHorizontal: 30,
+        marginVertical: 25,
+        marginHorizontal: 20,
+        backgroundColor: '#FFFFFF',
+        borderRadius: 15,
+        paddingVertical: 15,
+        borderWidth: 1,
+        borderColor: '#E8DFCA',
+        shadowColor: '#8B7355',
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.05,
+        shadowRadius: 4,
+        elevation: 2,
+    },
+    quoteText: {
+        fontSize: 14,
+        color: '#5D4037',
+        fontStyle: 'italic',
+        textAlign: 'center',
+        flex: 1,
+        lineHeight: 22,
+    },
+    featuresContainer: {
+        paddingHorizontal: 15,
+        marginBottom: 20,
+    },
+    featuresTitle: {
         fontSize: 18,
         fontWeight: 'bold',
-        marginBottom: 5,
-    },
-    badgeContainer: {
-        flexDirection: 'row',
-        alignItems: 'center',
-        marginBottom: 5,
-    },
-    levelBadge: {
-        backgroundColor: '#FFD700',
-        height: 20,
-    },
-    levelText: {
-        fontSize: 12,
-        color: '#000',
-    },
-    points: {
-        fontSize: 14,
-        marginLeft: 10,
-    },
-    phone: {
-        color: '#666',
-        fontSize: 14,
-    },
-    editButton: {
-        padding: 5,
-    },
-    statsCard: {
-        borderRadius: 10,
-        margin: 10,
-        padding: 15,
-        marginBottom: 10,
-    },
-    statsContainer: {
-        flexDirection: 'row',
-        justifyContent: 'space-around',
-    },
-    statItem: {
-        alignItems: 'center',
-    },
-    statBadge: {
-        position: 'absolute',
-        top: -5,
-        right: -5,
-        zIndex: 1,
-    },
-    statLabel: {
-        fontSize: 12,
-        marginTop: 5,
-    },
-    menuCard: {
-        borderRadius: 10,
-        margin: 10,
-        padding: 0,
-        marginBottom: 10,
-    },
-    menuItem: {
-        flexDirection: 'row',
-        alignItems: 'center',
-        justifyContent: 'space-between',
-        padding: 15,
-    },
-    menuLeft: {
-        flexDirection: 'row',
-        alignItems: 'center',
-    },
-    menuIcon: {
-        marginRight: 15,
-        width: 20,
-    },
-    menuLabel: {
-        fontSize: 16,
-    },
-    menuRight: {
-        flexDirection: 'row',
-        alignItems: 'center',
-    },
-    divider: {
-        marginHorizontal: 15,
-    },
-    footerCard: {
-        borderRadius: 10,
-        margin: 10,
-        padding: 15,
-        alignItems: 'center',
-    },
-    logoutButton: {
-        width: '100%',
+        color: '#5D4037',
         marginBottom: 15,
+        textAlign: 'center',
+        fontFamily: 'System',
     },
-    version: {
+    featuresGrid: {
+        flexDirection: 'row',
+        flexWrap: 'wrap',
+        justifyContent: 'space-between',
+    },
+    featureCard: {
+        width: (width - 80) / 2 - 5,
+        borderRadius: 12,
+        borderWidth: 1,
+        borderColor: '#E8DFCA',
+        backgroundColor: '#FFFFFF',
+        borderTopWidth: 4,
+        padding: 15,
+        marginBottom: 10,
+        shadowColor: '#8B7355',
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.05,
+        shadowRadius: 4,
+        elevation: 2,
+    },
+    featureContent: {
+        alignItems: 'center',
+    },
+    featureIcon: {
+        width: 50,
+        height: 50,
+        borderRadius: 25,
+        justifyContent: 'center',
+        alignItems: 'center',
+        marginBottom: 10,
+    },
+    featureCardTitle: {
+        fontSize: 15,
+        fontWeight: '600',
+        color: '#5D4037',
+        marginBottom: 4,
+        textAlign: 'center',
+    },
+    featureDescription: {
         fontSize: 12,
+        color: '#8B7355',
+        textAlign: 'center',
+        marginBottom: 8,
+        lineHeight: 16,
+    },
+    featureCount: {
+        fontSize: 16,
+        fontWeight: 'bold',
+        color: '#A1887F',
+        fontStyle: 'italic',
+    },
+    benefitsCard: {
+        backgroundColor: '#FFFFFF',
+        borderRadius: 15,
+        borderWidth: 1,
+        borderColor: '#E8DFCA',
+        marginHorizontal: 15,
+        marginBottom: 20,
+        padding: 20,
+        shadowColor: '#8B7355',
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.1,
+        shadowRadius: 6,
+        elevation: 3,
+    },
+    benefitsHeader: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        justifyContent: 'center',
+    },
+    benefitsTitle: {
+        fontSize: 18,
+        fontWeight: 'bold',
+        color: '#5D4037',
+        marginLeft: 10,
+        fontFamily: 'System',
+    },
+    benefitItem: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        marginBottom: 12,
+        paddingHorizontal: 5,
+    },
+    benefitIcon: {
+        width: 32,
+        height: 32,
+        borderRadius: 16,
+        backgroundColor: '#F5F1E8',
+        justifyContent: 'center',
+        alignItems: 'center',
+        marginRight: 12,
+    },
+    benefitText: {
+        fontSize: 15,
+        color: '#5D4037',
+        flex: 1,
+    },
+    bottomDecoration: {
+        alignItems: 'center',
+        paddingTop: 20,
+    },
+    bottomText: {
+        fontSize: 14,
+        color: '#8B7355',
+        marginBottom: 20,
+        fontStyle: 'italic',
+        letterSpacing: 1,
+    },
+    sealContainer: {
+        position: 'relative',
+        alignItems: 'center',
+        justifyContent: 'center',
+    },
+    sealText: {
+        position: 'absolute',
+        fontSize: 24,
+        fontWeight: 'bold',
+        color: '#FFFFFF',
+        fontFamily: 'System',
     },
 });
 
-export default connect(
-    (state: any) => ({
-        theme: state.settings.theme,
-    }),
-    (dispatch: any) => ({
-    })
-)(MyProfile)
+export default UnloggedPersonalPage;
