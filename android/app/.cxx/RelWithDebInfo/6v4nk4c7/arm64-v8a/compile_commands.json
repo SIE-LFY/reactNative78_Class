@@ -1,0 +1,7 @@
+[
+{
+  "directory": "/Users/liufuyou/demo/RN78ClassDemo/android/app/.cxx/RelWithDebInfo/6v4nk4c7/arm64-v8a",
+  "command": "/Users/liufuyou/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/Users/liufuyou/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Drn78class_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D__BIONIC_NO_PAGE_SIZE_MACRO -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=c++17 -O2 -g -DNDEBUG -fPIC -std=gnu++11 -o CMakeFiles/rn78class.dir/rn78class.cpp.o -c /Users/liufuyou/demo/RN78ClassDemo/android/app/src/main/cpp/rn78class.cpp",
+  "file": "/Users/liufuyou/demo/RN78ClassDemo/android/app/src/main/cpp/rn78class.cpp"
+}
+]

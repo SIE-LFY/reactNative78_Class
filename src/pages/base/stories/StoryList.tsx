@@ -43,7 +43,7 @@ const storyData = [
         id: 4,
         title: '安徒生童话',
         category: '童话',
-        image: require('../../../assets/images/story/antushengtonghua.png'),
+        image: require('../../../assets/images/story/antushengtonghua.jpg'),
         description: '安徒生童话是丹麦作家安徒生的童话作品，也是世界上最有名的童话作品集之一。他最著名的童话故事有《海的女儿》、《小锡兵》、《冰雪女王》、《拇指姑娘》、《卖火柴的小女孩》、《丑小鸭》和《红鞋》等。尽管创作体裁属于童话，但是其中蕴含了丰富的人生哲理。',
         color: '#96CEB4',
         url: 'FairyTaleList',

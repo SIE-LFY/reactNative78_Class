@@ -1,0 +1,3 @@
+/Users/liufuyou/demo/RN78ClassDemo/android/app/.cxx/RelWithDebInfo/6v4nk4c7/arm64-v8a/CMakeFiles/rn78class.dir
+/Users/liufuyou/demo/RN78ClassDemo/android/app/.cxx/RelWithDebInfo/6v4nk4c7/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/liufuyou/demo/RN78ClassDemo/android/app/.cxx/RelWithDebInfo/6v4nk4c7/arm64-v8a/CMakeFiles/rebuild_cache.dir

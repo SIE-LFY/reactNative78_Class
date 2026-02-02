@@ -1,9 +1,9 @@
 {
   "enabled": true,
-  "prefabPath": "/private/var/root/.gradle/caches/modules-2/files-2.1/com.google.prefab/cli/2.1.0/aa32fec809c44fa531f01dcfb739b5b3304d3050/cli-2.1.0-all.jar",
+  "prefabPath": "/Users/liufuyou/.gradle/caches/modules-2/files-2.1/com.google.prefab/cli/2.1.0/aa32fec809c44fa531f01dcfb739b5b3304d3050/cli-2.1.0-all.jar",
   "packages": [
-    "/private/var/root/.gradle/caches/8.12/transforms/cb126fe6e83b8cfe95e537dc5f53828e/transformed/react-android-0.78.0-release/prefab",
-    "/private/var/root/.gradle/caches/8.12/transforms/f00ae8e4a981a4629fb426cfa436f747/transformed/hermes-android-0.78.0-release/prefab",
-    "/private/var/root/.gradle/caches/8.12/transforms/bbbd7faada6db350ac59925f93ab342e/transformed/fbjni-0.7.0/prefab"
+    "/Users/liufuyou/.gradle/caches/8.12/transforms/eabd8cc105ba2838048a1f12f7aed837/transformed/jetified-react-android-0.78.0-release/prefab",
+    "/Users/liufuyou/.gradle/caches/8.12/transforms/b137bffe05fa49a47f82ec7ee55bed7a/transformed/jetified-hermes-android-0.78.0-release/prefab",
+    "/Users/liufuyou/.gradle/caches/8.12/transforms/a8b92c8222e2e1e6b43cad54fdde4c10/transformed/jetified-fbjni-0.7.0/prefab"
   ]
 }

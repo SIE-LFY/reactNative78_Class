@@ -84,7 +84,30 @@ android {
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
         versionName "1.0.0"
+        // externalNativeBuild {
+        //     cmake {
+        //         cppFlags "-std=c++11 -frtti -fexceptions"
+        //         // 尝试关闭异常处理
+        //         arguments "-DANDROID_STL=c++_shared"
+        //         version "3.22.1"
+        //     }
+        // }
+        sourceSets {
+            main {
+                jniLibs.srcDirs = ['src/main/jniLibs']
+                jni.srcDirs = []
+            }
+        }
+        ndk {
+            abiFilters 'armeabi-v7a', 'arm64-v8a', 'x86', 'x86_64'
+        }
     }
+    // externalNativeBuild {
+    //     cmake {
+    //         path "src/main/cpp/CMakeLists.txt"
+    //         version "3.22.1"
+    //     }
+    // }
     signingConfigs {
 //        debug {
 //            storeFile file('debug.keystore')
@@ -122,6 +145,13 @@ android {
 dependencies {
     // The version of react-native is set by the React Native Gradle Plugin
     implementation("com.facebook.react:react-android")
+    implementation project(':react-native-safe-area-context')
+    implementation project(':react-native-screens')
+    implementation project(':react-native-svg')
+    implementation project(':react-native-vector-icons')
+    implementation project(':react-native-webview')
+    implementation project(':react-native-gesture-handler')
+    implementation project(':react-native-linear-gradient')
 
     if (hermesEnabled.toBoolean()) {
         implementation("com.facebook.react:hermes-android")

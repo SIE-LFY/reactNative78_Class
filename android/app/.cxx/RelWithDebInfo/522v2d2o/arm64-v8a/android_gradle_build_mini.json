@@ -35,9 +35,9 @@
       "abi": "arm64-v8a",
       "output": "/Users/liufuyou/demo/RN78ClassDemo/android/app/build/intermediates/cxx/RelWithDebInfo/522v2d2o/obj/arm64-v8a/libreact_codegen_safeareacontext.so",
       "runtimeFiles": [
-        "/private/var/root/.gradle/caches/8.12/transforms/bbbd7faada6db350ac59925f93ab342e/transformed/fbjni-0.7.0/prefab/modules/fbjni/libs/android.arm64-v8a/libfbjni.so",
-        "/private/var/root/.gradle/caches/8.12/transforms/cb126fe6e83b8cfe95e537dc5f53828e/transformed/react-android-0.78.0-release/prefab/modules/jsi/libs/android.arm64-v8a/libjsi.so",
-        "/private/var/root/.gradle/caches/8.12/transforms/cb126fe6e83b8cfe95e537dc5f53828e/transformed/react-android-0.78.0-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so"
+        "/Users/liufuyou/.gradle/caches/8.12/transforms/a8b92c8222e2e1e6b43cad54fdde4c10/transformed/jetified-fbjni-0.7.0/prefab/modules/fbjni/libs/android.arm64-v8a/libfbjni.so",
+        "/Users/liufuyou/.gradle/caches/8.12/transforms/eabd8cc105ba2838048a1f12f7aed837/transformed/jetified-react-android-0.78.0-release/prefab/modules/jsi/libs/android.arm64-v8a/libjsi.so",
+        "/Users/liufuyou/.gradle/caches/8.12/transforms/eabd8cc105ba2838048a1f12f7aed837/transformed/jetified-react-android-0.78.0-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so"
       ]
     },
     "react_codegen_rngesturehandler_codegen::@39f233abcd2c728bc6ec": {
@@ -55,9 +55,9 @@
       "abi": "arm64-v8a",
       "output": "/Users/liufuyou/demo/RN78ClassDemo/android/app/build/intermediates/cxx/RelWithDebInfo/522v2d2o/obj/arm64-v8a/libreact_codegen_rnscreens.so",
       "runtimeFiles": [
-        "/private/var/root/.gradle/caches/8.12/transforms/cb126fe6e83b8cfe95e537dc5f53828e/transformed/react-android-0.78.0-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so",
-        "/private/var/root/.gradle/caches/8.12/transforms/cb126fe6e83b8cfe95e537dc5f53828e/transformed/react-android-0.78.0-release/prefab/modules/jsi/libs/android.arm64-v8a/libjsi.so",
-        "/private/var/root/.gradle/caches/8.12/transforms/bbbd7faada6db350ac59925f93ab342e/transformed/fbjni-0.7.0/prefab/modules/fbjni/libs/android.arm64-v8a/libfbjni.so"
+        "/Users/liufuyou/.gradle/caches/8.12/transforms/eabd8cc105ba2838048a1f12f7aed837/transformed/jetified-react-android-0.78.0-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so",
+        "/Users/liufuyou/.gradle/caches/8.12/transforms/eabd8cc105ba2838048a1f12f7aed837/transformed/jetified-react-android-0.78.0-release/prefab/modules/jsi/libs/android.arm64-v8a/libjsi.so",
+        "/Users/liufuyou/.gradle/caches/8.12/transforms/a8b92c8222e2e1e6b43cad54fdde4c10/transformed/jetified-fbjni-0.7.0/prefab/modules/fbjni/libs/android.arm64-v8a/libfbjni.so"
       ]
     },
     "react_codegen_RNDateTimePickerCGen::@59b70ddc31ba2f8ef1d2": {
@@ -73,9 +73,9 @@
         "/Users/liufuyou/demo/RN78ClassDemo/android/app/build/intermediates/cxx/RelWithDebInfo/522v2d2o/obj/arm64-v8a/libreact_codegen_safeareacontext.so",
         "/Users/liufuyou/demo/RN78ClassDemo/android/app/build/intermediates/cxx/RelWithDebInfo/522v2d2o/obj/arm64-v8a/libreact_codegen_rnscreens.so",
         "/Users/liufuyou/demo/RN78ClassDemo/android/app/build/intermediates/cxx/RelWithDebInfo/522v2d2o/obj/arm64-v8a/libreact_codegen_rnsvg.so",
-        "/private/var/root/.gradle/caches/8.12/transforms/bbbd7faada6db350ac59925f93ab342e/transformed/fbjni-0.7.0/prefab/modules/fbjni/libs/android.arm64-v8a/libfbjni.so",
-        "/private/var/root/.gradle/caches/8.12/transforms/cb126fe6e83b8cfe95e537dc5f53828e/transformed/react-android-0.78.0-release/prefab/modules/jsi/libs/android.arm64-v8a/libjsi.so",
-        "/private/var/root/.gradle/caches/8.12/transforms/cb126fe6e83b8cfe95e537dc5f53828e/transformed/react-android-0.78.0-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so"
+        "/Users/liufuyou/.gradle/caches/8.12/transforms/a8b92c8222e2e1e6b43cad54fdde4c10/transformed/jetified-fbjni-0.7.0/prefab/modules/fbjni/libs/android.arm64-v8a/libfbjni.so",
+        "/Users/liufuyou/.gradle/caches/8.12/transforms/eabd8cc105ba2838048a1f12f7aed837/transformed/jetified-react-android-0.78.0-release/prefab/modules/jsi/libs/android.arm64-v8a/libjsi.so",
+        "/Users/liufuyou/.gradle/caches/8.12/transforms/eabd8cc105ba2838048a1f12f7aed837/transformed/jetified-react-android-0.78.0-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so"
       ]
     },
     "react_codegen_rnsvg::@4f40eb209d0c0b4a3b65": {
@@ -83,9 +83,9 @@
       "abi": "arm64-v8a",
       "output": "/Users/liufuyou/demo/RN78ClassDemo/android/app/build/intermediates/cxx/RelWithDebInfo/522v2d2o/obj/arm64-v8a/libreact_codegen_rnsvg.so",
       "runtimeFiles": [
-        "/private/var/root/.gradle/caches/8.12/transforms/cb126fe6e83b8cfe95e537dc5f53828e/transformed/react-android-0.78.0-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so",
-        "/private/var/root/.gradle/caches/8.12/transforms/cb126fe6e83b8cfe95e537dc5f53828e/transformed/react-android-0.78.0-release/prefab/modules/jsi/libs/android.arm64-v8a/libjsi.so",
-        "/private/var/root/.gradle/caches/8.12/transforms/bbbd7faada6db350ac59925f93ab342e/transformed/fbjni-0.7.0/prefab/modules/fbjni/libs/android.arm64-v8a/libfbjni.so"
+        "/Users/liufuyou/.gradle/caches/8.12/transforms/eabd8cc105ba2838048a1f12f7aed837/transformed/jetified-react-android-0.78.0-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so",
+        "/Users/liufuyou/.gradle/caches/8.12/transforms/eabd8cc105ba2838048a1f12f7aed837/transformed/jetified-react-android-0.78.0-release/prefab/modules/jsi/libs/android.arm64-v8a/libjsi.so",
+        "/Users/liufuyou/.gradle/caches/8.12/transforms/a8b92c8222e2e1e6b43cad54fdde4c10/transformed/jetified-fbjni-0.7.0/prefab/modules/fbjni/libs/android.arm64-v8a/libfbjni.so"
       ]
     },
     "react_codegen_rnasyncstorage::@1596841e19ec5b9eeffe": {

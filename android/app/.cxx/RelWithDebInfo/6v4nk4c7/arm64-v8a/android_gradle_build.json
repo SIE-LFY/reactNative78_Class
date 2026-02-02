@@ -1,0 +1,38 @@
+{
+  "buildFiles": [
+    "/Users/liufuyou/demo/RN78ClassDemo/android/app/src/main/cpp/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/liufuyou/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/liufuyou/demo/RN78ClassDemo/android/app/.cxx/RelWithDebInfo/6v4nk4c7/arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/liufuyou/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/liufuyou/demo/RN78ClassDemo/android/app/.cxx/RelWithDebInfo/6v4nk4c7/arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "rn78class::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "rn78class",
+      "output": "/Users/liufuyou/demo/RN78ClassDemo/android/app/build/intermediates/cxx/RelWithDebInfo/6v4nk4c7/obj/arm64-v8a/librn78class.so",
+      "runtimeFiles": []
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/Users/liufuyou/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/Users/liufuyou/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}
