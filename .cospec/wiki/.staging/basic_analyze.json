@@ -1,0 +1,99 @@
+{
+  "classifyName": "Applications",
+  "confidence": "高",
+  "techStack": [
+    "React Native",
+    "TypeScript",
+    "Redux Toolkit",
+    "React Navigation",
+    "i18next",
+    "axios",
+    "react-native-gesture-handler",
+    "react-native-safe-area-context",
+    "react-native-screens",
+    "react-native-svg",
+    "react-native-vector-icons"
+  ],
+  "projectScale": "中型",
+  "entrypoints": [
+    "index.js",
+    "src/App.tsx"
+  ],
+  "modules": [
+    {
+      "name": "诗词模块",
+      "relatedSources": [
+        "src/pages/base/poetry",
+        "src/data/poetryCi"
+      ]
+    },
+    {
+      "name": "成语故事模块",
+      "relatedSources": [
+        "src/pages/base/stories",
+        "src/data/stories",
+        "src/assets/images/story/idiom"
+      ]
+    },
+    {
+      "name": "题库模块",
+      "relatedSources": [
+        "src/pages/base/question"
+      ]
+    },
+    {
+      "name": "用户管理模块",
+      "relatedSources": [
+        "src/pages/base/my",
+        "src/pages/base/login",
+        "src/store/slices/userSlice.tsx"
+      ]
+    },
+    {
+      "name": "首页和导航模块",
+      "relatedSources": [
+        "src/pages/base/home",
+        "src/pages/base/tabs",
+        "src/pages/AppNavigation.tsx"
+      ]
+    },
+    {
+      "name": "系统设置模块",
+      "relatedSources": [
+        "src/pages/base/system",
+        "src/store/slices/settingsSlice.tsx"
+      ]
+    },
+    {
+      "name": "多语言本地化模块",
+      "relatedSources": [
+        "src/locales"
+      ]
+    },
+    {
+      "name": "朝代和诗人模块",
+      "relatedSources": [
+        "src/pages/base/dynasty",
+        "src/data/CiPaiList.json",
+        "src/data/DynastiesAndMajorEvents.json",
+        "src/data/poets"
+      ]
+    }
+  ],
+  "complexityLevel": "中等",
+  "recommendedStrategy": "标准",
+  "evidence": [
+    "package.json 显示这是一个 React Native 应用项目（React Native 0.78.0）",
+    "src 目录包含完整的 React Native 项目结构（pages、assets、data、store 等）",
+    "android 和 ios 目录表明这是一个跨平台移动应用",
+    "使用 Redux Toolkit 进行状态管理（src/store 目录）",
+    "使用 React Navigation 进行路由导航（@react-navigation/bottom-tabs、@react-navigation/stack 等）",
+    "包含诗词、成语故事、题库、用户管理等多个功能模块",
+    "多语言支持（zhCN、enUS、esMX、idID、thTH）",
+    "丰富的静态数据资源（JSON 文件存储诗词、故事等数据）",
+    "包含 i18next 和 react-i18next 用于国际化",
+    "使用 axios 进行 HTTP 请求",
+    "包含 react-native-gesture-handler、react-native-safe-area-context 等 UI 基础库"
+  ],
+  "summary": "RN78ClassDemo 是一个基于 React Native 的中文学习类移动应用，主要功能包括古诗词学习（唐诗、宋词、词牌等）、成语故事阅读、题库练习等。项目采用 TypeScript 开发，使用 Redux Toolkit 进行状态管理，React Navigation 进行路由导航，支持多语言（中文、英文、西班牙语、印尼语、泰语）。项目包含丰富的中文文化内容数据（预秦、楚汉、魏晋、唐宋等朝代的诗词、诗人成就、成语故事等），具有完整的应用架构和用户界面，是一个中等规模的跨平台移动应用。"
+}

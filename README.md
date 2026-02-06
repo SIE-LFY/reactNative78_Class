@@ -1,97 +1,74 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+以下是一个适合写入 README 的技术文档摘要，涵盖了自动生成的自动链接配置文件的作用和关键信息：
 
-# Getting Started
+---
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## 📦 自动链接配置说明
 
-## Step 1: Start Metro
+本项目使用 React Native 的自动链接机制，通过构建工具自动生成必要的原生模块配置文件，简化第三方库的集成流程。以下是相关文件及其作用的简要说明：
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+### 🔧 自动生成的文件
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+#### 1. Java 包列表 (`PackageList.java`)
+- **路径**: [/android/app/build/generated/autolinking/src/main/java/com/facebook/react/PackageList.java](file:///Users/liufuyou/demo/RN78ClassDemo/android/app/build/generated/autolinking/src/main/java/com/facebook/react/PackageList.java)
+- **作用**: 注册所有已安装的第三方原生模块包（`ReactPackage`），包括：
+  - `@react-native-async-storage/async-storage`
+  - `@react-native-community/datetimepicker`
+  - `react-native-gesture-handler`
+  - `react-native-linear-gradient`
+  - `react-native-safe-area-context`
+  - `react-native-screens`
+  - `react-native-svg`
+  - `react-native-vector-icons`
+  - `react-native-webview`
+- **注意事项**: 此文件为自动生成，请勿手动修改。
 
-```sh
-# Using npm
-npm start
+#### 2. CMake 配置 ([Android-autolinking.cmake](file:///Users/liufuyou/demo/RN78ClassDemo/android/app/build/generated/autolinking/src/main/jni/Android-autolinking.cmake))
+- **路径**: [/android/app/build/generated/autolinking/src/main/jni/Android-autolinking.cmake](file:///Users/liufuyou/demo/RN78ClassDemo/android/app/build/generated/autolinking/src/main/jni/Android-autolinking.cmake)
+- **作用**: 配置 JNI 层的构建逻辑，指定各模块的源码目录并链接目标库。
+- **关键内容**:
+  ```cmake
+  set(AUTOLINKED_LIBRARIES
+    react_codegen_rnasyncstorage
+    react_codegen_RNDateTimePickerCGen
+    ...
+  )
+  ```
 
-# OR using Yarn
-yarn start
-```
+#### 3. C++ 模块提供者 (`autolinking.cpp`)
+- **路径**: `/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp`
+- **作用**: 实现 TurboModule 和 ComponentDescriptor 的注册逻辑，支持 JSI 调用和原生组件渲染。
+- **关键函数**:
+  - `autolinking_ModuleProvider`: 根据模块名查找并返回对应的 TurboModule 实例。
+  - `autolinking_registerProviders`: 注册所有可用的原生组件描述符。
 
-## Step 2: Build and run your app
+#### 4. 头文件声明 (`autolinking.h`)
+- **路径**: `/android/app/build/generated/autolinking/src/main/jni/autolinking.h`
+- **作用**: 声明 C++ 接口函数，供其他模块调用。
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+---
 
-### Android
+### 🛠️ 开发流程建议
 
-```sh
-# Using npm
-npm run android
+1. **添加新模块**
+   - 使用 `npm install` 或 `yarn add` 安装所需模块。
+   - 运行 `npx react-native autolink` 更新自动链接配置。
+   - 清理并重建项目：
+     ```bash
+     cd android && ./gradlew clean && cd ..
+     npx react-native run-android
+     ```
 
-# OR using Yarn
-yarn android
-```
+2. **调试问题**
+   - 查看日志确认模块是否成功加载。
+   - 检查 [PackageList.java](file:///Users/liufuyou/demo/RN78ClassDemo/android/app/build/generated/autolinking/src/main/java/com/facebook/react/PackageList.java) 是否包含目标模块。
+   - 确保 JNI/C++ 层无编译错误。
 
-### iOS
+3. **性能优化**
+   - 启用 Hermes 引擎提升 JS 执行效率。
+   - 移除未使用的模块以减小打包体积。
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
+---
 
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
-
-```sh
-bundle install
-```
-
-Then, and every time you update your native dependencies, run:
-
-```sh
-bundle exec pod install
-```
-
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
-
-```sh
-# Using npm
-npm run ios
-
-# OR using Yarn
-yarn ios
-```
-
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
-
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
-
-## Step 3: Modify your app
-
-Now that you have successfully run the app, let's make changes!
-
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
-
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
-
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+### ⚠️ 注意事项
+- 所有自动生成的文件请勿手动修改，否则可能导致行为异常。
+- 如需扩展功能，请遵循 React Native 官方文档或社区指南。
