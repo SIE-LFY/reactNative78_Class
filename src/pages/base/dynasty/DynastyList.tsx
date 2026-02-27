@@ -16,6 +16,8 @@ import {
   DYNASTIES_MAJOR_EVENTS
 } from '../../../constant/constants';
 
+import CommonService from '../../../common/CommonService';
+
 const { width } = Dimensions.get('window');
 
 interface Props {
@@ -250,16 +252,16 @@ class DynastyList extends Component<Props, State> {
               </View>
             )}
 
-            {/* 重大事件 */}
+            {/* 重大历史事件 */}
             {dynasty.major_events && dynasty.major_events.length > 0 && (
               <View style={styles.section}>
-                <Text style={styles.sectionTitle}>重大事件</Text>
+                <Text style={styles.sectionTitle}>重大历史事件</Text>
                 {dynasty.major_events.map((event: any, idx: number) => (
-                  <View key={idx} style={styles.eventSummaryItem}>
+                  <TouchableOpacity key={idx} style={styles.eventSummaryItem} onPress={() => { this.goToBaiKe(event.name) }}>
                     <Text style={styles.eventSummaryName}>{event.name}</Text>
                     <Text style={styles.eventSummaryTime}>时间：{event.year}</Text>
                     <Text style={styles.eventSummaryDesc}>{event.description}</Text>
-                  </View>
+                  </TouchableOpacity>
                 ))}
               </View>
             )}
@@ -414,7 +416,7 @@ class DynastyList extends Component<Props, State> {
                 <View style={styles.eventsSummaryBox}>
                   <Text style={styles.sectionTitle}>重大历史事件</Text>
                   {dynasty.major_historical_events.map((event: any, idx: number) => (
-                    <View key={idx} style={styles.eventSummaryItem}>
+                    <TouchableOpacity key={idx} style={styles.eventSummaryItem} onPress={() => { this.goToBaiKe(event.name) }}>
                       <View style={styles.eventSummaryHeader}>
                         <Text style={styles.eventSummaryName}>{event.name}</Text>
                         {(event.time || event.year) && (
@@ -427,7 +429,7 @@ class DynastyList extends Component<Props, State> {
                       {idx < dynasty.major_historical_events.length - 1 && (
                         <View style={styles.smallDivider} />
                       )}
-                    </View>
+                    </TouchableOpacity>
                   ))}
                 </View>
               )}
@@ -561,7 +563,7 @@ class DynastyList extends Component<Props, State> {
                 <View style={styles.eventsSummaryBox}>
                   <Text style={styles.sectionTitle}>重大历史事件</Text>
                   {dynasty.major_historical_events.map((event: any, idx: number) => (
-                    <View key={idx} style={styles.eventSummaryItem}>
+                    <TouchableOpacity key={idx} style={styles.eventSummaryItem} onPress={() => { this.goToBaiKe(event.name) }}>
                       <View style={styles.eventSummaryHeader}>
                         <Text style={styles.eventSummaryName}>{event.name}</Text>
                         {(event.time || event.year) && (
@@ -574,7 +576,7 @@ class DynastyList extends Component<Props, State> {
                       {idx < dynasty.major_historical_events.length - 1 && (
                         <View style={styles.smallDivider} />
                       )}
-                    </View>
+                    </TouchableOpacity>
                   ))}
                 </View>
               )}
@@ -622,6 +624,11 @@ class DynastyList extends Component<Props, State> {
         </View>
       </View>
     );
+  };
+
+  // 跳转到百度百科
+  goToBaiKe = (content: any) => {
+    CommonService.goToBaiKe(content)
   };
 
   render() {
