@@ -121,6 +121,11 @@ export const THEMES:any = {
     },
 };
 
+//蒙学
+export const SAN_ZI_JING: any = require('../data/mengXue/SanZiJing.json');
+export const QIAN_ZI_WEN: any = require('../data/mengXue/QianZiWen.json');
+export const BAI_JIA_XING: any = require('../data/mengXue/BaiJiaXing.json');
+
 //先秦散文
 // 诗经
 export const CLASSIC_POETRY: any = require('../data/preQin/Shijing.json');

@@ -22,7 +22,7 @@ import {
 } from 'react-native-elements';
 import {
     CLASSIC_POETRY, LUN_YU, DA_XUE, DAO_DE_JING, LI_SAO, TIAN_WEN, JIU_GE, JIU_ZHANG, ZI_XU_FU, SHANG_LIN_FU, LIANG_DU_FU,
-    TANG_POETRY, SONG_POETRY, TANG_CI, SONG_CI, SAN_DU_FU, LIANG_JING_FU, SHANG_SHU, TAO_YUAN_MING, JIAN_AN
+    TANG_POETRY, SONG_POETRY, TANG_CI, SONG_CI, SAN_DU_FU, LIANG_JING_FU, SHANG_SHU, TAO_YUAN_MING, JIAN_AN, BAI_JIA_XING, SAN_ZI_JING, QIAN_ZI_WEN
 } from '../../../constant/constants';
 
 interface Props {
@@ -59,6 +59,9 @@ const CATEGORY_MAP: { [key: string]: any } = {
     '宋诗': SONG_POETRY,
     '唐词': TANG_CI,
     '宋词': SONG_CI,
+    '百家姓': BAI_JIA_XING,
+    '三字经': SAN_ZI_JING,
+    '千字文': QIAN_ZI_WEN,
 };
 
 class PoetryList extends Component<Props, State>  {

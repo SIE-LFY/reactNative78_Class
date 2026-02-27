@@ -185,7 +185,7 @@ class AncientLiterature extends Component<Props, State>  {
                         }, 
                     ]
                 },
-                nanBeiChao: {
+                nanBeiDynasty: {
                     title: '南北朝文学',
                     description: '南北文风交融，骈文与乐府诗并行发展',
                     breakthrough: '永明体创立，声律说兴起，文学自觉深化',
@@ -227,7 +227,14 @@ class AncientLiterature extends Component<Props, State>  {
                             description: '文学总集与理论巨著',
                             image: require('../../../assets/images/poetry/sandufu.png'),
                             color: '#EAC4D5'
-                        }
+                        },
+                        {
+                          id: 6,
+                          title: '千字文',
+                          description: '全文千字，无一重复',
+                          count: '1篇',
+                          image: require('../../../assets/images/poetry/sandufu.png'),
+                        },
                     ]
                 },
                 suiTang: {
@@ -296,12 +303,20 @@ class AncientLiterature extends Component<Props, State>  {
                             color: '#B5DDA4'
                         },
                         {
-                            id: 3,
-                            title: '宋文',
-                            count: '约3万篇',
-                            description: '古文六家，平易畅达',
-                            image: require('../../../assets/images/poetry/songci.png'),
-                            color: '#CCB7EA'
+                          id: 3,
+                          title: '百家姓',
+                          count: '1篇',
+                          description: '',
+                          image: require('../../../assets/images/poetry/songci.png'),
+                          color: '#CCB7EA'
+                        },
+                        {
+                          id: 4,
+                          title: '三字经',
+                          count: '1篇',
+                          description: '',
+                          image: require('../../../assets/images/poetry/songci.png'),
+                          color: '#FFA5A5'
                         },
                         // {
                         //     id: 4,
