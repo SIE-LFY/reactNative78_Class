@@ -1,0 +1,618 @@
+[
+  {
+    "name": "尹吉甫",
+    "dynasty": "西周宣王时期",
+    "courtesyName": "伯吉父（一作甫）",
+    "birthAndDeath": "约公元前852年—前775年",
+    "placeOfOrigin": "周房陵（今湖北房县）",
+    "officialPosition": [
+      "大臣"
+    ],
+    "numberOfArticlesAndPoems": "编纂《诗经》，创作《大雅·烝民》、《大雅·江汉》等",
+    "historicalEvaluation": "被尊称为'中华诗祖'，是《诗经》的主要采集者和编撰者，比屈原早约600年。",
+    "lifeStory": "西周宣王时期大臣、军事家、诗人。编纂《诗经》，创作《大雅·烝民》、《大雅·江汉》等。",
+    "representativePoetry": [
+      "《大雅·烝民》",
+      "《大雅·江汉》"
+    ]
+  },
+  {
+    "name": "屈原",
+    "dynasty": "战国末期楚国",
+    "courtesyName": "原（名平，字原）",
+    "birthAndDeath": "约公元前340—前278年",
+    "placeOfOrigin": "楚国丹阳（今湖北秭归）",
+    "officialPosition": [
+      "左徒",
+      "三闾大夫"
+    ],
+    "numberOfArticlesAndPoems": "作《离骚》、《九歌》、《天问》、《九章》等",
+    "historicalEvaluation": "中国历史上第一位伟大的爱国诗人，浪漫主义文学奠基人。1953年被列为世界四大文化名人之一。",
+    "lifeStory": "创立'楚辞'体，是中国历史上第一位伟大的爱国诗人，浪漫主义文学奠基人。曾任左徒、三闾大夫。",
+    "representativePoetry": [
+      "《离骚》",
+      "《九歌》",
+      "《天问》",
+      "《九章》"
+    ]
+  },
+  {
+    "name": "孔子",
+    "dynasty": "东周春秋时期",
+    "courtesyName": "仲尼",
+    "birthAndDeath": "公元前551年—前479年",
+    "placeOfOrigin": "鲁国陬邑（今山东曲阜）",
+    "officialPosition": [
+      "鲁国大司寇",
+      "摄相事"
+    ],
+    "numberOfArticlesAndPoems": "整理《诗经》六经，作《去鲁歌》、《龟山操》等",
+    "historicalEvaluation": "儒家学派创始人，被尊为'至圣先师'。其整理的《诗经》是中国第一部诗歌总集。",
+    "lifeStory": "思想家、教育家、诗人。曾任鲁国大司寇、摄相事。整理《诗经》六经，作《去鲁歌》、《龟山操》等。",
+    "representativePoetry": [
+      "《去鲁歌》",
+      "《龟山操》"
+    ]
+  },
+  {
+    "name": "宋玉",
+    "dynasty": "战国末期楚国",
+    "courtesyName": "子渊",
+    "birthAndDeath": "约公元前298—前222年",
+    "placeOfOrigin": "楚国鄢（今属湖北）",
+    "officialPosition": [
+      "楚国大夫"
+    ],
+    "numberOfArticlesAndPoems": "作《九辩》、《风赋》、《高唐赋》、《登徒子好色赋》等",
+    "historicalEvaluation": "相传为屈原学生，是屈原之后著名的楚辞作家，其作品对汉代辞赋影响深远。",
+    "lifeStory": "辞赋家。相传为屈原学生，是屈原之后著名的楚辞作家。作《九辩》、《风赋》、《高唐赋》、《登徒子好色赋》等。",
+    "representativePoetry": [
+      "《九辩》",
+      "《风赋》",
+      "《高唐赋》",
+      "《登徒子好色赋》"
+    ]
+  },
+  {
+    "name": "荀子",
+    "dynasty": "战国末期赵国",
+    "courtesyName": "卿",
+    "birthAndDeath": "约公元前313年—前238年",
+    "placeOfOrigin": "赵国猗氏（今山西安泽）",
+    "officialPosition": [
+      "兰陵令"
+    ],
+    "numberOfArticlesAndPoems": "作《赋篇》，首创问答体赋，著有《荀子》",
+    "historicalEvaluation": "儒家代表人物，与屈原共享'辞赋之祖'的称号，奠定了辞赋文学的基础。",
+    "lifeStory": "思想家、文学家。曾任兰陵令。作《赋篇》，首创问答体赋，著有《荀子》。",
+    "representativePoetry": [
+      "《赋篇》"
+    ]
+  },
+  {
+    "name": "老子",
+    "dynasty": "东周春秋时期",
+    "courtesyName": "聃",
+    "birthAndDeath": "约公元前571年-前471年",
+    "placeOfOrigin": "楚国苦县（今河南鹿邑）",
+    "officialPosition": [
+      "周朝守藏室史"
+    ],
+    "numberOfArticlesAndPoems": "《道德经》81章",
+    "historicalEvaluation": "道家学派创始人，古代伟大哲学家、思想家",
+    "lifeStory": "曾任周朝守藏室史，通晓古今之变。晚年见周朝衰微，西出函谷关，应关令尹喜之请，著《道德经》五千言。其思想主张道法自然、无为而治，对中国哲学发展影响深远。",
+    "representativePoetry": [
+      "《道德经》"
+    ]
+  },
+  {
+    "name": "庄子",
+    "dynasty": "战国时期",
+    "courtesyName": "子休（一说字子休）",
+    "birthAndDeath": "约公元前369—前286年",
+    "placeOfOrigin": "宋国蒙（今河南商丘东北）",
+    "officialPosition": [
+      "漆园吏"
+    ],
+    "numberOfArticlesAndPoems": "《庄子》33篇，其中内篇7篇、外篇15篇、杂篇11篇",
+    "historicalEvaluation": "道家学派主要代表人物，与老子并称'老庄'，其散文富有浪漫主义色彩，对后世文学影响深远",
+    "lifeStory": "战国时期思想家、哲学家、文学家，道家学说主要创始人之一。曾任漆园吏，因崇尚自由而不应楚威王之聘。其作品《庄子》以寓言见长，文笔汪洋恣肆，想象丰富奇特。",
+    "representativePoetry": [
+      "《逍遥游》",
+      "《齐物论》",
+      "《养生主》",
+      "《秋水》"
+    ]
+  },
+  {
+    "name": "孟子",
+    "dynasty": "战国时期",
+    "courtesyName": "子舆",
+    "birthAndDeath": "约公元前372—前289年",
+    "placeOfOrigin": "鲁国邹（今山东邹县）",
+    "officialPosition": [
+      "客卿"
+    ],
+    "numberOfArticlesAndPoems": "《孟子》7篇",
+    "historicalEvaluation": "孔子之后儒家学派代表人物，被尊为'亚圣'，其散文气势磅礴，论辩性强",
+    "lifeStory": "战国时期思想家、教育家、散文家。孔子三传弟子，曾周游列国宣扬仁政学说，晚年与弟子著《孟子》七篇。其文章善于论辩，语言生动，对后世散文发展影响深远。",
+    "representativePoetry": [
+      "《孟子》七篇"
+    ]
+  },
+  {
+    "name": "韩非子",
+    "dynasty": "战国末期",
+    "courtesyName": "不详",
+    "birthAndDeath": "约公元前280—前233年",
+    "placeOfOrigin": "韩国（今河南新郑）",
+    "officialPosition": [
+      "韩国公子"
+    ],
+    "numberOfArticlesAndPoems": "《韩非子》55篇",
+    "historicalEvaluation": "法家思想集大成者，其散文锋芒锐利，逻辑严密，善用寓言说理",
+    "lifeStory": "战国末期哲学家、思想家、散文家，法家代表人物。荀子的学生，出身韩国贵族。其著作《韩非子》汇集了法家学说精华，《守株待兔》、《自相矛盾》等寓言至今广为流传。",
+    "representativePoetry": [
+      "《五蠹》",
+      "《说难》",
+      "《孤愤》"
+    ]
+  },
+  {
+    "name": "左丘明",
+    "dynasty": "春秋末期",
+    "courtesyName": "不详",
+    "birthAndDeath": "约公元前556—前451年（一说生卒年不详）",
+    "placeOfOrigin": "鲁国（今山东肥城一带）",
+    "officialPosition": [
+      "鲁国太史"
+    ],
+    "numberOfArticlesAndPoems": "《左传》、《国语》",
+    "historicalEvaluation": "春秋时期著名史学家，与孔子同时代，其著作对后世史学和文学影响深远",
+    "lifeStory": "春秋末期史学家、文学家。曾任鲁国太史，相传双目失明后仍发愤著书。著有《春秋左氏传》（简称《左传》）和《国语》，前者是我国第一部叙事详备的编年体史书。",
+    "representativePoetry": [
+      "《左传》",
+      "《国语》"
+    ]
+  },
+  {
+    "name": "墨子",
+    "dynasty": "战国初期",
+    "courtesyName": "翟（名翟）",
+    "birthAndDeath": "约公元前468—前376年",
+    "placeOfOrigin": "鲁国（一说宋国）",
+    "officialPosition": [
+      "宋国大夫"
+    ],
+    "numberOfArticlesAndPoems": "《墨子》53篇",
+    "historicalEvaluation": "墨家学派创始人，其散文质朴无华，逻辑性强，是我国古代哲理散文发展史上的里程碑",
+    "lifeStory": "战国初期思想家、政治家、教育家，墨家学派创始人。提倡'兼爱'、'非攻'，其学说在战国时期与儒家并称显学。《墨子》一书由其弟子及再传弟子整理记录。",
+    "representativePoetry": [
+      "《墨子》"
+    ]
+  },
+  {
+    "name": "列子",
+    "dynasty": "战国时期",
+    "courtesyName": "御寇",
+    "birthAndDeath": "约公元前450—前375年",
+    "placeOfOrigin": "郑国圃田（今河南郑州）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "《列子》8篇",
+    "historicalEvaluation": "道家思想家，其散文富有神话色彩和哲学思辨",
+    "lifeStory": "战国时期道家思想家。主张贵虚尚玄，其学说在道家思想中独树一帜。《列子》一书保存了大量寓言故事和神话传说，如'愚公移山'、'杞人忧天'等。",
+    "representativePoetry": [
+      "《列子》"
+    ]
+  },
+  {
+    "name": "荆轲",
+    "dynasty": "战国末期",
+    "courtesyName": "庆卿（卫人称）",
+    "birthAndDeath": "？—公元前227年",
+    "placeOfOrigin": "卫国（今河南鹤壁淇县）",
+    "officialPosition": [
+      "刺客"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首",
+    "historicalEvaluation": "战国著名刺客，其诗作慷慨悲壮，是先秦侠士精神的写照",
+    "lifeStory": "战国末期卫国人，受燕太子丹派遣入秦刺杀秦王嬴政。临行前于易水边高歌'风萧萧兮易水寒，壮士一去兮不复还'，后行刺失败被杀。",
+    "representativePoetry": [
+      "《易水歌》"
+    ]
+  },
+  {
+    "name": "伯夷",
+    "dynasty": "商末周初",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "孤竹国（今河北卢龙一带）",
+    "officialPosition": [
+      "孤竹国君长子"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首",
+    "historicalEvaluation": "商周之际的贤人，与叔齐并称，被孔子誉为'古之贤人'",
+    "lifeStory": "商末孤竹国君长子，因让位出逃至周。周武王伐纣时，与弟叔齐叩马谏阻。商亡后耻食周粟，隐于首阳山采薇而食，最终饿死。其故事成为古代气节的象征。",
+    "representativePoetry": [
+      "《采薇歌》"
+    ]
+  },
+  {
+    "name": "许穆夫人",
+    "dynasty": "春秋时期",
+    "courtesyName": "不详",
+    "birthAndDeath": "约公元前690—前610年",
+    "placeOfOrigin": "卫国（今河南淇县一带）",
+    "officialPosition": [
+      "许国夫人"
+    ],
+    "numberOfArticlesAndPoems": "存诗3首（《诗经》中收录）",
+    "historicalEvaluation": "中国文学史上第一位女诗人，其爱国诗篇开创了爱国诗的先河",
+    "lifeStory": "春秋时期卫国公主，后嫁于许国国君。卫国被狄人攻破后，她不顾许国大夫反对，驾车归国救卫，并作诗表达爱国之情。其诗作收录于《诗经》中。",
+    "representativePoetry": [
+      "《载驰》",
+      "《竹竿》",
+      "《泉水》"
+    ]
+  },
+  {
+    "name": "卫庄姜",
+    "dynasty": "春秋时期",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "齐国（今山东北部）",
+    "officialPosition": [
+      "卫国夫人"
+    ],
+    "numberOfArticlesAndPoems": "存诗3首（《诗经》中收录）",
+    "historicalEvaluation": "春秋时期著名美人，中国历史上最早的女诗人之一，《诗经》中多篇作品与她相关",
+    "lifeStory": "春秋时期齐国公主，嫁与卫庄公为夫人。因美貌著称，《诗经·硕人》对其有'手如柔荑，肤如凝脂'的生动描写。她贤而无子，遭遇冷落，相传《诗经》中《绿衣》、《燕燕》、《日月》等诗为她所作或与她相关。",
+    "representativePoetry": [
+      "《绿衣》",
+      "《燕燕》",
+      "《日月》"
+    ]
+  },
+  {
+    "name": "召南申女",
+    "dynasty": "西周时期",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "申国（今河南南阳一带）",
+    "officialPosition": [
+      "申国之女"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首（《诗经·行露》）",
+    "historicalEvaluation": "《列女传》记载的节义女性，其诗反映了先秦女性对婚姻礼制的坚守",
+    "lifeStory": "据刘向《列女传》记载，召南申女是申国之女，许嫁于酆家。夫家礼备不周而欲迎娶，申女坚守礼制，认为夫妇之道人伦之始不可不正，拒不前往。夫家诉讼于官府，申女守节持义，誓死不从，并作诗明志。其事被收录于《列女传·贞顺传》。",
+    "representativePoetry": [
+      "《行露》"
+    ]
+  },
+  {
+    "name": "夷姜",
+    "dynasty": "春秋时期",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "卫国夫人"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首（《诗经·柏舟》）",
+    "historicalEvaluation": "春秋时期卫国女性，其诗表现了坚贞不屈的品格",
+    "lifeStory": "据《列女传》记载，夷姜为卫宣公夫人，一说为宣公庶母。刘向《列女传》称其为卫宣夫人，齐侯之女，嫁于卫，至城门而卫君死，她坚持入城守丧三年，弟请其改嫁，她坚辞不从，作《柏舟》诗以明志。",
+    "representativePoetry": [
+      "《柏舟》"
+    ]
+  },
+  {
+    "name": "息妫",
+    "dynasty": "春秋时期",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "陈国（今河南淮阳）",
+    "officialPosition": [
+      "息国夫人",
+      "楚国夫人"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首（《诗经·大车》）",
+    "historicalEvaluation": "春秋时期著名美女，因息国灭亡而嫁楚王，世称'桃花夫人'",
+    "lifeStory": "春秋时期陈国公主，先嫁息国国君，称息妫。楚文王闻其美，灭息国而夺之。息妫入楚后生二子，却终身不语。楚王问其故，她答曰：'吾一妇人而事二夫，纵弗能死，其又奚言？'《诗经·大车》一诗相传与她有关。",
+    "representativePoetry": [
+      "《大车》"
+    ]
+  },
+  {
+    "name": "卫女",
+    "dynasty": "春秋时期",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "卫国（今河南淇县一带）",
+    "officialPosition": [
+      "宋桓公夫人"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首（《诗经·河广》）",
+    "historicalEvaluation": "春秋时期卫国女性，其诗表达了深切的思乡之情",
+    "lifeStory": "春秋时期卫国女子，嫁与宋桓公为夫人，生宋襄公后遭离弃归卫。相传她思念儿子而作《河广》诗，以'谁谓河广？一苇杭之'表达对归宋的渴望。",
+    "representativePoetry": [
+      "《河广》"
+    ]
+  },
+  {
+    "name": "卫姬",
+    "dynasty": "春秋时期",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "卫国（今河南淇县一带）",
+    "officialPosition": [
+      "齐桓公夫人"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首（《诗经·硕人》）",
+    "historicalEvaluation": "春秋时期齐国贤夫人，以贤德著称",
+    "lifeStory": "春秋时期卫国人，嫁与齐桓公为夫人。她贤而有德，劝谏桓公勤政爱民。刘向《列女传》载其事迹，《诗经·硕人》中'齐侯之子，卫侯之妻'即指卫姬。",
+    "representativePoetry": [
+      "《硕人》"
+    ]
+  },
+  {
+    "name": "秦穆公夫人",
+    "dynasty": "春秋时期",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "晋国（今山西南部）",
+    "officialPosition": [
+      "秦国夫人"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首（《诗经·渭阳》）",
+    "historicalEvaluation": "春秋时期晋国公主，秦晋之好的见证者",
+    "lifeStory": "春秋时期晋国公主，嫁与秦穆公为夫人。其兄晋惠公、晋文公重耳皆曾流亡秦国。重耳返晋时，她作《渭阳》诗送别，表达对兄长的思念与祝福。",
+    "representativePoetry": [
+      "《渭阳》"
+    ]
+  },
+  {
+    "name": "宋襄公母",
+    "dynasty": "春秋时期",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "卫国（今河南淇县一带）",
+    "officialPosition": [
+      "宋国夫人"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首（《诗经·河广》）",
+    "historicalEvaluation": "春秋时期卫国女性，与宋桓夫人同为思乡诗作者",
+    "lifeStory": "春秋时期卫国女子，嫁与宋国国君，生宋襄公。后遭离弃归卫，思念儿子而作诗明志。与宋桓夫人所作《河广》同被收录于《诗经》。",
+    "representativePoetry": [
+      "《河广》"
+    ]
+  },
+  {
+    "name": "百里奚妻",
+    "dynasty": "春秋时期",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "虞国（今山西平陆）",
+    "officialPosition": [
+      "平民"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首（《扊扅歌》）",
+    "historicalEvaluation": "春秋时期贤妻，其诗成为夫妻团圆的千古佳话",
+    "lifeStory": "春秋时期虞国人，百里奚之妻。百里奚早年家贫出游，夫妻分别时她杀鸡为炊。后百里奚仕秦为相，她流落秦国为佣妇。一次在相府弹琴歌唱，道出当年离别之情，百里奚认出妻子，夫妻团圆。《扊扅歌》即为此事而作。",
+    "representativePoetry": [
+      "《扊扅歌》"
+    ]
+  },
+  {
+    "name": "卫宣公夫人",
+    "dynasty": "春秋时期",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "齐国（今山东北部）",
+    "officialPosition": [
+      "卫国夫人"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首（《诗经·新台》）",
+    "historicalEvaluation": "春秋时期卫国女性，与卫宣公婚姻悲剧相关",
+    "lifeStory": "春秋时期齐国公主，本为卫宣公子伋之妻，宣公闻其美，筑新台于河上而自娶之。此事成为《诗经·新台》的创作背景，诗中'新台有泚，河水瀰瀰。燕婉之求，得此戚施'即讽刺此事。",
+    "representativePoetry": [
+      "《新台》"
+    ]
+  },
+  {
+    "name": "周公旦",
+    "dynasty": "西周初期",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "岐周（今陕西岐山）",
+    "officialPosition": [
+      "周朝太宰"
+    ],
+    "numberOfArticlesAndPoems": "存诗2首（《诗经》中收录）",
+    "historicalEvaluation": "西周杰出的政治家、军事家、思想家，被后世尊为'元圣'",
+    "lifeStory": "周文王之子，武王之弟，成王之叔。辅佐武王灭商，武王死后摄政当国，平定三监之乱，营建东都洛邑，制礼作乐，奠定了周朝八百年基业。《诗经》中的《豳风·鸱鸮》据《尚书》记载为周公所作，清华简《耆夜》中亦记载周公作《蟋蟀》一诗[citation:2][citation:4]。",
+    "representativePoetry": [
+      "《豳风·鸱鸮》",
+      "《蟋蟀》（清华简记载）"
+    ]
+  },
+  {
+    "name": "正考父",
+    "dynasty": "春秋时期",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "宋国（今河南商丘）",
+    "officialPosition": [
+      "宋国大夫"
+    ],
+    "numberOfArticlesAndPoems": "校订《商颂》5篇",
+    "historicalEvaluation": "孔子七世祖，宋国大夫，以谦恭节俭著称",
+    "lifeStory": "春秋时期宋国大夫，孔子的七世祖。据《国语》记载，他曾校订《商颂》。《诗经》中的《商颂》五篇，传统上认为是正考父所作，但现代学者多倾向认为是商朝遗存的祭祖诗歌，经正考父整理编定[citation:2][citation:4]。",
+    "representativePoetry": [
+      "《商颂》（整理编定）"
+    ]
+  },
+  {
+    "name": "家父",
+    "dynasty": "西周末期",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "周王朝",
+    "officialPosition": [
+      "周大夫"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首（《诗经·节南山》）",
+    "historicalEvaluation": "西周末期敢于直谏的士大夫",
+    "lifeStory": "西周幽王时期的大夫。《诗经·小雅·节南山》末章有'家父作诵，以究王訩'，明确自署作者姓名。诗中批评周幽王及其权臣，体现了西周末期士大夫的忧国情怀。",
+    "representativePoetry": [
+      "《小雅·节南山》"
+    ]
+  },
+  {
+    "name": "寺人孟子",
+    "dynasty": "西周末期",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "周王朝",
+    "officialPosition": [
+      "宫廷宦官"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首（《诗经·巷伯》）",
+    "historicalEvaluation": "《诗经》中唯一有明确记载的宦官诗人",
+    "lifeStory": "西周幽王时期的宫廷宦官，因遭人谗害而受刑罚，作《巷伯》诗以泄愤。诗中'寺人孟子，作为此诗'是作者自述，表达了被谗言所害的悲愤之情。",
+    "representativePoetry": [
+      "《小雅·巷伯》"
+    ]
+  },
+  {
+    "name": "凡伯",
+    "dynasty": "西周厉王时期",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "凡国（今河南辉县）",
+    "officialPosition": [
+      "周大夫"
+    ],
+    "numberOfArticlesAndPoems": "存诗2首（《诗经·板》、《瞻卬》）",
+    "historicalEvaluation": "西周晚期敢于直谏的贵族诗人",
+    "lifeStory": "西周厉王时期的贵族，凡国国君。厉王无道，凡伯作《板》诗以讽谏，诗中'上帝板板，下民卒瘅'即批评厉王。另一首《瞻卬》亦为刺幽王之作。",
+    "representativePoetry": [
+      "《大雅·板》",
+      "《大雅·瞻卬》"
+    ]
+  },
+  {
+    "name": "召穆公",
+    "dynasty": "西周厉王、宣王时期",
+    "courtesyName": "虎",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "召国（今陕西岐山）",
+    "officialPosition": [
+      "周卿士"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首（《诗经·荡》）",
+    "historicalEvaluation": "西周晚期著名的贤臣，召公奭的后代",
+    "lifeStory": "西周厉王、宣王时期的卿士，召公奭的后代。厉王无道，国人暴动，他藏匿太子静（后来的宣王）于家中，以自己的儿子代替。宣王即位后辅佐宣王中兴。《诗经·大雅·荡》为召穆公所作，借古讽今，以文王指斥商纣的口吻批评厉王。",
+    "representativePoetry": [
+      "《大雅·荡》"
+    ]
+  },
+  {
+    "name": "芮良夫",
+    "dynasty": "西周厉王时期",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "芮国（今陕西大荔）",
+    "officialPosition": [
+      "周卿士"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首（《诗经·桑柔》）",
+    "historicalEvaluation": "西周晚期著名的贤臣，以直谏闻名",
+    "lifeStory": "西周厉王时期的卿士，芮国国君。厉王任用荣夷公专利，芮良夫进谏不听。《诗经·大雅·桑柔》为其所作，长达16章，是《诗经》中最长的篇目之一，内容深刻讽刺厉王的暴政。",
+    "representativePoetry": [
+      "《大雅·桑柔》"
+    ]
+  },
+  {
+    "name": "卫武公",
+    "dynasty": "西周末期至春秋初期",
+    "courtesyName": "和",
+    "birthAndDeath": "约公元前853—前758年",
+    "placeOfOrigin": "卫国（今河南淇县）",
+    "officialPosition": [
+      "卫国国君"
+    ],
+    "numberOfArticlesAndPoems": "存诗2首（《诗经·宾之初筵》、《抑》）",
+    "historicalEvaluation": "卫国第十一位国君，在位55年，治国修德行，受到周平王褒赏",
+    "lifeStory": "卫国第十一位国君，名和，在位55年。他即位后修康叔之政，百姓和集，国家富强。犬戎杀周幽王时，他曾率兵佐周平戎，有功于王室。《诗经》中的《大雅·抑》相传为卫武公所作，自警并刺王室；《小雅·宾之初筵》亦为其所作，讽刺饮酒失仪。",
+    "representativePoetry": [
+      "《大雅·抑》",
+      "《小雅·宾之初筵》"
+    ]
+  },
+  {
+    "name": "穆叔",
+    "dynasty": "春秋时期",
+    "courtesyName": "叔孙豹",
+    "birthAndDeath": "？—公元前538年",
+    "placeOfOrigin": "鲁国（今山东曲阜）",
+    "officialPosition": [
+      "鲁国大夫"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首（《诗经·既醉》）",
+    "historicalEvaluation": "春秋时期鲁国贵族，以知礼著称",
+    "lifeStory": "春秋时期鲁国大夫，叔孙氏家族成员。据《左传》记载，他曾出使晋国，谈及《诗经》中的《既醉》篇，认为该诗是赞美周朝盛世的篇章，其言论体现了春秋时期贵族对《诗经》的理解和应用。",
+    "representativePoetry": [
+      "《大雅·既醉》（传）"
+    ]
+  },
+  {
+    "name": "伯封",
+    "dynasty": "西周时期",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "周王朝",
+    "officialPosition": [
+      "周大夫"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首（《诗经·闷宫》）",
+    "historicalEvaluation": "西周时期的贵族诗人",
+    "lifeStory": "西周时期的贵族，据《毛诗序》记载，《鲁颂·闷宫》为伯封所作，赞美鲁僖公能恢复周公之业。",
+    "representativePoetry": [
+      "《鲁颂·闷宫》"
+    ]
+  },
+  {
+    "name": "蔡人之妻",
+    "dynasty": "春秋时期",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "宋国（今河南商丘）",
+    "officialPosition": [
+      "平民"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首（《诗经·芣苢》）",
+    "historicalEvaluation": "春秋时期节义女性，鲁诗派记载的诗人",
+    "lifeStory": "春秋时期宋国女子，嫁与蔡国人为妻。夫有恶疾，其母欲改嫁之，女曰：'夫不幸乃妾之不幸也，奈何去之？适人之道，一与之醮，终身不改。'并作《芣苢》诗以明志。其事见于刘向《列女传》，为鲁诗派之说[citation:1]。",
+    "representativePoetry": [
+      "《周南·芣苢》（鲁诗说）"
+    ]
+  },
+  {
+    "name": "周南大夫之妻",
+    "dynasty": "春秋时期",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "周南地区",
+    "officialPosition": [
+      "士大夫之妻"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首（《诗经·汝坟》）",
+    "historicalEvaluation": "春秋时期贤德的士大夫之妻",
+    "lifeStory": "春秋时期周南地区一位大夫的妻子。其夫受命平治水土，过期不归，其妻恐其懈于王事，作《汝坟》诗以勉励之，言国家多难，惟当努力，勿遗父母之忧。其事见于刘向《列女传》，为鲁诗派之说[citation:1]。",
+    "representativePoetry": [
+      "《周南·汝坟》（鲁诗说）"
+    ]
+  }
+]

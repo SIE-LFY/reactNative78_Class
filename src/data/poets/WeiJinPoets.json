@@ -1,0 +1,753 @@
+[
+  {
+    "name": "曹操",
+    "dynasty": "东汉末三国",
+    "courtesyName": "孟德",
+    "birthAndDeath": "公元155年—220年",
+    "placeOfOrigin": "沛国谯县（今安徽亳州）",
+    "officialPosition": [
+      "魏王",
+      "丞相"
+    ],
+    "numberOfArticlesAndPoems": "存诗20余首",
+    "historicalEvaluation": "建安文学的开创者，其诗雄浑苍凉，开一代诗风",
+    "lifeStory": "曹操是三国时期杰出的政治家、军事家、文学家。他外定武功，内兴文学，招揽人才，形成了彬彬之盛的邺下文人集团。其诗全用乐府旧题写时事，慷慨悲凉，气韵沉雄，代表作《蒿里行》《短歌行》等开创了建安风骨的诗风。",
+    "representativePoetry": [
+      "《短歌行》",
+      "《蒿里行》",
+      "《观沧海》",
+      "《龟虽寿》"
+    ]
+  },
+  {
+    "name": "曹丕",
+    "dynasty": "三国魏",
+    "courtesyName": "子桓",
+    "birthAndDeath": "公元187年—226年",
+    "placeOfOrigin": "沛国谯县（今安徽亳州）",
+    "officialPosition": [
+      "魏文帝"
+    ],
+    "numberOfArticlesAndPoems": "存诗40余首",
+    "historicalEvaluation": "建安文学的代表人物，其《燕歌行》是我国最早的完整七言诗",
+    "lifeStory": "曹丕为曹操次子，建安二十五年代汉称帝，建立魏朝。他雅好文学，创作了大量诗歌，风格清丽婉转，尤擅言情。其《典论·论文》是我国第一篇文学批评专论，对后世影响深远。",
+    "representativePoetry": [
+      "《燕歌行》",
+      "《善哉行》",
+      "《杂诗》"
+    ]
+  },
+  {
+    "name": "曹植",
+    "dynasty": "三国魏",
+    "courtesyName": "子建",
+    "birthAndDeath": "公元192年—232年",
+    "placeOfOrigin": "沛国谯县（今安徽亳州）",
+    "officialPosition": [
+      "陈王"
+    ],
+    "numberOfArticlesAndPoems": "存诗80余首",
+    "historicalEvaluation": "建安文学之杰，钟嵘《诗品》列其为上品，谢灵运称天下才共一石，曹子建独得八斗",
+    "lifeStory": "曹植为曹操第三子，曹丕之弟。前期作品多抒发建功立业的壮志，后期因受曹丕父子猜忌压迫，诗风转为慷慨悲凉。其诗骨气奇高，辞采华茂，五言诗达到了建安时期的最高成就。",
+    "representativePoetry": [
+      "《白马篇》",
+      "《赠白马王彪》",
+      "《七步诗》",
+      "《洛神赋》"
+    ]
+  },
+  {
+    "name": "王粲",
+    "dynasty": "三国魏",
+    "courtesyName": "仲宣",
+    "birthAndDeath": "公元177年—217年",
+    "placeOfOrigin": "山阳高平（今山东邹城）",
+    "officialPosition": [
+      "侍中"
+    ],
+    "numberOfArticlesAndPoems": "存诗20余首",
+    "historicalEvaluation": "建安七子之冠冕，刘勰称其诗赋为七子之冠冕",
+    "lifeStory": "王粲出身名门，十七岁时避乱荆州，依附刘表十五年。后归曹操，官至侍中。其诗赋感时伤乱，情辞悲凉，《七哀诗》真实反映了汉末战乱给人民带来的苦难。",
+    "representativePoetry": [
+      "《七哀诗》",
+      "《登楼赋》"
+    ]
+  },
+  {
+    "name": "陈琳",
+    "dynasty": "三国魏",
+    "courtesyName": "孔璋",
+    "birthAndDeath": "？—公元217年",
+    "placeOfOrigin": "广陵射阳（今江苏宝应）",
+    "officialPosition": [
+      "记室"
+    ],
+    "numberOfArticlesAndPoems": "存诗3首",
+    "historicalEvaluation": "建安七子之一，以章表书记闻名",
+    "lifeStory": "陈琳初为何进主簿，后避难冀州，为袁绍掌书记，曾作《为袁绍檄豫州文》痛骂曹操。归曹后任司空军谋祭酒，管记室。其诗《饮马长城窟行》借秦代筑长城之事，反映当时徭役给人民带来的痛苦。",
+    "representativePoetry": [
+      "《饮马长城窟行》"
+    ]
+  },
+  {
+    "name": "刘桢",
+    "dynasty": "三国魏",
+    "courtesyName": "公幹",
+    "birthAndDeath": "？—公元217年",
+    "placeOfOrigin": "东平宁阳（今山东宁阳）",
+    "officialPosition": [
+      "丞相掾属"
+    ],
+    "numberOfArticlesAndPoems": "存诗10余首",
+    "historicalEvaluation": "建安七子之一，以五言诗著称，曹丕称其五言诗妙绝时人",
+    "lifeStory": "刘桢性格刚直，曾因不敬被罚作苦工。其诗风格劲挺，不重雕饰，钟嵘《诗品》将他列于上品，评其诗真骨凌霜，高风跨俗。代表作《赠从弟》三首以松柏比兴，勉励从弟保持高洁品格。",
+    "representativePoetry": [
+      "《赠从弟三首》"
+    ]
+  },
+  {
+    "name": "阮瑀",
+    "dynasty": "三国魏",
+    "courtesyName": "元瑜",
+    "birthAndDeath": "约公元165年—212年",
+    "placeOfOrigin": "陈留尉氏（今河南尉氏）",
+    "officialPosition": [
+      "军谋祭酒"
+    ],
+    "numberOfArticlesAndPoems": "存诗12首",
+    "historicalEvaluation": "建安七子之一，阮籍之父，以章表书记闻名",
+    "lifeStory": "阮瑀少时受学于蔡邕，后归曹操，与陈琳同管记室。其诗语言质朴，情感真挚，《驾出北郭门行》描写孤儿遭受后母虐待的悲惨遭遇，与汉乐府一脉相承。",
+    "representativePoetry": [
+      "《驾出北郭门行》",
+      "《咏史诗二首》"
+    ]
+  },
+  {
+    "name": "应玚",
+    "dynasty": "三国魏",
+    "courtesyName": "德琏",
+    "birthAndDeath": "？—公元217年",
+    "placeOfOrigin": "汝南南顿（今河南项城）",
+    "officialPosition": [
+      "五官中郎将文学"
+    ],
+    "numberOfArticlesAndPoems": "存诗6首",
+    "historicalEvaluation": "建安七子之一，以辞赋见长",
+    "lifeStory": "应玚初被曹操辟为丞相掾属，后为五官中郎将文学。其诗现存不多，《侍五官中郎将建章台集诗》一首为四言长篇，音调悲切。曹丕在《典论·论文》中评价他和刘桢等人。",
+    "representativePoetry": [
+      "《侍五官中郎将建章台集诗》"
+    ]
+  },
+  {
+    "name": "繁钦",
+    "dynasty": "三国魏",
+    "courtesyName": "休伯",
+    "birthAndDeath": "？—公元218年",
+    "placeOfOrigin": "颍川（今河南禹州）",
+    "officialPosition": [
+      "丞相主簿"
+    ],
+    "numberOfArticlesAndPoems": "存诗7首",
+    "historicalEvaluation": "建安时期诗人，以文章机辩著称",
+    "lifeStory": "繁钦少时以文才机辩知名，与曹丕、曹植交好，曾任丞相主簿。其诗《定情诗》以女子口吻，描写热恋中的山盟海誓和失恋后的哀伤，开后世定情诗之先河。",
+    "representativePoetry": [
+      "《定情诗》"
+    ]
+  },
+  {
+    "name": "甄后",
+    "dynasty": "三国魏",
+    "courtesyName": "不详",
+    "birthAndDeath": "公元182年—221年",
+    "placeOfOrigin": "中山无极（今河北无极）",
+    "officialPosition": [
+      "魏文帝皇后"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首",
+    "historicalEvaluation": "三国魏女诗人，其诗情感真挚，一往情深",
+    "lifeStory": "甄后初为袁绍次子袁熙之妻，曹操破冀州后，曹丕纳为夫人，生魏明帝曹叡。后因郭后谗言失宠，被赐死。其《塘上行》以蒲苇为喻，表达了自己被谗失宠的悲苦心情。",
+    "representativePoetry": [
+      "《塘上行》"
+    ]
+  },
+  {
+    "name": "阮籍",
+    "dynasty": "三国魏",
+    "courtesyName": "嗣宗",
+    "birthAndDeath": "公元210年—263年",
+    "placeOfOrigin": "陈留尉氏（今河南尉氏）",
+    "officialPosition": [
+      "步兵校尉"
+    ],
+    "numberOfArticlesAndPoems": "存五言《咏怀诗》82首、四言13首",
+    "historicalEvaluation": "正始文学的代表，竹林七贤之首，其《咏怀诗》开中国五言抒情组诗先河",
+    "lifeStory": "阮籍为阮瑀之子，容貌瑰杰，志气宏放。他生活在魏晋易代之际，政治险恶，故纵酒昏酣，遗落世事。其《咏怀诗》八十二首，抒发忧生惧祸之情，隐晦曲折，厥旨渊放，归趣难求，开创了中国五言抒情组诗的先河。",
+    "representativePoetry": [
+      "《咏怀诗八十二首》",
+      "《大人先生传》"
+    ]
+  },
+  {
+    "name": "嵇康",
+    "dynasty": "三国魏",
+    "courtesyName": "叔夜",
+    "birthAndDeath": "公元224年—263年",
+    "placeOfOrigin": "谯国铚县（今安徽宿州）",
+    "officialPosition": [
+      "中散大夫"
+    ],
+    "numberOfArticlesAndPoems": "存诗60余首",
+    "historicalEvaluation": "正始文学的代表，竹林七贤的精神领袖，其四言诗继曹操之后最为杰出",
+    "lifeStory": "嵇康好言老庄，尚奇任侠，与魏宗室通婚。因不与司马氏合作，被钟会谗言所害，临刑前索琴弹《广陵散》，叹息从此绝矣。其四言诗清峻警峭，目送归鸿，手挥五弦，俯仰自得，游心太玄，为魏晋四言之冠。",
+    "representativePoetry": [
+      "《赠秀才入军诗》",
+      "《幽愤诗》",
+      "《与山巨源绝交书》"
+    ]
+  },
+  {
+    "name": "向秀",
+    "dynasty": "三国魏",
+    "courtesyName": "子期",
+    "birthAndDeath": "约公元227年—272年",
+    "placeOfOrigin": "河内怀（今河南武陟）",
+    "officialPosition": [
+      "散骑常侍"
+    ],
+    "numberOfArticlesAndPoems": "存赋1篇",
+    "historicalEvaluation": "竹林七贤之一，其《思旧赋》为悼念嵇康、吕安之作，短小精悍，情感深沉",
+    "lifeStory": "向秀雅好读书，与嵇康、吕安友善，曾注《庄子》。嵇康、吕安被杀后，向秀应郡举入洛，途经嵇康旧居，闻邻人笛声，感怀亡友，作《思旧赋》。虽仅百余字，却情辞悲恸，成为千古名篇。",
+    "representativePoetry": [
+      "《思旧赋》"
+    ]
+  },
+  {
+    "name": "刘伶",
+    "dynasty": "西晋",
+    "courtesyName": "伯伦",
+    "birthAndDeath": "约公元221年—300年",
+    "placeOfOrigin": "沛国（今安徽淮北）",
+    "officialPosition": [
+      "建威参军"
+    ],
+    "numberOfArticlesAndPoems": "存文1篇",
+    "historicalEvaluation": "竹林七贤之一，以嗜酒放诞著称",
+    "lifeStory": "刘伶身长六尺，容貌甚陋，放情肆志，常以宇宙齐万物为心。其代表作《酒德颂》宣扬老庄思想和纵酒放诞之情趣，对传统礼法表示蔑视。",
+    "representativePoetry": [
+      "《酒德颂》"
+    ]
+  },
+  {
+    "name": "阮咸",
+    "dynasty": "西晋",
+    "courtesyName": "仲容",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "陈留尉氏（今河南尉氏）",
+    "officialPosition": [
+      "始平太守"
+    ],
+    "numberOfArticlesAndPoems": "无作品传世",
+    "historicalEvaluation": "竹林七贤之一，阮籍之侄，精通音律",
+    "lifeStory": "阮咸为人放诞不拘礼法，私幸姑母家的鲜卑婢女，生阮孚。他善弹琵琶，精通音律，据说改造了从龟玆传入的琵琶，后世称为阮咸，简称阮。",
+    "representativePoetry": []
+  },
+  {
+    "name": "何晏",
+    "dynasty": "三国魏",
+    "courtesyName": "平叔",
+    "birthAndDeath": "约公元193年—249年",
+    "placeOfOrigin": "南阳宛（今河南南阳）",
+    "officialPosition": [
+      "尚书"
+    ],
+    "numberOfArticlesAndPoems": "存诗2首",
+    "historicalEvaluation": "正始玄学的开创者，其诗抒发忧生惧祸之情",
+    "lifeStory": "何晏为东汉大将军何进之孙，曹操养子，娶魏帝女。与夏侯玄、王弼等倡导玄学，开清谈之风。后为司马懿所杀。其五言诗二首，抒发身处危世的忧惧心理，常恐入网罗，忧祸一旦并。",
+    "representativePoetry": [
+      "《拟古》",
+      "《失题》"
+    ]
+  },
+  {
+    "name": "左延年",
+    "dynasty": "三国魏",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "协律都尉"
+    ],
+    "numberOfArticlesAndPoems": "存诗2首",
+    "historicalEvaluation": "三国魏诗人，其叙事诗朴实感人",
+    "lifeStory": "左延年于黄初中以新声被宠，任协律都尉。其《秦女休行》以朴素的语言描写秦女休为宗亲报仇的故事，是当时优秀的叙事诗作。",
+    "representativePoetry": [
+      "《秦女休行》",
+      "《从军行》"
+    ]
+  },
+  {
+    "name": "应璩",
+    "dynasty": "三国魏",
+    "courtesyName": "休琏",
+    "birthAndDeath": "公元190年—252年",
+    "placeOfOrigin": "汝南南顿（今河南项城）",
+    "officialPosition": [
+      "侍中"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "三国魏诗人，应玚之弟，以《百一诗》闻名",
+    "lifeStory": "应璩博学好属文，历官散骑常侍、侍中。其《百一诗》讥切时事，语言质朴，反映了当时的社会政治状况，对后世讽喻诗有一定影响。",
+    "representativePoetry": [
+      "《百一诗》"
+    ]
+  },
+  {
+    "name": "缪袭",
+    "dynasty": "三国魏",
+    "courtesyName": "熙伯",
+    "birthAndDeath": "公元186年—245年",
+    "placeOfOrigin": "东海兰陵（今山东兰陵）",
+    "officialPosition": [
+      "尚书"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "三国魏文学家，擅作鼓吹曲辞",
+    "lifeStory": "缪袭有才学，官至尚书光禄勋。魏改汉乐府十二曲为魏鼓吹曲，由他作词，极力歌颂曹魏功德。其《挽歌诗》描写人生短暂，死生无常，情感真挚。",
+    "representativePoetry": [
+      "《魏鼓吹曲十二首》",
+      "《挽歌诗》"
+    ]
+  },
+  {
+    "name": "韦昭",
+    "dynasty": "三国吴",
+    "courtesyName": "弘嗣",
+    "birthAndDeath": "公元204年—273年",
+    "placeOfOrigin": "吴郡云阳（今江苏丹阳）",
+    "officialPosition": [
+      "中书仆射"
+    ],
+    "numberOfArticlesAndPoems": "存诗12首",
+    "historicalEvaluation": "三国吴史学家、文学家，著有《吴鼓吹曲》",
+    "lifeStory": "韦昭少好学，能属文，仕孙吴，官至中书仆射。他作《吴鼓吹曲》十二曲，叙孙氏的祖德功业。后因忤孙皓，被诛杀。",
+    "representativePoetry": [
+      "《吴鼓吹曲十二曲》"
+    ]
+  },
+  {
+    "name": "诸葛亮",
+    "dynasty": "三国蜀",
+    "courtesyName": "孔明",
+    "birthAndDeath": "公元181年—234年",
+    "placeOfOrigin": "琅琊阳都（今山东沂南）",
+    "officialPosition": [
+      "蜀汉丞相"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首",
+    "historicalEvaluation": "杰出的政治家、军事家，其诗作表达淡泊明志的襟怀",
+    "lifeStory": "诸葛亮辅佐刘备建立蜀汉，鞠躬尽瘁，死而后已。其《梁父吟》借晏子二桃杀三士的故事，抒发对政治斗争的感慨。另有《诫子书》中非淡泊无以明志，非宁静无以致远，成为千古名句。",
+    "representativePoetry": [
+      "《梁父吟》"
+    ]
+  },
+  {
+    "name": "傅玄",
+    "dynasty": "魏晋",
+    "courtesyName": "休奕",
+    "birthAndDeath": "公元217年—278年",
+    "placeOfOrigin": "北地泥阳（今陕西耀县）",
+    "officialPosition": [
+      "司隶校尉"
+    ],
+    "numberOfArticlesAndPoems": "存诗百余篇",
+    "historicalEvaluation": "魏晋之际的诗人，以乐府诗见长，尤擅描写妇女题材",
+    "lifeStory": "傅玄历仕魏、晋两朝，博学能文，通音律。其乐府诗多描写妇女命运，如《豫章行苦相篇》写女子社会地位低下，《秦女休行》写女子复仇故事，构思新巧，语言情意深远。",
+    "representativePoetry": [
+      "《豫章行苦相篇》",
+      "《秦女休行》",
+      "《车遥遥篇》"
+    ]
+  },
+  {
+    "name": "张华",
+    "dynasty": "西晋",
+    "courtesyName": "茂先",
+    "birthAndDeath": "公元232年—300年",
+    "placeOfOrigin": "范阳方城（今河北固安）",
+    "officialPosition": [
+      "司空"
+    ],
+    "numberOfArticlesAndPoems": "存诗30余首",
+    "historicalEvaluation": "西晋太康诗风的代表，诗风华丽典雅",
+    "lifeStory": "张华博学多识，名重一时，官至司空。他奖掖后进，陆机、陆云兄弟都得其提携。其诗多写男女之情，儿女情多，风云气少，然《情诗》五首情致婉转，是其代表作。",
+    "representativePoetry": [
+      "《情诗五首》",
+      "《轻薄篇》"
+    ]
+  },
+  {
+    "name": "陆机",
+    "dynasty": "西晋",
+    "courtesyName": "士衡",
+    "birthAndDeath": "公元261年—303年",
+    "placeOfOrigin": "吴郡吴县（今江苏苏州）",
+    "officialPosition": [
+      "平原内史"
+    ],
+    "numberOfArticlesAndPoems": "存诗百余首",
+    "historicalEvaluation": "太康诗人之首，其诗辞藻繁缛，开六朝绮丽文风",
+    "lifeStory": "陆机出身江东大族，吴亡后与弟陆云入洛，文才倾动一时。其诗多拟古之作，文辞繁缛，语言华美典雅，多用排偶。《文赋》是我国文学批评史上的重要著作。",
+    "representativePoetry": [
+      "《赴洛道中作》",
+      "《猛虎行》",
+      "《文赋》"
+    ]
+  },
+  {
+    "name": "陆云",
+    "dynasty": "西晋",
+    "courtesyName": "士龙",
+    "birthAndDeath": "公元262年—303年",
+    "placeOfOrigin": "吴郡吴县（今江苏苏州）",
+    "officialPosition": [
+      "清河内史"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "西晋文学家，陆机之弟，与兄并称二陆",
+    "lifeStory": "陆云少与兄陆机齐名，号曰二陆。其诗风格清省，与陆机的繁缛不同。他曾任清河内史，故世称陆清河。",
+    "representativePoetry": [
+      "《为顾彦先赠妇》"
+    ]
+  },
+  {
+    "name": "潘岳",
+    "dynasty": "西晋",
+    "courtesyName": "安仁",
+    "birthAndDeath": "公元247年—300年",
+    "placeOfOrigin": "荥阳中牟（今河南中牟）",
+    "officialPosition": [
+      "给事黄门侍郎"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "西晋太康诗风的代表，与陆机并称潘陆，其悼亡诗开后世悼亡题材先河",
+    "lifeStory": "潘岳姿仪秀美，才名冠世，与陆机齐名。其诗辞藻艳丽，善叙悲哀之情。《悼亡诗》三首为悼念亡妻之作，情真意切，感人肺腑，后世悼念妻子的诗作遂称悼亡。",
+    "representativePoetry": [
+      "《悼亡诗三首》",
+      "《闲居赋》"
+    ]
+  },
+  {
+    "name": "潘尼",
+    "dynasty": "西晋",
+    "courtesyName": "正叔",
+    "birthAndDeath": "约公元250年—311年",
+    "placeOfOrigin": "荥阳中牟（今河南中牟）",
+    "officialPosition": [
+      "太常卿"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "西晋文学家，潘岳之侄，与潘岳并称两潘",
+    "lifeStory": "潘尼少有清才，与叔父潘岳俱以文章知名。其诗风格与潘岳相近，但成就稍逊。",
+    "representativePoetry": [
+      "《迎大驾诗》"
+    ]
+  },
+  {
+    "name": "张载",
+    "dynasty": "西晋",
+    "courtesyName": "孟阳",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "安平（今河北安平）",
+    "officialPosition": [
+      "中书侍郎"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "西晋文学家，三张之一，其诗清雅",
+    "lifeStory": "张载与其弟张协、张亢俱以文学知名，时称三张。其《七哀诗》二首感慨汉陵被毁，抒发盛衰无常之叹。",
+    "representativePoetry": [
+      "《七哀诗二首》"
+    ]
+  },
+  {
+    "name": "张协",
+    "dynasty": "西晋",
+    "courtesyName": "景阳",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "安平（今河北安平）",
+    "officialPosition": [
+      "河间内史"
+    ],
+    "numberOfArticlesAndPoems": "存诗10余首",
+    "historicalEvaluation": "西晋太康诗人中成就较高者，以写景见长，诗风清拔",
+    "lifeStory": "张协为张载之弟，三张中成就最高。其《杂诗》十首，写景细致真切，辞采华净，情志深远。钟嵘《诗品》列其为上品，称其文体华净，少病累。",
+    "representativePoetry": [
+      "《杂诗十首》"
+    ]
+  },
+  {
+    "name": "左思",
+    "dynasty": "西晋",
+    "courtesyName": "太冲",
+    "birthAndDeath": "约公元250年—305年",
+    "placeOfOrigin": "齐国临淄（今山东淄博）",
+    "officialPosition": [
+      "秘书郎"
+    ],
+    "numberOfArticlesAndPoems": "存诗14首",
+    "historicalEvaluation": "西晋成就最高的诗人，其《咏史》八首开创咏史与咏怀结合的新境界，左思风力影响深远",
+    "lifeStory": "左思出身寒素，貌寝口讷，不好交游。其《咏史》八首借古讽今，抒发寒士的不平之鸣，笔力劲拔，气势雄健，辞采壮丽，人称左思风力。另以十年时间写成《三都赋》，豪贵之家竞相传写，洛阳为之纸贵。",
+    "representativePoetry": [
+      "《咏史八首》",
+      "《娇女诗》",
+      "《招隐诗》"
+    ]
+  },
+  {
+    "name": "左芬",
+    "dynasty": "西晋",
+    "courtesyName": "兰芝",
+    "birthAndDeath": "？—300年",
+    "placeOfOrigin": "齐国临淄（今山东淄博）",
+    "officialPosition": [
+      "晋武帝贵嫔"
+    ],
+    "numberOfArticlesAndPoems": "存诗赋数篇",
+    "historicalEvaluation": "西晋女文学家，左思之妹，以才德见称",
+    "lifeStory": "左芬少好学，善作文，为晋武帝纳为贵嫔。因姿陋无宠，以才德见重。其诗多应制之作，亦有《离思赋》抒发宫中的孤寂之情。",
+    "representativePoetry": [
+      "《离思赋》"
+    ]
+  },
+  {
+    "name": "刘琨",
+    "dynasty": "西晋",
+    "courtesyName": "越石",
+    "birthAndDeath": "公元271年—318年",
+    "placeOfOrigin": "中山魏昌（今河北无极）",
+    "officialPosition": [
+      "司空"
+    ],
+    "numberOfArticlesAndPoems": "存诗3首",
+    "historicalEvaluation": "西晋爱国诗人，其诗格调悲壮，刚劲清拔，与建安风骨一脉相承",
+    "lifeStory": "刘琨早年好老庄，喜清谈，永嘉之乱后投身卫国，转战北方。其诗仅存三首，《重赠卢谌》作于被囚时，是其绝笔，抒写了英雄末路的悲愤之情，感情沉痛，悲而能壮。",
+    "representativePoetry": [
+      "《重赠卢谌》",
+      "《扶风歌》",
+      "《答卢谌》"
+    ]
+  },
+  {
+    "name": "郭璞",
+    "dynasty": "东晋",
+    "courtesyName": "景纯",
+    "birthAndDeath": "公元276年—324年",
+    "placeOfOrigin": "河东闻喜（今山西闻喜）",
+    "officialPosition": [
+      "记室参军"
+    ],
+    "numberOfArticlesAndPoems": "存诗22首",
+    "historicalEvaluation": "东晋初诗人，以《游仙诗》闻名，借游仙以咏怀",
+    "lifeStory": "郭璞博学多识，好阴阳卜筮之术。其《游仙诗》十四首，将老庄思想与神仙之说相混合，歌咏高蹈遗世，实为坎壈咏怀，非列仙之趣也。后因劝阻王敦谋反被杀。",
+    "representativePoetry": [
+      "《游仙诗十四首》",
+      "《江赋》"
+    ]
+  },
+  {
+    "name": "孙绰",
+    "dynasty": "东晋",
+    "courtesyName": "兴公",
+    "birthAndDeath": "公元314年—371年",
+    "placeOfOrigin": "太原中都（今山西平遥）",
+    "officialPosition": [
+      "廷尉卿"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "东晋玄言诗的代表诗人",
+    "lifeStory": "孙绰博学善文，与许询并为玄言诗的代表人物。其诗多以玄学思想体悟玄理，谈乎寡味。然《秋日》一诗写景抒情，为其佳作。",
+    "representativePoetry": [
+      "《秋日》",
+      "《答许询》"
+    ]
+  },
+  {
+    "name": "许询",
+    "dynasty": "东晋",
+    "courtesyName": "玄度",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "高阳（今河北高阳）",
+    "officialPosition": [
+      "隐士"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "东晋玄言诗的代表诗人，与孙绰并称孙许",
+    "lifeStory": "许询好游山水，善属文，与孙绰同为玄言诗的代表。其诗今多散佚，仅存少量残篇。",
+    "representativePoetry": []
+  },
+  {
+    "name": "王羲之",
+    "dynasty": "东晋",
+    "courtesyName": "逸少",
+    "birthAndDeath": "公元303年—361年",
+    "placeOfOrigin": "琅琊临沂（今山东临沂）",
+    "officialPosition": [
+      "右军将军"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "书圣，其诗文亦清雅隽永",
+    "lifeStory": "王羲之以书法名世，其诗文亦清雅隽永。永和九年暮春，与谢安、孙绰等四十一人集会兰亭，流觞曲水，赋诗言志，并作《兰亭集序》，成为千古名篇。",
+    "representativePoetry": [
+      "《兰亭诗》",
+      "《兰亭集序》"
+    ]
+  },
+  {
+    "name": "谢安",
+    "dynasty": "东晋",
+    "courtesyName": "安石",
+    "birthAndDeath": "公元320年—385年",
+    "placeOfOrigin": "陈郡阳夏（今河南太康）",
+    "officialPosition": [
+      "太保"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "东晋名相，雅好文学，其诗清雅有致",
+    "lifeStory": "谢安少有重名，隐居东山，四十余岁始出仕，官至宰相。淝水之战中指挥若定，大败前秦。他雅好文学，与王羲之、孙绰等交游，兰亭雅集时亦有诗作。",
+    "representativePoetry": [
+      "《兰亭诗》"
+    ]
+  },
+  {
+    "name": "陶渊明",
+    "dynasty": "东晋末",
+    "courtesyName": "元亮",
+    "birthAndDeath": "约公元365年—427年",
+    "placeOfOrigin": "寻阳柴桑（今江西九江）",
+    "officialPosition": [
+      "彭泽令"
+    ],
+    "numberOfArticlesAndPoems": "存诗125首",
+    "historicalEvaluation": "中国最伟大的诗人之一，田园诗派的开创者，其诗自然真朴，平淡而有思致",
+    "lifeStory": "陶渊明出身没落士族，曾任江州祭酒、彭泽令等职。因不堪吏职，不愿为五斗米折腰，辞官归隐田园。其诗表现对官场的憎恶和对田园生活的赞美，风格自然真朴，言近旨遥。散文《桃花源记》、辞赋《归去来兮辞》亦为千古名篇。",
+    "representativePoetry": [
+      "《归园田居五首》",
+      "《饮酒二十首》",
+      "《读山海经》",
+      "《桃花源记》"
+    ]
+  },
+  {
+    "name": "苏伯玉妻",
+    "dynasty": "西晋",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "平民"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首",
+    "historicalEvaluation": "西晋女诗人，其《盘中诗》为回文诗之先声",
+    "lifeStory": "苏伯玉妻姓名不详，其夫出使蜀地久而不归，她作《盘中诗》寄托思念之情。诗写于盘中，屈曲成文，含蓄凄婉，为后世回文诗之先声。",
+    "representativePoetry": [
+      "《盘中诗》"
+    ]
+  },
+  {
+    "name": "谢道韫",
+    "dynasty": "东晋",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "陈郡阳夏（今河南太康）",
+    "officialPosition": [
+      "王凝之妻"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "东晋女诗人，以咏絮才闻名，谢安侄女，王羲之儿媳",
+    "lifeStory": "谢道韫为谢安侄女，王羲之之子王凝之之妻。聪慧有才辩，一日遇雪，谢安问何所似，其兄谢朗曰撒盐空中差可拟，道韫曰未若柳絮因风起，谢安大悦，世称咏絮才。",
+    "representativePoetry": [
+      "《登山》"
+    ]
+  },
+  {
+    "name": "嵇含",
+    "dynasty": "西晋",
+    "courtesyName": "君道",
+    "birthAndDeath": "公元263年—306年",
+    "placeOfOrigin": "谯郡铚县（今安徽宿州）",
+    "officialPosition": [
+      "襄城太守"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "西晋文学家，嵇康之孙",
+    "lifeStory": "嵇含为嵇康之孙，好学能文，举秀才，官至襄城太守。其诗现存不多，《悦晴》描写雨后初晴之景，清新可读。",
+    "representativePoetry": [
+      "《悦晴》"
+    ]
+  },
+  {
+    "name": "枣据",
+    "dynasty": "西晋",
+    "courtesyName": "道彦",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "颍川长社（今河南长葛）",
+    "officialPosition": [
+      "太子中庶子"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "西晋诗人，其诗质朴自然",
+    "lifeStory": "枣据善文辞，弱冠辟大将军府，官至太子中庶子。其《杂诗》抒发行役之苦，情感真挚。",
+    "representativePoetry": [
+      "《杂诗》"
+    ]
+  },
+  {
+    "name": "欧阳建",
+    "dynasty": "西晋",
+    "courtesyName": "坚石",
+    "birthAndDeath": "约公元268年—300年",
+    "placeOfOrigin": "渤海（今河北南皮）",
+    "officialPosition": [
+      "冯翊太守"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首",
+    "historicalEvaluation": "西晋哲学家、诗人，石崇外甥",
+    "lifeStory": "欧阳建才藻美赡，擅名北州，为石崇外甥。赵王司马伦专权时，他与石崇、潘岳等谋诛伦，事泄被杀。临刑前作《临终诗》，抒发忠而获谤的悲愤。",
+    "representativePoetry": [
+      "《临终诗》"
+    ]
+  },
+  {
+    "name": "石崇",
+    "dynasty": "西晋",
+    "courtesyName": "季伦",
+    "birthAndDeath": "公元249年—300年",
+    "placeOfOrigin": "渤海南皮（今河北南皮）",
+    "officialPosition": [
+      "卫尉"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "西晋富豪、文学家，金谷园雅集的主人",
+    "lifeStory": "石崇为西晋巨富，与王恺斗富，以奢靡闻名。他雅好文学，筑金谷园招集文士，潘岳、陆机、左思等皆与之游。后为赵王司马伦所杀。",
+    "representativePoetry": [
+      "《思归引》",
+      "《王明君辞》"
+    ]
+  },
+  {
+    "name": "成公绥",
+    "dynasty": "西晋",
+    "courtesyName": "子安",
+    "birthAndDeath": "公元231年—273年",
+    "placeOfOrigin": "东郡白马（今河南滑县）",
+    "officialPosition": [
+      "中书郎"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "西晋文学家，以辞赋见长",
+    "lifeStory": "成公绥少有俊才，词赋甚丽，为张华所重。其《啸赋》描写长啸的艺术魅力，文采斐然。",
+    "representativePoetry": [
+      "《啸赋》",
+      "《天地赋》"
+    ]
+  }
+]

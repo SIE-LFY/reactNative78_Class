@@ -1,0 +1,631 @@
+[
+  {
+    "name": "谢灵运",
+    "dynasty": "南朝宋",
+    "courtesyName": "灵运",
+    "birthAndDeath": "公元385年—433年",
+    "placeOfOrigin": "陈郡阳夏（今河南太康）",
+    "officialPosition": [
+      "永嘉太守",
+      "临川内史"
+    ],
+    "numberOfArticlesAndPoems": "存诗约100首",
+    "historicalEvaluation": "山水诗派的开创者，与陶渊明并称陶谢，其诗富丽精工，开一代新风",
+    "lifeStory": "谢灵运为东晋名将谢玄之孙，袭封康乐公，世称谢康乐。入宋后降爵为侯，心怀愤懑，遂寄情山水，肆意遨游。其诗歌首次以自然山水为独立审美对象，模山范水，极貌写物，开创了山水诗派。后因谋反罪被诛。",
+    "representativePoetry": [
+      "《登池上楼》",
+      "《石壁精舍还湖中作》",
+      "《登江中孤屿》",
+      "《过白岸亭诗》"
+    ]
+  },
+  {
+    "name": "鲍照",
+    "dynasty": "南朝宋",
+    "courtesyName": "明远",
+    "birthAndDeath": "约公元414年—466年",
+    "placeOfOrigin": "东海（今山东苍山南）",
+    "officialPosition": [
+      "临海王参军"
+    ],
+    "numberOfArticlesAndPoems": "存诗200余首",
+    "historicalEvaluation": "元嘉三大家之一，七言歌行的开创者，诗风俊逸豪放，对李白影响深远",
+    "lifeStory": "鲍照出身寒微，史不立传。一生坎坷，虽献诗言志，终不得重用。其乐府诗继承汉魏传统，反映社会现实，抒发寒士不平之鸣。他大力创作七言诗，变逐句用韵为隔句用韵，为七言诗的发展作出重要贡献。后死于乱军中。",
+    "representativePoetry": [
+      "《拟行路难十八首》",
+      "《代出自蓟北门行》",
+      "《梅花落》",
+      "《芜城赋》"
+    ]
+  },
+  {
+    "name": "颜延之",
+    "dynasty": "南朝宋",
+    "courtesyName": "延年",
+    "birthAndDeath": "公元384年—456年",
+    "placeOfOrigin": "琅琊临沂（今山东临沂）",
+    "officialPosition": [
+      "金紫光禄大夫"
+    ],
+    "numberOfArticlesAndPoems": "存诗30余首",
+    "historicalEvaluation": "元嘉三大家之一，与谢灵运并称颜谢，诗风典雅凝重，好用典故",
+    "lifeStory": "颜延之少孤贫，好读书，文章之美冠绝当时。其诗多为庙堂应制之作，讲究对仗用典，形成廊庙体，虽凝重典雅，终不免雕绘满眼之弊。但他也有《五君咏》之类清拔精劲之作。",
+    "representativePoetry": [
+      "《五君咏五首》",
+      "《北使洛》",
+      "《还至梁城作》"
+    ]
+  },
+  {
+    "name": "谢惠连",
+    "dynasty": "南朝宋",
+    "courtesyName": "不详",
+    "birthAndDeath": "公元397年—433年",
+    "placeOfOrigin": "陈郡阳夏（今河南太康）",
+    "officialPosition": [
+      "彭城王法曹参军"
+    ],
+    "numberOfArticlesAndPoems": "存诗30余首",
+    "historicalEvaluation": "南朝宋文学家，谢灵运族弟，与谢灵运并称大小谢",
+    "lifeStory": "谢惠连十岁能属文，深受谢灵运赏识。其诗辞采绮丽，《雪赋》为咏物赋名篇。与谢灵运、何长瑜、羊璿之四人常以文章赏会，时人谓之四友。",
+    "representativePoetry": [
+      "《雪赋》",
+      "《捣衣诗》"
+    ]
+  },
+  {
+    "name": "鲍令晖",
+    "dynasty": "南朝宋",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "东海（今山东苍山南）",
+    "officialPosition": [
+      "女诗人"
+    ],
+    "numberOfArticlesAndPoems": "存诗7首",
+    "historicalEvaluation": "南朝宋女诗人，鲍照之妹，其诗清巧婉丽，多写思妇之情",
+    "lifeStory": "鲍令晖为鲍照之妹，有才思，工诗文。鲍照曾答孝武帝云：臣妹才自亚于左芬，臣才不及太冲。其诗多写闺情，《拟青青河畔草》《代葛沙门妻郭小玉作》等，情意缠绵。",
+    "representativePoetry": [
+      "《拟青青河畔草》",
+      "《代葛沙门妻郭小玉作二首》"
+    ]
+  },
+  {
+    "name": "汤惠休",
+    "dynasty": "南朝宋",
+    "courtesyName": "茂远",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "僧人"
+    ],
+    "numberOfArticlesAndPoems": "存诗11首",
+    "historicalEvaluation": "南朝宋诗僧，诗风婉丽，时称休上人，与鲍照并称鲍休",
+    "lifeStory": "汤惠休初为僧，后还俗，官至扬州从事。其诗善写儿女之情，辞采绮丽，颇受鲍照影响。颜延之曾讥其诗委巷中歌谣耳。",
+    "representativePoetry": [
+      "《怨诗行》",
+      "《杨花曲》"
+    ]
+  },
+  {
+    "name": "谢朓",
+    "dynasty": "南朝齐",
+    "courtesyName": "玄晖",
+    "birthAndDeath": "公元464年—499年",
+    "placeOfOrigin": "陈郡阳夏（今河南太康）",
+    "officialPosition": [
+      "宣城太守",
+      "尚书吏部郎"
+    ],
+    "numberOfArticlesAndPoems": "存诗200余首",
+    "historicalEvaluation": "永明体代表诗人，与谢灵运并称大小谢，李白最推崇的诗人，其诗已有唐人气象",
+    "lifeStory": "谢朓出身高门，少好学，文章清丽。永明年间，与沈约、王融等共创永明体，讲究声律对偶。其诗工于写景，清新秀丽，善于熔裁，时出警句。后因事下狱死，年仅三十六岁。",
+    "representativePoetry": [
+      "《晚登三山还望京邑》",
+      "《之宣城郡出新林浦向板桥》",
+      "《暂使下都夜发新林至京邑赠西府同僚》",
+      "《玉阶怨》"
+    ]
+  },
+  {
+    "name": "沈约",
+    "dynasty": "南朝梁",
+    "courtesyName": "休文",
+    "birthAndDeath": "公元441年—513年",
+    "placeOfOrigin": "吴兴武康（今浙江德清）",
+    "officialPosition": [
+      "尚书令"
+    ],
+    "numberOfArticlesAndPoems": "存诗200余首",
+    "historicalEvaluation": "永明体开创者，四声八病说的提出者，对唐诗格律形成有重要贡献",
+    "lifeStory": "沈约历仕宋、齐、梁三朝，在齐为竟陵八友之一，在梁官至尚书令。他首创四声八病之说，并运用于诗歌创作，为永明体的理论代表。其诗数量虽多，但成就不如谢朓。",
+    "representativePoetry": [
+      "《别范安成》",
+      "《石塘濑听猿》",
+      "《夜夜曲》"
+    ]
+  },
+  {
+    "name": "王融",
+    "dynasty": "南朝齐",
+    "courtesyName": "元长",
+    "birthAndDeath": "公元467年—493年",
+    "placeOfOrigin": "琅琊临沂（今山东临沂）",
+    "officialPosition": [
+      "中书郎"
+    ],
+    "numberOfArticlesAndPoems": "存诗80余首",
+    "historicalEvaluation": "永明体代表诗人，竟陵八友之一，以辞藻捷丽著称",
+    "lifeStory": "王融少时即举秀才，累官中书郎，竟陵王萧子良特相友好，为西邸八友之一。其诗讲究声律，辞藻富丽，与沈约、谢朓同为永明体代表。后因参与宫廷斗争赐死，年仅二十七岁。",
+    "representativePoetry": [
+      "《巫山高》",
+      "《临高台》"
+    ]
+  },
+  {
+    "name": "范云",
+    "dynasty": "南朝梁",
+    "courtesyName": "彦龙",
+    "birthAndDeath": "公元451年—503年",
+    "placeOfOrigin": "南乡舞阴（今河南泌阳）",
+    "officialPosition": [
+      "尚书右仆射"
+    ],
+    "numberOfArticlesAndPoems": "存诗40余首",
+    "historicalEvaluation": "竟陵八友之一，齐梁之际重要诗人，诗风清宛",
+    "lifeStory": "范云在齐为竟陵八友之一，入梁官至尚书右仆射。其诗善写离别之情，钟嵘《诗品》称其诗清便宛转，如流风回雪。",
+    "representativePoetry": [
+      "《别诗》",
+      "《送沈记室夜别》"
+    ]
+  },
+  {
+    "name": "江淹",
+    "dynasty": "南朝梁",
+    "courtesyName": "文通",
+    "birthAndDeath": "公元444年—505年",
+    "placeOfOrigin": "济阳考城（今河南兰考）",
+    "officialPosition": [
+      "金紫光禄大夫"
+    ],
+    "numberOfArticlesAndPoems": "存诗百余首",
+    "historicalEvaluation": "南朝著名文学家，其《别赋》《恨赋》为抒情小赋名篇，晚年才尽",
+    "lifeStory": "江淹少孤贫，好学沉静。历仕宋、齐、梁三朝，官至金紫光禄大夫。其诗善于模拟，杂拟三十首代表了模拟诗的最高成就。晚年才思微退，时人谓之江郎才尽。",
+    "representativePoetry": [
+      "《别赋》",
+      "《恨赋》",
+      "《杂体诗三十首》"
+    ]
+  },
+  {
+    "name": "任昉",
+    "dynasty": "南朝梁",
+    "courtesyName": "彦升",
+    "birthAndDeath": "公元460年—508年",
+    "placeOfOrigin": "乐安博昌（今山东寿光）",
+    "officialPosition": [
+      "新安太守"
+    ],
+    "numberOfArticlesAndPoems": "存诗20余首",
+    "historicalEvaluation": "南朝文学家，以表奏书启闻名，时人谓任笔沈诗",
+    "lifeStory": "任昉幼而好学，早称神悟。与沈约齐名，时号任笔沈诗。其诗用典过多，颇失流畅，成就不及散文。",
+    "representativePoetry": [
+      "《赠徐征君》"
+    ]
+  },
+  {
+    "name": "丘迟",
+    "dynasty": "南朝梁",
+    "courtesyName": "希范",
+    "birthAndDeath": "公元464年—508年",
+    "placeOfOrigin": "吴兴乌程（今浙江湖州）",
+    "officialPosition": [
+      "司空从事中郎"
+    ],
+    "numberOfArticlesAndPoems": "存诗11首",
+    "historicalEvaluation": "南朝梁文学家，其《与陈伯之书》为骈文名篇，暮春三月，江南草长成千古绝唱",
+    "lifeStory": "丘迟八岁能属文，在齐为殿中郎，入梁官至司空从事中郎。天监四年，临川王宏北伐，迟为谘议参军，作《与陈伯之书》，陈伯之见书而降。其诗善于写景，辞采丽逸。",
+    "representativePoetry": [
+      "《与陈伯之书》",
+      "《旦发渔浦潭》"
+    ]
+  },
+  {
+    "name": "何逊",
+    "dynasty": "南朝梁",
+    "courtesyName": "仲言",
+    "birthAndDeath": "约公元480年—520年",
+    "placeOfOrigin": "东海郯（今山东郯城）",
+    "officialPosition": [
+      "庐陵王记室"
+    ],
+    "numberOfArticlesAndPoems": "存诗百余首",
+    "historicalEvaluation": "南朝梁重要诗人，与阴铿并称阴何，其诗工于写景炼字，已近唐人",
+    "lifeStory": "何逊八岁能赋诗，弱冠举秀才。范云见其文，大加赞赏，结为忘年交。沈约谓吾每读卿诗，一日三复，犹不能已。其诗善于写景抒情，风格清新，对仗工整，开唐人律诗先声。",
+    "representativePoetry": [
+      "《临行与故游夜别》",
+      "《相送》",
+      "《酬范记室云》"
+    ]
+  },
+  {
+    "name": "吴均",
+    "dynasty": "南朝梁",
+    "courtesyName": "叔庠",
+    "birthAndDeath": "公元469年—520年",
+    "placeOfOrigin": "吴兴故鄣（今浙江安吉）",
+    "officialPosition": [
+      "奉朝请"
+    ],
+    "numberOfArticlesAndPoems": "存诗130余首",
+    "historicalEvaluation": "南朝梁文学家，其文清拔有古气，时称吴均体",
+    "lifeStory": "吴均家世寒贱，好学有俊才。其文工于写景，尤以小品书札见长，《与宋元思书》为传世名篇。其诗亦刚健清新，多拟古之作。",
+    "representativePoetry": [
+      "《与宋元思书》",
+      "《赠王桂阳》",
+      "《山中杂诗》"
+    ]
+  },
+  {
+    "name": "柳恽",
+    "dynasty": "南朝梁",
+    "courtesyName": "文畅",
+    "birthAndDeath": "公元465年—517年",
+    "placeOfOrigin": "河东解（今山西运城）",
+    "officialPosition": [
+      "吴兴太守"
+    ],
+    "numberOfArticlesAndPoems": "存诗20余首",
+    "historicalEvaluation": "南朝梁诗人，工诗善琴，其诗风格清丽",
+    "lifeStory": "柳恽少以诗闻名，曾两为吴兴太守，为政清静。其诗善写景，《捣衣诗》中亭皋木叶下，陇首秋云飞，为时人所称。",
+    "representativePoetry": [
+      "《捣衣诗》",
+      "《江南曲》"
+    ]
+  },
+  {
+    "name": "刘孝绰",
+    "dynasty": "南朝梁",
+    "courtesyName": "孝绰",
+    "birthAndDeath": "公元481年—539年",
+    "placeOfOrigin": "彭城（今江苏徐州）",
+    "officialPosition": [
+      "秘书监"
+    ],
+    "numberOfArticlesAndPoems": "存诗60余首",
+    "historicalEvaluation": "南朝梁诗人，与何逊并称，其诗辞藻富丽",
+    "lifeStory": "刘孝绰为南朝著名文学家族刘氏的核心人物，七岁能属文，号为神童。其诗辞藻富丽，为萧统所重，曾参与编撰《文选》。",
+    "representativePoetry": [
+      "《夕逗繁昌浦》",
+      "《古意送沈宏》"
+    ]
+  },
+  {
+    "name": "王籍",
+    "dynasty": "南朝梁",
+    "courtesyName": "文海",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "琅琊临沂（今山东临沂）",
+    "officialPosition": [
+      "中散大夫"
+    ],
+    "numberOfArticlesAndPoems": "存诗2首",
+    "historicalEvaluation": "南朝梁诗人，以写景名句蝉噪林逾静，鸟鸣山更幽闻名后世",
+    "lifeStory": "王籍博涉有文气，曾仕梁为湘东王参军。其诗学谢灵运，《入若耶溪》一诗以动写静，深得山水之趣，为千古传诵。",
+    "representativePoetry": [
+      "《入若耶溪》"
+    ]
+  },
+  {
+    "name": "萧衍",
+    "dynasty": "南朝梁",
+    "courtesyName": "叔达",
+    "birthAndDeath": "公元464年—549年",
+    "placeOfOrigin": "南兰陵（今江苏常州）",
+    "officialPosition": [
+      "梁武帝"
+    ],
+    "numberOfArticlesAndPoems": "存诗80余首",
+    "historicalEvaluation": "梁朝开国皇帝，博学能文，为竟陵八友之一，提倡文学不遗余力",
+    "lifeStory": "萧衍在齐为竟陵八友之一，后代齐建梁，是为武帝。在位四十八年，重用文人，提倡文学，使梁代文风大盛。其诗多为乐府，清丽可读，但反对四声八病之说。",
+    "representativePoetry": [
+      "《河中之水歌》",
+      "《东飞伯劳歌》"
+    ]
+  },
+  {
+    "name": "萧纲",
+    "dynasty": "南朝梁",
+    "courtesyName": "世缵",
+    "birthAndDeath": "公元503年—551年",
+    "placeOfOrigin": "南兰陵（今江苏常州）",
+    "officialPosition": [
+      "梁简文帝"
+    ],
+    "numberOfArticlesAndPoems": "存诗200余首",
+    "historicalEvaluation": "宫体诗的主要倡导者，其诗伤于轻艳，但在形式上对近体诗形成有贡献",
+    "lifeStory": "萧纲为梁武帝第三子，六岁能属文，七岁有诗癖。为太子时，与徐摛、庾肩吾等倡为宫体诗，描写宫廷生活，辞藻艳丽，时号宫体。后为侯景所杀。",
+    "representativePoetry": [
+      "《美女篇》",
+      "《咏舞二首》",
+      "《夜望单飞雁》"
+    ]
+  },
+  {
+    "name": "萧绎",
+    "dynasty": "南朝梁",
+    "courtesyName": "世诚",
+    "birthAndDeath": "公元508年—554年",
+    "placeOfOrigin": "南兰陵（今江苏常州）",
+    "officialPosition": [
+      "梁元帝"
+    ],
+    "numberOfArticlesAndPoems": "存诗百余首",
+    "historicalEvaluation": "梁元帝，博学多才，亦为宫体诗代表作家，其诗风格流丽",
+    "lifeStory": "萧绎为梁武帝第七子，博极群书，著述甚丰。其诗多为咏物之作，风格流丽，追求形式技巧。江陵陷落时，焚古今图书十四万卷，与张丽华俱被俘杀。",
+    "representativePoetry": [
+      "《折杨柳》",
+      "《咏阳云楼檐柳》"
+    ]
+  },
+  {
+    "name": "徐摛",
+    "dynasty": "南朝梁",
+    "courtesyName": "士秀",
+    "birthAndDeath": "公元474年—551年",
+    "placeOfOrigin": "东海郯（今山东郯城）",
+    "officialPosition": [
+      "太子左卫率"
+    ],
+    "numberOfArticlesAndPoems": "存诗5首",
+    "historicalEvaluation": "宫体诗的开创者之一，徐陵之父，其文好为新变，不拘旧体",
+    "lifeStory": "徐摛为萧纲少时老师，深受宠信。其文好为新变，不拘旧体，春坊尽学之，宫体之号自此而起。",
+    "representativePoetry": [
+      "《咏笔》",
+      "《咏橘》"
+    ]
+  },
+  {
+    "name": "庾肩吾",
+    "dynasty": "南朝梁",
+    "courtesyName": "子慎",
+    "birthAndDeath": "公元487年—551年",
+    "placeOfOrigin": "南阳新野（今河南新野）",
+    "officialPosition": [
+      "度支尚书"
+    ],
+    "numberOfArticlesAndPoems": "存诗90余首",
+    "historicalEvaluation": "南朝梁文学家，庾信之父，宫体诗代表作家，其诗讲究声律对仗",
+    "lifeStory": "庾肩吾八岁能赋诗，为萧纲少时老师。其诗多为奉和应制之作，讲究声律对偶，为永明体向宫体诗过渡的重要人物。",
+    "representativePoetry": [
+      "《奉和春夜应令》",
+      "《经陈思王墓》"
+    ]
+  },
+  {
+    "name": "徐陵",
+    "dynasty": "南朝陈",
+    "courtesyName": "孝穆",
+    "birthAndDeath": "公元507年—583年",
+    "placeOfOrigin": "东海郯（今山东郯城）",
+    "officialPosition": [
+      "尚书左仆射"
+    ],
+    "numberOfArticlesAndPoems": "存诗40余首",
+    "historicalEvaluation": "南朝陈文学家，与庾信并称徐庾，编《玉台新咏》，对唐代文学影响深远",
+    "lifeStory": "徐陵为徐摛之子，八岁能属文，十二通《老》《庄》。在梁与庾信齐名，世号徐庾体。入陈后官至尚书左仆射。其诗早期为宫体，后期转为清丽。",
+    "representativePoetry": [
+      "《关山月》",
+      "《别毛永嘉》",
+      "《玉台新咏》（编纂）"
+    ]
+  },
+  {
+    "name": "阴铿",
+    "dynasty": "南朝陈",
+    "courtesyName": "子坚",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "武威姑臧（今甘肃武威）",
+    "officialPosition": [
+      "晋陵太守"
+    ],
+    "numberOfArticlesAndPoems": "存诗30余首",
+    "historicalEvaluation": "南朝陈重要诗人，与何逊并称阴何，其诗工于写景，善炼字句，已开唐律先声",
+    "lifeStory": "阴铿五岁能诵诗赋，日千言。其诗以描写山水见长，善于锤炼字句，讲究声律对偶，与何逊风格相近，对唐代五律的形成有重要影响。杜甫曾云李侯有佳句，往往似阴铿。",
+    "representativePoetry": [
+      "《江津送刘光禄不及》",
+      "《渡青草湖》",
+      "《晚出新亭》"
+    ]
+  },
+  {
+    "name": "陈叔宝",
+    "dynasty": "南朝陈",
+    "courtesyName": "元秀",
+    "birthAndDeath": "公元553年—604年",
+    "placeOfOrigin": "吴兴长城（今浙江长兴）",
+    "officialPosition": [
+      "陈后主"
+    ],
+    "numberOfArticlesAndPoems": "存诗90余首",
+    "historicalEvaluation": "陈朝末代皇帝，宫体诗的殿军，其诗虽艳俗，但声律精工",
+    "lifeStory": "陈叔宝即位后，荒于酒色，不恤政事，日与江总、孔范等十余人游宴后宫，竞制艳诗。其《玉树后庭花》被称为亡国之音。隋军破建康，被俘入长安。",
+    "representativePoetry": [
+      "《玉树后庭花》",
+      "《三妇艳词十一首》"
+    ]
+  },
+  {
+    "name": "江总",
+    "dynasty": "南朝陈",
+    "courtesyName": "总持",
+    "birthAndDeath": "公元519年—594年",
+    "placeOfOrigin": "济阳考城（今河南兰考）",
+    "officialPosition": [
+      "尚书令"
+    ],
+    "numberOfArticlesAndPoems": "存诗百余首",
+    "historicalEvaluation": "南朝陈文学家，与陈后主游宴，为狎客之首，后期诗风有转变",
+    "lifeStory": "江总仕梁为太子中舍人，入陈官至尚书令。日与后主游宴后庭，多为艳诗。入隋后诗风转向悲凉，多故国之思。",
+    "representativePoetry": [
+      "《闺怨篇》",
+      "《哭鲁广达》"
+    ]
+  },
+  {
+    "name": "张正见",
+    "dynasty": "南朝陈",
+    "courtesyName": "见赜",
+    "birthAndDeath": "约公元527年—575年",
+    "placeOfOrigin": "清河武城（今河北清河）",
+    "officialPosition": [
+      "通直散骑侍郎"
+    ],
+    "numberOfArticlesAndPoems": "存诗90余首",
+    "historicalEvaluation": "南朝陈诗人，其诗讲究声律对仗，在陈代颇负盛名",
+    "lifeStory": "张正见幼好学，有清才。其诗讲究声律对偶，五言诗已具唐律雏形。在陈代与徐陵、江总等齐名。",
+    "representativePoetry": [
+      "《关山月》",
+      "《秋晚还彭泽》"
+    ]
+  },
+  {
+    "name": "庾信",
+    "dynasty": "北周",
+    "courtesyName": "子山",
+    "birthAndDeath": "公元513年—581年",
+    "placeOfOrigin": "南阳新野（今河南新野）",
+    "officialPosition": [
+      "骠骑大将军"
+    ],
+    "numberOfArticlesAndPoems": "存诗300余首",
+    "historicalEvaluation": "南北朝诗歌集大成者，开唐人诗先鞭，其乡关之思感人至深",
+    "lifeStory": "庾信为庾肩吾之子，在梁与徐陵齐名，世号徐庾体。四十二岁时出使西魏被留，历仕西魏、北周。后期诗风大变，乡关之思，苍凉悲慨，融南北诗风之长，集六朝之大成。杜甫评曰：庾信文章老更成，凌云健笔意纵横。",
+    "representativePoetry": [
+      "《拟咏怀二十七首》",
+      "《哀江南赋》",
+      "《重别周尚书》",
+      "《寄徐陵》"
+    ]
+  },
+  {
+    "name": "王褒",
+    "dynasty": "北周",
+    "courtesyName": "子渊",
+    "birthAndDeath": "约公元513年—576年",
+    "placeOfOrigin": "琅琊临沂（今山东临沂）",
+    "officialPosition": [
+      "少司空"
+    ],
+    "numberOfArticlesAndPoems": "存诗40余首",
+    "historicalEvaluation": "北周诗人，与庾信齐名，由南入北，诗风转为悲凉",
+    "lifeStory": "王褒在梁为尚书仆射，西魏陷江陵后入北。其诗早期工于写景，后期多故国之思，风格沉郁。与庾信同为北朝重要诗人。",
+    "representativePoetry": [
+      "《渡河北》",
+      "《关山月》"
+    ]
+  },
+  {
+    "name": "温子昇",
+    "dynasty": "北魏",
+    "courtesyName": "鹏举",
+    "birthAndDeath": "公元495年—547年",
+    "placeOfOrigin": "济阴冤句（今山东曹县）",
+    "officialPosition": [
+      "散骑常侍"
+    ],
+    "numberOfArticlesAndPoems": "存诗11首",
+    "historicalEvaluation": "北地三才之一，北魏文学家，其诗文辞清丽，为北朝文人之冠",
+    "lifeStory": "温子昇博览百家，文章清婉。与邢邵、魏收齐名，世号北地三才。其诗受南朝影响，辞藻华丽，为北朝文人诗的代表。",
+    "representativePoetry": [
+      "《捣衣诗》",
+      "《从驾幸金墉城》"
+    ]
+  },
+  {
+    "name": "邢邵",
+    "dynasty": "北齐",
+    "courtesyName": "子才",
+    "birthAndDeath": "公元496年—569年",
+    "placeOfOrigin": "河间鄚（今河北任丘）",
+    "officialPosition": [
+      "太常卿"
+    ],
+    "numberOfArticlesAndPoems": "存诗8首",
+    "historicalEvaluation": "北地三才之一，北齐文学家，与温子昇齐名",
+    "lifeStory": "邢邵十岁能属文，文章典丽，为北朝文坛领袖。与温子昇、魏收并称三才。其诗受南朝影响，但稍显质朴。",
+    "representativePoetry": [
+      "《思公子》"
+    ]
+  },
+  {
+    "name": "魏收",
+    "dynasty": "北齐",
+    "courtesyName": "伯起",
+    "birthAndDeath": "公元507年—572年",
+    "placeOfOrigin": "巨鹿下曲阳（今河北晋州）",
+    "officialPosition": [
+      "尚书右仆射"
+    ],
+    "numberOfArticlesAndPoems": "存诗10余首",
+    "historicalEvaluation": "北地三才之一，北齐史学家，撰《魏书》，亦工诗",
+    "lifeStory": "魏收少能属文，与温子昇、邢邵齐名，世号三才。其诗多模仿南朝，辞藻华丽。",
+    "representativePoetry": [
+      "《美女篇》",
+      "《挟瑟歌》"
+    ]
+  },
+  {
+    "name": "萧悫",
+    "dynasty": "北齐",
+    "courtesyName": "仁祖",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "南兰陵（今江苏常州）",
+    "officialPosition": [
+      "齐州录事参军"
+    ],
+    "numberOfArticlesAndPoems": "存诗10余首",
+    "historicalEvaluation": "北齐诗人，梁宗室入北，其诗工于写景",
+    "lifeStory": "萧悫为梁宗室，入齐后官至齐州录事参军。其诗工于写景，时人评为秋诗之冠。代表作《秋思》清丽可诵。",
+    "representativePoetry": [
+      "《秋思》"
+    ]
+  },
+  {
+    "name": "宇文毓",
+    "dynasty": "北周",
+    "courtesyName": "不详",
+    "birthAndDeath": "公元534年—560年",
+    "placeOfOrigin": "代郡武川（今内蒙古武川）",
+    "officialPosition": [
+      "北周明帝"
+    ],
+    "numberOfArticlesAndPoems": "存诗3首",
+    "historicalEvaluation": "北周皇帝，雅好文学，其诗清雅可诵",
+    "lifeStory": "宇文毓为宇文泰庶长子，在位四年。雅好文学，博学多才，与庾信、王褒等唱和，为北朝帝王中善诗者。",
+    "representativePoetry": [
+      "《和王褒咏摘花》"
+    ]
+  },
+  {
+    "name": "无名氏",
+    "dynasty": "南北朝",
+    "courtesyName": "不详",
+    "birthAndDeath": "不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存诗数百首",
+    "historicalEvaluation": "南北朝乐府民歌的代表，南朝民歌婉转缠绵，北朝民歌刚健质朴，共同构成南北朝诗歌的重要一翼",
+    "lifeStory": "南北朝乐府民歌分为南朝民歌和北朝民歌两大类。南朝民歌以吴声歌、西曲歌为主，内容多写男女情爱，语言清新婉丽，善用双关谐音；北朝民歌题材广泛，多写征战、尚武、爱情，语言质朴，风格刚健。",
+    "representativePoetry": [
+      "《西洲曲》",
+      "《子夜歌》",
+      "《华山畿》",
+      "《敕勒歌》",
+      "《木兰诗》",
+      "《折杨柳枝歌》"
+    ]
+  }
+]

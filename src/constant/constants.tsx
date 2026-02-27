@@ -177,12 +177,20 @@ export const DYNASTIES_MAJOR_EVENTS: any = require('../data/DynastiesAndMajorEve
 // 词牌名列表
 export const CI_PAI_LIST: any = require('../data/CiPaiList.json');
 
-// 西周诗人
-export const CELEBRITY_NAME_ACHIEVE_XI_ZHOU: any = require('../data/poets/CelebrityNameAndAchievementXiZhou.json');
-// 东周诗人
-export const CELEBRITY_NAME_ACHIEVE_DONG_ZHOU: any = require('../data/poets/CelebrityNameAndAchievementDongZhou.json');
+// 先秦诗人
+export const PRE_QIN_POETS: any = require('../data/poets/PreQinPoets.json');
+// 秦朝诗人
+export const QIN_POETS: any = require('../data/poets/QinPoets.json');
+// 两汉诗人
+export const LIANG_HAN_POETS: any = require('../data/poets/LiangHanPoets.json');
+// 魏晋诗人
+export const WEI_JIN_POETS: any = require('../data/poets/WeiJinPoets.json');
+// 南北朝诗人
+export const NORTH_SOUTH_POETS: any = require('../data/poets/NorthSouthPoets.json');
+// 隋朝诗人
+export const SUI_POETS: any = require('../data/poets/SuiPoets.json');
 // 唐朝诗人
-export const CELEBRITY_NAME_ACHIEVE_TANG: any = require('../data/poets/CelebrityNameAndAchievementTang.json');
+export const TANG_POETS: any = require('../data/poets/TangPoets.json');
 // 五代十国诗人
 export const CELEBRITY_NAME_ACHIEVE_WU_DAI: any = require('../data/poets/CelebrityNameAndAchievementWuDai.json');
 

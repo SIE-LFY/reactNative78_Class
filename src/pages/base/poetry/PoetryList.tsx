@@ -105,6 +105,7 @@ class PoetryList extends Component<Props, State>  {
     getDynastyColor = (dynasty: string) => {
         const colorMap: { [key: string]: string } = {
             '先秦': '#8B4513',  // 古典棕色
+            '秦朝': '#8B4513',  // 古典棕色
             '西汉': '#B8860B',    // 暗金色
             '东汉': '#B8860B',    // 暗金色
             '魏晋': '#8B4513',  // 石板灰 2F4F4F

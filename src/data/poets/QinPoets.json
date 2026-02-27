@@ -1,0 +1,117 @@
+[
+  {
+    "name": "李斯",
+    "dynasty": "秦朝",
+    "courtesyName": "通古",
+    "birthAndDeath": "约公元前284年—前208年",
+    "placeOfOrigin": "楚国上蔡（今河南上蔡）",
+    "officialPosition": [
+      "丞相"
+    ],
+    "numberOfArticlesAndPoems": "存刻石文7篇、奏议若干",
+    "historicalEvaluation": "秦代唯一有作品传世的重要文人，其刻石文开后世碑铭文体先河",
+    "lifeStory": "李斯早年从荀子学帝王之术，后入秦为客卿，辅佐秦始皇统一六国。秦统一后任丞相，参与制定郡县制、统一文字等重大政策。始皇巡游天下，所立泰山、之罘、琅琊等碑碣，其文皆为李斯所作。秦二世时，为赵高所谗，被腰斩于咸阳。其散文气势恢宏，结构谨严，是秦代文学的典范。",
+    "representativePoetry": [
+      "《泰山刻石》",
+      "《之罘刻石》",
+      "《琅琊台刻石》",
+      "《峄山刻石》"
+    ]
+  },
+  {
+    "name": "秦始皇",
+    "dynasty": "秦朝",
+    "courtesyName": "无",
+    "birthAndDeath": "公元前259年—前210年",
+    "placeOfOrigin": "赵国邯郸",
+    "officialPosition": [
+      "秦朝开国皇帝"
+    ],
+    "numberOfArticlesAndPoems": "存诗0首（曾命博士作《仙真人诗》，今不传）",
+    "historicalEvaluation": "中国历史上第一个皇帝，秦代文化的推动者",
+    "lifeStory": "秦始皇统一六国后，曾于三十六年（前211年）命博士作《仙真人诗》，欲令乐人歌弦之，以祈长生。惜诗作今已不传，仅《史记》有载。",
+    "representativePoetry": [
+      "《仙真人诗》（命博士作，已佚）"
+    ]
+  },
+  {
+    "name": "吕不韦",
+    "dynasty": "秦朝（秦王政时期）",
+    "courtesyName": "无",
+    "birthAndDeath": "约公元前292年—前235年",
+    "placeOfOrigin": "卫国濮阳（今河南濮阳）",
+    "officialPosition": [
+      "相邦"
+    ],
+    "numberOfArticlesAndPoems": "主持编纂《吕氏春秋》26卷",
+    "historicalEvaluation": "杂家代表人物，《吕氏春秋》保存了大量先秦文献",
+    "lifeStory": "吕不韦原为富商，后扶立秦庄襄王，任相邦。秦王政年幼即位，他继任相邦，号“仲父”，广招门客编纂《吕氏春秋》，囊括诸子百家学说。其书虽非个人诗集，但保存了大量先秦歌谣韵语。",
+    "representativePoetry": [
+      "《吕氏春秋》（含先秦歌谣）"
+    ]
+  },
+  {
+    "name": "虞姬",
+    "dynasty": "秦朝",
+    "courtesyName": "不详",
+    "birthAndDeath": "？—公元前202年",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "项羽姬妾"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首（《和垓下歌》）",
+    "historicalEvaluation": "中国历史上著名的女性人物，其诗被认为是较早的五言诗雏形",
+    "lifeStory": "虞姬为西楚霸王项羽的宠姬。公元前202年，项羽被汉军围于垓下，夜闻四面楚歌，起饮帐中，悲歌慷慨。虞姬和诗一首，后自刎而死。其诗《和垓下歌》最早见于陆贾《楚汉春秋》，《史记》《汉书》未载。",
+    "representativePoetry": [
+      "《和垓下歌》"
+    ]
+  },
+  {
+    "name": "项羽",
+    "dynasty": "秦朝",
+    "courtesyName": "羽",
+    "birthAndDeath": "公元前232年—前202年",
+    "placeOfOrigin": "楚国下相（今江苏宿迁）",
+    "officialPosition": [
+      "西楚霸王"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首（《垓下歌》）",
+    "historicalEvaluation": "秦末著名军事家，其诗慷慨悲壮，为楚汉之际的代表作",
+    "lifeStory": "项羽为楚国名将项燕之孙，秦末起兵反秦，灭秦后自立为西楚霸王。后与刘邦争天下，兵败垓下，突围至乌江，自刎而死。其《垓下歌》作于被困之时，表达英雄末路的悲愤之情。",
+    "representativePoetry": [
+      "《垓下歌》"
+    ]
+  },
+  {
+    "name": "伏生",
+    "dynasty": "秦朝",
+    "courtesyName": "子贱",
+    "birthAndDeath": "约公元前268年—前178年",
+    "placeOfOrigin": "济南（今山东邹平）",
+    "officialPosition": [
+      "秦博士"
+    ],
+    "numberOfArticlesAndPoems": "传《尚书》28篇",
+    "historicalEvaluation": "秦代博士，汉代《尚书》的传授者",
+    "lifeStory": "伏生曾为秦博士，精通《尚书》。秦始皇焚书时，他将《尚书》藏于壁中。秦末战乱，藏书多有散失。汉兴之后，他凭记忆传授《尚书》28篇，使这一重要典籍得以流传后世。",
+    "representativePoetry": [
+      "传《尚书》"
+    ]
+  },
+  {
+    "name": "无名氏",
+    "dynasty": "秦朝",
+    "courtesyName": "不详",
+    "birthAndDeath": "不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首（《三秦民谣》）",
+    "historicalEvaluation": "秦代民间歌谣的代表",
+    "lifeStory": "《三秦民谣》是秦代流传下来的民间歌谣，描述了秦地山川险阻的地理特征：“武功太白，去天三百。孤云两角，去天一握。山水险阻，黄金子午。蛇盘鸟栊，势与天通。”反映了秦代民间文学的面貌。",
+    "representativePoetry": [
+      "《三秦民谣》"
+    ]
+  }
+]
