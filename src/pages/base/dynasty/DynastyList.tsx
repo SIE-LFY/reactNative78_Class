@@ -6,12 +6,10 @@ import {
   View,
   Text,
   StyleSheet,
-  FlatList,
   TouchableOpacity,
-  Dimensions,
-  ImageBackground
+  Dimensions
 } from 'react-native';
-import { Card, Icon, Header } from 'react-native-elements';
+import { Icon, Header } from 'react-native-elements';
 import LinearGradient from 'react-native-linear-gradient';
 
 import {
@@ -26,30 +24,60 @@ interface Props {
 }
 
 interface State {
-  selectedDynasty: any,
-  showDetail: boolean,
-  expandedEmperors: any,
+  expandedDynasties: { [key: string]: boolean },
+  expandedSubDynasties: { [key: string]: boolean },
+  expandedDynastyGroups: { [key: string]: boolean },
+  expandedEmperors: { [key: string]: boolean },
 }
 
 class DynastyList extends Component<Props, State> {
   constructor(props: Props) {
     super(props);
     this.state = {
-      selectedDynasty: null,
-      showDetail: false,
+      expandedDynasties: {},
+      expandedSubDynasties: {},
+      expandedDynastyGroups: {},
       expandedEmperors: {},
     };
   }
 
-  toggleDynastyDetail = (dynastyName:any) => {
-    if (this.state.selectedDynasty === dynastyName && this.state.showDetail) {
-      this.setState({ showDetail: false, selectedDynasty: null });
-    } else {
-      this.setState({ selectedDynasty: dynastyName, showDetail: true });
-    }
+  // 生成唯一ID
+  generateId = (prefix: string, index: number, suffix: string = '') => {
+    return `${prefix}-${index}${suffix}`;
   };
 
-  toggleEmperorExpand = (emperorId:any) => {
+  // 切换主朝代展开/折叠
+  toggleDynasty = (dynastyId: string) => {
+    this.setState(prevState => ({
+      expandedDynasties: {
+        ...prevState.expandedDynasties,
+        [dynastyId]: !prevState.expandedDynasties[dynastyId]
+      }
+    }));
+  };
+
+  // 切换子朝代展开/折叠（如三皇五帝）
+  toggleSubDynasty = (subDynastyId: string) => {
+    this.setState(prevState => ({
+      expandedSubDynasties: {
+        ...prevState.expandedSubDynasties,
+        [subDynastyId]: !prevState.expandedSubDynasties[subDynastyId]
+      }
+    }));
+  };
+
+  // 切换朝代组展开/折叠（如十国）
+  toggleDynastyGroup = (groupId: string) => {
+    this.setState(prevState => ({
+      expandedDynastyGroups: {
+        ...prevState.expandedDynastyGroups,
+        [groupId]: !prevState.expandedDynastyGroups[groupId]
+      }
+    }));
+  };
+
+  // 切换君主展开/折叠
+  toggleEmperor = (emperorId: string) => {
     this.setState(prevState => ({
       expandedEmperors: {
         ...prevState.expandedEmperors,
@@ -58,14 +86,14 @@ class DynastyList extends Component<Props, State> {
     }));
   };
 
-  renderEmperorItem = ({ item, index }:any) => {
-    const emperorId = `${item.name}-${index}`;
+  // 渲染君主详情
+  renderEmperorDetails = (emperor: any, emperorId: string) => {
     const isExpanded = this.state.expandedEmperors[emperorId];
 
     return (
-      <View style={styles.emperorContainer}>
+      <View key={emperorId} style={styles.emperorContainer}>
         <TouchableOpacity
-          onPress={() => this.toggleEmperorExpand(emperorId)}
+          onPress={() => this.toggleEmperor(emperorId)}
           activeOpacity={0.7}
         >
           <LinearGradient
@@ -79,34 +107,35 @@ class DynastyList extends Component<Props, State> {
                 styles.emperorName,
                 isExpanded && styles.emperorNameExpanded
               ]}>
-                {item.name}
+                {emperor.name}
               </Text>
-              {item.personal_name && (
+              {emperor.personal_name && (
                 <Text style={[
                   styles.emperorPersonalName,
                   isExpanded && styles.emperorPersonalNameExpanded
                 ]}>
-                  {' '}({item.personal_name})
+                  {' '}({emperor.personal_name})
                 </Text>
               )}
-              {item.reign && (
+              {emperor.reign && (
                 <Text style={[
                   styles.emperorReign,
                   isExpanded && styles.emperorReignExpanded
                 ]}>
-                  {' '}{item.reign}
+                  {' '}{emperor.reign}
                 </Text>
               )}
-              {item.title && (
+              {emperor.title && (
                 <Text style={[
                   styles.emperorTitle,
                   isExpanded && styles.emperorTitleExpanded
                 ]}>
-                  {' '}[{item.title}]
+                  {' '}[{emperor.title}]
                 </Text>
               )}
             </View>
             <Icon
+              style={{ marginRight: 10 }}
               name={isExpanded ? 'chevron-up' : 'chevron-down'}
               type="feather"
               size={20}
@@ -117,17 +146,19 @@ class DynastyList extends Component<Props, State> {
 
         {isExpanded && (
           <View style={styles.emperorDetails}>
-            {item.era_names && (
+            {/* 年号 */}
+            {emperor.era_names && (
               <View style={styles.detailRow}>
                 <Icon name="calendar" type="feather" size={16} color="#e67e22" />
-                <Text style={styles.detailText}> 年号：{Array.isArray(item.era_names) ? item.era_names.join('、') : item.era_names}</Text>
+                <Text style={styles.detailText}> 年号：{Array.isArray(emperor.era_names) ? emperor.era_names.join('、') : emperor.era_names}</Text>
               </View>
             )}
 
-            {item.achievements && item.achievements.length > 0 && (
+            {/* 成就 */}
+            {emperor.achievements && emperor.achievements.length > 0 && (
               <View>
                 <Text style={styles.sectionSubtitle}>政绩功勋</Text>
-                {item.achievements.map((ach:any, idx:any) => (
+                {emperor.achievements.map((ach: any, idx: number) => (
                   <View key={idx} style={styles.bulletItem}>
                     <Icon name="star" type="feather" size={12} color="#e67e22" />
                     <Text style={styles.bulletText}> {ach}</Text>
@@ -136,10 +167,11 @@ class DynastyList extends Component<Props, State> {
               </View>
             )}
 
-            {item.important_events && item.important_events.length > 0 && (
+            {/* 重要事件 */}
+            {emperor.important_events && emperor.important_events.length > 0 && (
               <View style={styles.eventsSection}>
                 <Text style={styles.sectionSubtitle}>在位大事</Text>
-                {item.important_events.map((event:any, idx:any) => (
+                {emperor.important_events.map((event: any, idx: number) => (
                   <View key={idx} style={styles.eventCard}>
                     <Text style={styles.eventName}>{event.name}</Text>
                     {event.year && (
@@ -158,68 +190,95 @@ class DynastyList extends Component<Props, State> {
     );
   };
 
-  renderComplexDynasty = (dynasty:any) => {
+  // 渲染单个政权（用于十国中的每个国家）
+  renderDynastyItem = (dynasty: any, dynastyIndex: number, parentId: string) => {
+    const dynastyId = this.generateId('dynasty', dynastyIndex, parentId);
+    const isExpanded = this.state.expandedDynasties[dynastyId];   
+
     return (
-      <View key={dynasty.dynasty} style={styles.dynastyWrapper}>
+      <View key={dynastyId} style={styles.dynastyItemContainer}>
         <TouchableOpacity
-          onPress={() => this.toggleDynastyDetail(dynasty.dynasty)}
+          onPress={() => this.toggleDynasty(dynastyId)}
           activeOpacity={0.8}
         >
           <LinearGradient
-            colors={['#595c66', '#a5b8c5']}
+            colors={['#6c7a89', '#95a5a6']}
             start={{ x: 0, y: 0 }}
-            end={{ x: 1, y: 1 }}
-            style={styles.dynastyHeader}
+            end={{ x: 1, y: 0 }}
+            style={styles.dynastyItemHeader}
           >
-            <View style={styles.dynastyTitleContainer}>
-              <Text style={styles.dynastyName}>{dynasty.dynasty}</Text>
-              <Text style={styles.dynastyPeriod}>{dynasty.time_period}</Text>
+            <View style={{ padding: 10, }}>
+              <Text style={styles.dynastyItemName}>{dynasty.dynasty}</Text>
+              <Text style={styles.dynastyItemPeriod}>{dynasty.time_period}</Text>
             </View>
             <Icon
-              name={this.state.selectedDynasty === dynasty.dynasty && this.state.showDetail ? 'chevron-up' : 'chevron-down'}
+              style={{ marginRight: 10 }}
+              name={isExpanded ? 'chevron-up' : 'chevron-down'}
               type="feather"
-              size={24}
-              color="#e67e22"
+              size={20}
+              color="#fff"
             />
           </LinearGradient>
         </TouchableOpacity>
 
-        <View style={styles.dynastyContent}>
-          <View style={styles.characteristicBox}>
-            <Text style={styles.characteristicText}>{dynasty.characteristic}</Text>
-          </View>
-
-          {this.state.selectedDynasty === dynasty.dynasty && this.state.showDetail && (
-            <View style={styles.dynastyDetails}>
-              {dynasty.multiple_periods_dynasty && dynasty.multiple_periods_dynasty.map((subDynasty:any, idx:any) => (
-                <View key={idx} style={styles.subDynastyContainer}>
-                  <View style={styles.subDynastyHeader}>
-                    <Text style={styles.subDynastyName}>{subDynasty.dynasty}</Text>
-                    <Text style={styles.subDynastyPeriod}>{subDynasty.time_period}</Text>
-                  </View>
-                  <Text style={styles.subDynastyChar}>{subDynasty.characteristic}</Text>
-
-                  <View style={styles.emperorsList}>
-                    {subDynasty.emperors?.map((emperor:any, empIdx:any) => (
-                      <View key={`${emperor.name}-${empIdx}`}>
-                        {this.renderEmperorItem({ item: emperor, index: empIdx })}
-                      </View>
-                    ))}
-                  </View>
-                </View>
-              ))}
+        <View style={styles.dynastyItemContent}>
+          {dynasty.founder && (
+            <View style={styles.infoRow}>
+              <Icon name="user" type="feather" size={14} color="#e67e22" />
+              <Text style={styles.infoText}> 建立者：{dynasty.founder}</Text>
             </View>
           )}
+          {dynasty.capital && (
+            <View style={styles.infoRow}>
+              <Icon name="map-pin" type="feather" size={14} color="#e67e22" />
+              <Text style={styles.infoText}> 都城：{Array.isArray(dynasty.capital) ? dynasty.capital.join(' → ') : dynasty.capital}</Text>
+            </View>
+          )}
+          <Text style={styles.characteristicText}>{dynasty.characteristic}</Text>
         </View>
+
+        {isExpanded && (
+          <View style={styles.expandedContent}>
+            {/* 君主列表 */}
+            {dynasty.emperors && dynasty.emperors.length > 0 && (
+              <View style={styles.section}>
+                <Text style={styles.sectionTitle}>历代君主</Text>
+                {dynasty.emperors.map((emperor: any, empIdx: number) => {
+                  const emperorId = this.generateId('emperor', empIdx, dynastyId);
+                  return this.renderEmperorDetails(emperor, emperorId);
+                })}
+              </View>
+            )}
+
+            {/* 重大事件 */}
+            {dynasty.major_events && dynasty.major_events.length > 0 && (
+              <View style={styles.section}>
+                <Text style={styles.sectionTitle}>重大事件</Text>
+                {dynasty.major_events.map((event: any, idx: number) => (
+                  <View key={idx} style={styles.eventSummaryItem}>
+                    <Text style={styles.eventSummaryName}>{event.name}</Text>
+                    <Text style={styles.eventSummaryTime}>时间：{event.year}</Text>
+                    <Text style={styles.eventSummaryDesc}>{event.description}</Text>
+                  </View>
+                ))}
+              </View>
+            )}
+          </View>
+        )}
       </View>
     );
   };
+  
 
-  renderSimpleDynasty = (dynasty:any) => {
+  // 渲染复合朝代（如五代十国）
+  renderComplexDynasty = (dynasty: any, index: number) => {
+    const dynastyId = this.generateId('main', index);
+    const isExpanded = this.state.expandedDynasties[dynastyId];
+
     return (
-      <View key={dynasty.dynasty} style={styles.dynastyWrapper}>
+      <View key={dynastyId} style={styles.dynastyWrapper}>
         <TouchableOpacity
-          onPress={() => this.toggleDynastyDetail(dynasty.dynasty)}
+          onPress={() => this.toggleDynasty(dynastyId)}
           activeOpacity={0.8}
         >
           <LinearGradient
@@ -233,7 +292,8 @@ class DynastyList extends Component<Props, State> {
               <Text style={styles.dynastyPeriod}>{dynasty.time_period}</Text>
             </View>
             <Icon
-              name={this.state.selectedDynasty === dynasty.dynasty && this.state.showDetail ? 'chevron-up' : 'chevron-down'}
+              style={{ marginRight: 16 }}
+              name={isExpanded ? 'chevron-up' : 'chevron-down'}
               type="feather"
               size={24}
               color="#e67e22"
@@ -243,18 +303,117 @@ class DynastyList extends Component<Props, State> {
 
         <View style={styles.dynastyContent}>
           <View style={styles.characteristicBox}>
-            {dynasty.founder && (
-              <Text style={styles.dynastyFounder}>建立者：{dynasty.founder}</Text>
-            )}
             <Text style={styles.characteristicText}>{dynasty.characteristic}</Text>
           </View>
 
-          {this.state.selectedDynasty === dynasty.dynasty && this.state.showDetail && (
+          {isExpanded && (
             <View style={styles.dynastyDetails}>
+              {/* 处理multiple_periods_dynasty（如上古时代） */}
+              {dynasty.multiple_periods_dynasty && dynasty.multiple_periods_dynasty.map((subDynasty: any, subIndex: number) => {
+                const subDynastyId = this.generateId('sub', subIndex, dynastyId);
+                const isSubExpanded = this.state.expandedSubDynasties[subDynastyId];
+
+                return (
+                  <View key={subDynastyId} style={styles.subDynastyContainer}>
+                    <TouchableOpacity
+                      onPress={() => this.toggleSubDynasty(subDynastyId)}
+                      activeOpacity={0.7}
+                    >
+                      <View style={styles.subDynastyHeader}>
+                        <View>
+                          <Text style={styles.subDynastyName}>{subDynasty.dynasty}</Text>
+                          <Text style={styles.subDynastyPeriod}>{subDynasty.time_period}</Text>
+                        </View>
+                        <Icon
+                          name={isSubExpanded ? 'chevron-up' : 'chevron-down'}
+                          type="feather"
+                          size={18}
+                          color="#e67e22"
+                        />
+                      </View>
+                    </TouchableOpacity>
+
+                    <Text style={styles.subDynastyChar}>{subDynasty.characteristic}</Text>
+
+                    {isSubExpanded && subDynasty.emperors && (
+                      <View style={styles.emperorsList}>
+                        {subDynasty.emperors.map((emperor: any, empIdx: number) => {
+                          const emperorId = this.generateId('emperor', empIdx, subDynastyId);
+                          return this.renderEmperorDetails(emperor, emperorId);
+                        })}
+                      </View>
+                    )}
+
+                    {isSubExpanded && subDynasty.dynasties && subDynasty.dynasties.length > 0 && (
+                      <View style={styles.emperorsList}>
+                        {/* 修复：这里需要渲染子朝代（如南朝）内部的dynasties数组（如刘宋、南齐等） */}
+                        {this.renderDynastiesList(subDynasty.dynasties, subDynastyId)}
+                      </View>
+                    )}
+                  </View>
+                );
+              })}
+
+              {/* 处理dynasties数组（如十国） */}
+              {dynasty.dynasties && dynasty.dynasties.length > 0 && (
+                <View style={styles.section}>
+                  <Text style={styles.sectionTitle}>主要政权</Text>
+                  {dynasty.dynasties.map((item: any, itemIndex: number) => {
+                    // 判断是单个政权还是政权组
+                    if (item.dynasties) {
+                      // 是政权组（如十国）
+                      const groupId = this.generateId('group', itemIndex, dynastyId);
+                      const isGroupExpanded = this.state.expandedDynastyGroups[groupId];
+
+                      return (
+                        <View key={groupId} style={styles.groupContainer}>
+                          <TouchableOpacity
+                            onPress={() => this.toggleDynastyGroup(groupId)}
+                            activeOpacity={0.7}
+                          >
+                            <LinearGradient
+                              colors={['#34495e', '#2c3e50']}
+                              start={{ x: 0, y: 0 }}
+                              end={{ x: 1, y: 0 }}
+                              style={styles.groupHeader}
+                            >
+                              <Text style={styles.groupName}>{item.dynasty}</Text>
+                              <Icon
+                                name={isGroupExpanded ? 'chevron-up' : 'chevron-down'}
+                                type="feather"
+                                size={18}
+                                color="#fff"
+                              />
+                            </LinearGradient>
+                          </TouchableOpacity>
+
+                          <View style={styles.groupContent}>
+                            <Text style={styles.groupPeriod}>{item.time_period}</Text>
+                            <Text style={styles.groupChar}>{item.characteristic}</Text>
+                          </View>
+
+                          {isGroupExpanded && item.dynasties && (
+                            <View style={styles.groupItems}>
+                              {item.dynasties.map((subItem: any, subItemIndex: number) => {
+                                return this.renderDynastyItem(subItem, subItemIndex, groupId);
+                              })}
+                            </View>
+                          )}
+                        </View>
+                      );
+                    } else {
+                      // 是单个政权
+                      return this.renderDynastyItem(item, itemIndex, dynastyId);
+                    }
+                  })}
+                </View>
+              )}
+
+              {/* 重大历史事件 */}
               {dynasty.major_historical_events && dynasty.major_historical_events.length > 0 && (
                 <View style={styles.eventsSummaryBox}>
                   <Text style={styles.sectionTitle}>重大历史事件</Text>
-                  {dynasty.major_historical_events.map((event:any, idx:any) => (
+                  {dynasty.major_historical_events.map((event: any, idx: number) => (
                     <View key={idx} style={styles.eventSummaryItem}>
                       <View style={styles.eventSummaryHeader}>
                         <Text style={styles.eventSummaryName}>{event.name}</Text>
@@ -273,21 +432,11 @@ class DynastyList extends Component<Props, State> {
                 </View>
               )}
 
-              {dynasty.emperors && dynasty.emperors.length > 0 && (
-                <View style={styles.emperorsListBox}>
-                  <Text style={styles.sectionTitle}>历代君主</Text>
-                  {dynasty.emperors.map((emperor:any, idx:any) => (
-                    <View key={`${emperor.name}-${idx}`}>
-                      {this.renderEmperorItem({ item: emperor, index: idx })}
-                    </View>
-                  ))}
-                </View>
-              )}
-
+              {/* 文化成就 */}
               {dynasty.cultural_achievements && dynasty.cultural_achievements.length > 0 && (
                 <View style={styles.culturalBox}>
                   <Text style={styles.sectionTitle}>文化成就</Text>
-                  {dynasty.cultural_achievements.map((item:any, idx:any) => (
+                  {dynasty.cultural_achievements.map((item: any, idx: number) => (
                     <View key={idx} style={styles.culturalItem}>
                       <Text style={styles.culturalField}>{item.field}：</Text>
                       <Text style={styles.culturalAchievement}>{item.achievement}</Text>
@@ -302,10 +451,183 @@ class DynastyList extends Component<Props, State> {
     );
   };
 
+  // 新增方法：专门渲染dynasties列表
+  renderDynastiesList = (dynasties: any[], parentId: string) => {
+    return dynasties.map((item: any, itemIndex: number) => {
+      // 判断是单个政权还是政权组
+      if (item.dynasties) {
+        // 是政权组（如十国）
+        const groupId = this.generateId('group', itemIndex, parentId);
+        const isGroupExpanded = this.state.expandedDynastyGroups[groupId];
+
+        return (
+          <View key={groupId} style={styles.groupContainer}>
+            <TouchableOpacity
+              onPress={() => this.toggleDynastyGroup(groupId)}
+              activeOpacity={0.7}
+            >
+              <LinearGradient
+                colors={['#34495e', '#2c3e50']}
+                start={{ x: 0, y: 0 }}
+                end={{ x: 1, y: 0 }}
+                style={styles.groupHeader}
+              >
+                <View>
+                  <Text style={styles.groupName}>{item.dynasty}</Text>
+                </View>
+                
+                <Icon
+                  name={isGroupExpanded ? 'chevron-up' : 'chevron-down'}
+                  type="feather"
+                  size={18}
+                  color="#fff"
+                />
+              </LinearGradient>
+            </TouchableOpacity>
+
+            <View style={styles.groupContent}>
+              <Text style={styles.groupPeriod}>{item.time_period}</Text>
+              <Text style={styles.groupChar}>{item.characteristic}</Text>
+            </View>
+
+            {isGroupExpanded && item.dynasties && (
+              <View style={styles.groupItems}>
+                {item.dynasties.map((subItem: any, subItemIndex: number) => {
+                  return this.renderDynastyItem(subItem, subItemIndex, groupId);
+                })}
+              </View>
+            )}
+          </View>
+        );
+      } else {
+        // 是单个政权
+        return this.renderDynastyItem(item, itemIndex, parentId);
+      }
+    });
+  };
+
+  // 渲染简单朝代
+  renderSimpleDynasty = (dynasty: any, index: number) => {
+    const dynastyId = this.generateId('main', index);
+    const isExpanded = this.state.expandedDynasties[dynastyId];
+
+    return (
+      <View key={dynastyId} style={styles.dynastyWrapper}>
+        <TouchableOpacity
+          onPress={() => this.toggleDynasty(dynastyId)}
+          activeOpacity={0.8}
+        >
+          <LinearGradient
+            colors={['#595c66', '#a5b8c5']}
+            start={{ x: 0, y: 0 }}
+            end={{ x: 1, y: 1 }}
+            style={styles.dynastyHeader}
+          >
+            <View style={styles.dynastyTitleContainer}>
+              <Text style={styles.dynastyName}>{dynasty.dynasty}</Text>
+              <Text style={styles.dynastyPeriod}>{dynasty.time_period}</Text>
+            </View>
+            <Icon
+              style={{ marginRight: 16 }}
+              name={isExpanded ? 'chevron-up' : 'chevron-down'}
+              type="feather"
+              size={24}
+              color="#e67e22"
+            />
+          </LinearGradient>
+        </TouchableOpacity>
+
+        <View style={styles.dynastyContent}>
+          <View style={styles.characteristicBox}>
+            {dynasty.founder && (
+              <View style={styles.infoRow}>
+                <Icon name="user" type="feather" size={14} color="#e67e22" />
+                <Text style={styles.infoText}> 建立者：{dynasty.founder}</Text>
+              </View>
+            )}
+            {dynasty.capital && (
+              <View style={styles.infoRow}>
+                <Icon name="map-pin" type="feather" size={14} color="#e67e22" />
+                <Text style={styles.infoText}> 都城：{Array.isArray(dynasty.capital) ? dynasty.capital.join(' → ') : dynasty.capital}</Text>
+              </View>
+            )}
+            <Text style={styles.characteristicText}>{dynasty.characteristic}</Text>
+          </View>
+
+          {isExpanded && (
+            <View style={styles.dynastyDetails}>
+              {/* 重大历史事件 */}
+              {dynasty.major_historical_events && dynasty.major_historical_events.length > 0 && (
+                <View style={styles.eventsSummaryBox}>
+                  <Text style={styles.sectionTitle}>重大历史事件</Text>
+                  {dynasty.major_historical_events.map((event: any, idx: number) => (
+                    <View key={idx} style={styles.eventSummaryItem}>
+                      <View style={styles.eventSummaryHeader}>
+                        <Text style={styles.eventSummaryName}>{event.name}</Text>
+                        {(event.time || event.year) && (
+                          <Text style={styles.eventSummaryTime}>
+                            {event.time || event.year}
+                          </Text>
+                        )}
+                      </View>
+                      <Text style={styles.eventSummaryDesc}>{event.description}</Text>
+                      {idx < dynasty.major_historical_events.length - 1 && (
+                        <View style={styles.smallDivider} />
+                      )}
+                    </View>
+                  ))}
+                </View>
+              )}
+
+              {/* 君主列表 */}
+              {dynasty.emperors && dynasty.emperors.length > 0 && (
+                <View style={styles.emperorsListBox}>
+                  <Text style={styles.sectionTitle}>历代君主</Text>
+                  {dynasty.emperors.map((emperor: any, idx: number) => {
+                    const emperorId = this.generateId('emperor', idx, dynastyId);
+                    return this.renderEmperorDetails(emperor, emperorId);
+                  })}
+                </View>
+              )}
+
+              {/* 文化成就 */}
+              {dynasty.cultural_achievements && dynasty.cultural_achievements.length > 0 && (
+                <View style={styles.culturalBox}>
+                  <Text style={styles.sectionTitle}>文化成就</Text>
+                  {dynasty.cultural_achievements.map((item: any, idx: number) => (
+                    <View key={idx} style={styles.culturalItem}>
+                      <Text style={styles.culturalField}>{item.field}：</Text>
+                      <Text style={styles.culturalAchievement}>{item.achievement}</Text>
+                    </View>
+                  ))}
+                </View>
+              )}
+
+              {/* 考古证据 */}
+              {dynasty.archaeological_evidence && dynasty.archaeological_evidence.length > 0 && (
+                <View style={styles.archaeologyBox}>
+                  <Text style={styles.sectionTitle}>考古发现</Text>
+                  {dynasty.archaeological_evidence.map((item: any, idx: number) => (
+                    <View key={idx} style={styles.archaeologyItem}>
+                      <Text style={styles.archaeologyName}>{item.name}</Text>
+                      <Text style={styles.archaeologyMeta}>时间：{item.time}</Text>
+                      <Text style={styles.archaeologyMeta}>地点：{item.location}</Text>
+                      <Text style={styles.archaeologyDesc}>{item.significance}</Text>
+                    </View>
+                  ))}
+                </View>
+              )}
+            </View>
+          )}
+        </View>
+      </View>
+    );
+  };
+
   render() {
     return (
       <View style={styles.container}>
-        <SafeAreaView style={styles.safeArea}>
+        <View style={styles.safeArea}>
           <Header
             placement="left"
             leftComponent={{
@@ -314,7 +636,7 @@ class DynastyList extends Component<Props, State> {
               onPress: () => this.props.navigation?.goBack()
             }}
             centerComponent={{
-              text: '中国历史朝代歌',
+              text: '中国历史年表',
               style: { color: '#fff', fontSize: 18, fontWeight: 'bold' }
             }}
             backgroundColor="#8B4513"
@@ -324,11 +646,12 @@ class DynastyList extends Component<Props, State> {
             showsVerticalScrollIndicator={false}
             contentContainerStyle={styles.scrollContent}
           >
-            {DYNASTIES_MAJOR_EVENTS.map((dynasty:any, index:any) => {
-              if (dynasty.multiple_periods_dynasty) {
-                return this.renderComplexDynasty(dynasty);
+            {DYNASTIES_MAJOR_EVENTS.map((dynasty: any, index: number) => {
+              // 判断是否为复合朝代
+              if (dynasty.multiple_periods_dynasty || dynasty.dynasties) {
+                return this.renderComplexDynasty(dynasty, index);
               } else {
-                return this.renderSimpleDynasty(dynasty);
+                return this.renderSimpleDynasty(dynasty, index);
               }
             })}
 
@@ -339,7 +662,7 @@ class DynastyList extends Component<Props, State> {
               <View style={styles.footerLine} />
             </View>
           </ScrollView>
-        </SafeAreaView>
+        </View>
       </View>
     );
   }
@@ -356,36 +679,6 @@ const styles = StyleSheet.create({
   },
   scrollContent: {
     paddingBottom: 30,
-  },
-  header: {
-    paddingVertical: 20,
-    paddingHorizontal: 15,
-    borderBottomWidth: 1,
-    borderBottomColor: '#e67e22',
-    elevation: 4,
-    shadowColor: '#000',
-    shadowOffset: { width: 0, height: 2 },
-    shadowOpacity: 0.1,
-    shadowRadius: 3,
-  },
-  headerContent: {
-    flexDirection: 'row',
-    justifyContent: 'center',
-    alignItems: 'center',
-    gap: 12,
-  },
-  headerTitle: {
-    fontSize: 22,
-    fontWeight: '600',
-    color: '#ecf0f1',
-    letterSpacing: 1,
-  },
-  headerSubtitle: {
-    fontSize: 13,
-    color: '#bdc3c7',
-    textAlign: 'center',
-    marginTop: 6,
-    letterSpacing: 1.5,
   },
   dynastyWrapper: {
     marginHorizontal: 12,
@@ -405,10 +698,10 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    padding: 16,
   },
   dynastyTitleContainer: {
     flex: 1,
+    padding: 16,
   },
   dynastyName: {
     fontSize: 20,
@@ -438,15 +731,34 @@ const styles = StyleSheet.create({
     color: '#2c3e50',
     lineHeight: 20,
   },
-  dynastyFounder: {
-    fontSize: 14,
-    color: '#e67e22',
-    fontWeight: '500',
+  infoRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
     marginBottom: 6,
+  },
+  infoText: {
+    fontSize: 14,
+    color: '#2c3e50',
+    marginLeft: 4,
   },
   dynastyDetails: {
     marginTop: 12,
   },
+  section: {
+    marginBottom: 16,
+  },
+  sectionTitle: {
+    fontSize: 18,
+    fontWeight: '600',
+    color: '#2c3e50',
+    marginBottom: 10,
+    textAlign: 'center',
+    borderBottomWidth: 2,
+    borderBottomColor: '#e67e22',
+    paddingBottom: 4,
+  },
+
+  // 子朝代样式
   subDynastyContainer: {
     backgroundColor: '#f8f9fa',
     borderRadius: 8,
@@ -482,6 +794,79 @@ const styles = StyleSheet.create({
   emperorsList: {
     marginTop: 8,
   },
+
+  // 政权组样式
+  groupContainer: {
+    backgroundColor: '#f0f7ff',
+    borderRadius: 8,
+    marginBottom: 8,
+    borderWidth: 1,
+    borderColor: '#d4e6f1',
+    overflow: 'hidden',
+    padding: 8,
+  },
+  groupHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+  },
+  groupName: {
+    fontSize: 16,
+    fontWeight: '600',
+    color: '#fff',
+  },
+  groupContent: {
+    padding: 10,
+    backgroundColor: '#f8f9fa',
+  },
+  groupPeriod: {
+    fontSize: 13,
+    color: '#7f8c8d',
+    marginBottom: 2,
+  },
+  groupChar: {
+    fontSize: 13,
+    color: '#34495e',
+  },
+  groupItems: {
+    padding: 8,
+  },
+
+  // 政权项目样式
+  dynastyItemContainer: {
+    backgroundColor: '#fff',
+    borderRadius: 6,
+    marginBottom: 8,
+    borderWidth: 1,
+    borderColor: '#e9ecef',
+    overflow: 'hidden',
+  },
+  dynastyItemHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+  },
+  dynastyItemName: {
+    fontSize: 16,
+    fontWeight: '600',
+    color: '#fff',
+  },
+  dynastyItemPeriod: {
+    fontSize: 12,
+    color: '#f0f0f0',
+  },
+  dynastyItemContent: {
+    padding: 10,
+    backgroundColor: '#f8f9fa',
+  },
+  expandedContent: {
+    padding: 10,
+    backgroundColor: '#fff',
+    borderTopWidth: 1,
+    borderTopColor: '#e9ecef',
+  },
+
+  // 君主样式
   emperorContainer: {
     marginBottom: 8,
     borderRadius: 6,
@@ -493,13 +878,13 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    padding: 10,
   },
   emperorTitleContainer: {
     flex: 1,
     flexDirection: 'row',
     flexWrap: 'wrap',
     alignItems: 'center',
+    padding: 10,
   },
   emperorName: {
     fontSize: 16,
@@ -616,16 +1001,6 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: '#e9ecef',
   },
-  sectionTitle: {
-    fontSize: 18,
-    fontWeight: '600',
-    color: '#2c3e50',
-    marginBottom: 10,
-    textAlign: 'center',
-    borderBottomWidth: 2,
-    borderBottomColor: '#e67e22',
-    paddingBottom: 4,
-  },
   eventSummaryItem: {
     marginBottom: 10,
   },
@@ -667,6 +1042,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#f8f9fa',
     borderRadius: 8,
     padding: 12,
+    marginBottom: 12,
     borderWidth: 1,
     borderColor: '#e9ecef',
   },
@@ -689,6 +1065,36 @@ const styles = StyleSheet.create({
     fontSize: 14,
     color: '#34495e',
     flex: 1,
+  },
+  archaeologyBox: {
+    backgroundColor: '#f8f9fa',
+    borderRadius: 8,
+    padding: 12,
+    borderWidth: 1,
+    borderColor: '#e9ecef',
+  },
+  archaeologyItem: {
+    backgroundColor: '#ffffff',
+    padding: 8,
+    borderRadius: 4,
+    marginBottom: 6,
+    borderWidth: 1,
+    borderColor: '#e9ecef',
+  },
+  archaeologyName: {
+    fontSize: 15,
+    fontWeight: '600',
+    color: '#2c3e50',
+  },
+  archaeologyMeta: {
+    fontSize: 12,
+    color: '#7f8c8d',
+    marginTop: 2,
+  },
+  archaeologyDesc: {
+    fontSize: 13,
+    color: '#34495e',
+    marginTop: 4,
   },
   footer: {
     flexDirection: 'row',
