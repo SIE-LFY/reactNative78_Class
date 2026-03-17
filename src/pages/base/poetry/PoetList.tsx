@@ -25,6 +25,10 @@ import {
   SUI_POETS,
   TANG_POETS,
   WU_DAI_POETS,
+  SONG_POETS,
+  YUAN_POETS,
+  MING_POETS,
+  QING_POETS,
 } from '../../../constant/constants';
 
 interface Props {
@@ -104,6 +108,26 @@ class PoetList extends Component<Props, State> {
         title: "五代",
         count: WU_DAI_POETS.length,
         data: WU_DAI_POETS,
+      },
+      {
+        title: "宋朝",
+        count: SONG_POETS.length,
+        data: SONG_POETS,
+      },
+      {
+        title: "元朝",
+        count: YUAN_POETS.length,
+        data: YUAN_POETS,
+      },
+      {
+        title: "明朝",
+        count: MING_POETS.length,
+        data: MING_POETS,
+      },
+      {
+        title: "清朝",
+        count: QING_POETS.length,
+        data: QING_POETS,
       }
     ];
     if (this.state.selectedDynasty) {
@@ -172,13 +196,37 @@ class PoetList extends Component<Props, State> {
           }
         ]
       } else if (this.state.selectedDynasty == '宋朝') {
-
+        allPoets = [
+          {
+            title: "宋朝",
+            count: SONG_POETS.length,
+            data: SONG_POETS,
+          }
+        ]
       } else if (this.state.selectedDynasty == '元朝') {
-
+        allPoets = [
+          {
+            title: "元朝",
+            count: YUAN_POETS.length,
+            data: YUAN_POETS,
+          }
+        ]
       } else if (this.state.selectedDynasty == '明朝') {
-
+        allPoets = [
+          {
+            title: "明朝",
+            count: MING_POETS.length,
+            data: MING_POETS,
+          }
+        ]
       } else if (this.state.selectedDynasty == '清朝') {
-
+        allPoets = [
+          {
+            title: "清朝",
+            count: QING_POETS.length,
+            data: QING_POETS,
+          }
+        ]
       }
     }
 

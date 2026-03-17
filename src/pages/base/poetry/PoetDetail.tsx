@@ -1,203 +1,354 @@
 import React, { Component } from 'react';
 import {
-    View,
-    ScrollView,
-    StyleSheet,
-    Dimensions
+  View,
+  ScrollView,
+  StyleSheet,
+  Dimensions,
+  TouchableOpacity,
+  StatusBar,
+  SafeAreaView
 } from 'react-native';
 import {
-    Text,
-    Card,
-    Divider,
-    Icon,
-    Avatar,
-    Header,
+  Header,
+  Text,
+  Icon,
+  Avatar,
 } from 'react-native-elements';
+import LinearGradient from 'react-native-linear-gradient';
+
+const { width } = Dimensions.get('window');
 
 interface Props {
-    theme: any,
-    navigation: any,
-    route: any,
+  navigation: any;
+  route: any;
 }
 
 interface State {
-    poetData: any,
+  poetData: any;
 }
 
 class PoetDetail extends Component<Props, State> {
-    constructor(props: Props) {
-        super(props);
+  constructor(props: Props) {
+    super(props);
+    this.state = {
+      poetData: props.route?.params?.poetData || {}
+    };
+  }
 
-        this.state = {
-            poetData: this.props.route && this.props.route.params && this.props.route.params.poetData ? this.props.route.params.poetData : {},
-        };
-    }
+  // 渲染简历头部 - 按要求调整
+  renderResumeHeader = () => {
+    const { poetData } = this.state;
 
-
-    render() {
-        return (
-            <View style={styles.container}>
-                <Header
-                    placement="left"
-                    leftComponent={{
-                        icon: 'arrow-back',
-                        color: '#fff',
-                        onPress: () => this.props.navigation?.goBack()
-                    }}
-                    centerComponent={{
-                        text: "作者详情",
-                        style: { color: '#fff', fontSize: 18, fontWeight: 'bold' }
-                    }}
-                    backgroundColor="#8B4513"
-                />
-                <ScrollView style={styles.container} showsVerticalScrollIndicator={false}>
-                    <Card containerStyle={styles.detailCard}>
-                        <View style={styles.header}>
-                            <Avatar
-                                title={this.state.poetData.name.charAt(0)}
-                                size="large"
-                                rounded
-                                containerStyle={styles.detailAvatar}
-                            />
-                            <View style={styles.headerText}>
-                                <Text style={styles.detailName}>{this.state.poetData.name}</Text>
-                                <Text style={styles.detailDynasty}>{this.state.poetData.dynasty}</Text>
-                            </View>
-                        </View>
-
-                        <Card.Divider style={styles.divider} />
-
-                        <View style={styles.infoSection}>
-                            <Text style={styles.sectionTitle}>基本信息</Text>
-                            <View style={styles.infoRow}>
-                                <Text style={styles.infoLabel}>字/号：</Text>
-                                <Text style={styles.infoValue}>{this.state.poetData.courtesyName}</Text>
-                            </View>
-                            <View style={styles.infoRow}>
-                                <Text style={styles.infoLabel}>生卒：</Text>
-                                <Text style={styles.infoValue}>{this.state.poetData.birthAndDeath}</Text>
-                            </View>
-                            <View style={styles.infoRow}>
-                                <Text style={styles.infoLabel}>籍贯：</Text>
-                                <Text style={styles.infoValue}>{this.state.poetData.placeOfOrigin}</Text>
-                            </View>
-                            <View style={styles.infoRow}>
-                                <Text style={styles.infoLabel}>官职：</Text>
-                                <Text style={styles.infoValue}>
-                                    {this.state.poetData.officialPosition.join('、')}
-                                </Text>
-                            </View>
-                        </View>
-
-                        <Card.Divider style={styles.divider} />
-
-                        <View style={styles.infoSection}>
-                            <Text style={styles.sectionTitle}>生平评价</Text>
-                            <Text style={styles.historicalEvaluation}>
-                                {this.state.poetData.historicalEvaluation}
-                            </Text>
-                            <Text style={styles.lifeStory}>
-                                {this.state.poetData.lifeStory}
-                            </Text>
-                        </View>
-
-                        <Card.Divider style={styles.divider} />
-
-                        <View style={styles.infoSection}>
-                            <Text style={styles.sectionTitle}>代表作品</Text>
-                            {this.state.poetData.representativePoetry.map((poem: any, index: number) => (
-                                <Text key={index} style={styles.poemItem}>
-                                    • {poem}
-                                </Text>
-                            ))}
-                        </View>
-                    </Card>
-                </ScrollView>
+    return (
+      <View style={styles.headerWrapper}>
+        <View style={styles.resumeHeader}>
+          <View style={styles.headerContent}>
+            <Avatar
+              title={poetData.name?.charAt(0) || '诗'}
+              size={100}
+              rounded
+              containerStyle={styles.resumeAvatar}
+              titleStyle={styles.resumeAvatarText}
+            />
+            <Text style={styles.resumeName}>{poetData.name}</Text>
+            <View style={styles.dynastyBadge}>
+              <Text style={styles.dynastyText}>{poetData.dynasty}</Text>
             </View>
-        );
-    }
+          </View>
+        </View>
+      </View>
+    );
+  };
+
+  // 渲染简历章节
+  renderResumeSection = (title: string, icon: string, children: React.ReactNode) => {
+    return (
+      <View style={styles.resumeSection}>
+        <View style={styles.sectionHeader}>
+          <Icon name={icon} type="ionicon" size={20} color="#667eea" />
+          <Text style={styles.sectionTitle}>{title}</Text>
+        </View>
+        <View style={styles.sectionContent}>
+          {children}
+        </View>
+      </View>
+    );
+  };
+
+  // 渲染简历条目
+  renderResumeItem = (label: string, value: string) => {
+    if (!value) return null;
+
+    return (
+      <View style={styles.resumeItem}>
+        <Text style={styles.itemLabel}>{label}</Text>
+        <Text style={styles.itemValue}>{value}</Text>
+      </View>
+    );
+  };
+
+  // 渲染官职标签
+  renderOfficialTags = (positions: string[]) => {
+    if (!positions?.length) return null;
+
+    return (
+      <View style={styles.tagContainer}>
+        {positions.map((position, index) => (
+          <View key={index} style={styles.tag}>
+            <Text style={styles.tagText}>{position}</Text>
+          </View>
+        ))}
+      </View>
+    );
+  };
+
+  render() {
+    const { poetData } = this.state;
+
+    return (
+      <View style={styles.container}>
+        {/* 导航栏 */}
+        <Header
+          placement="left"
+          leftComponent={{
+            icon: 'arrow-back',
+            color: '#fff',
+            onPress: () => this.props.navigation?.goBack()
+          }}
+          centerComponent={{
+            text: "诗人详情",
+            style: { color: '#fff', fontSize: 18, fontWeight: 'bold' }
+          }}
+          backgroundColor="#8B4513"
+        />
+        <ScrollView
+          showsVerticalScrollIndicator={false}
+          contentContainerStyle={styles.scrollContent}
+        >
+          {/* 简历头部 */}
+          {this.renderResumeHeader()}
+
+          {/* 简历主体 */}
+          <View style={styles.resumeBody}>
+            {/* 个人简介 */}
+            {this.renderResumeSection('个人简介', 'document-text-outline',
+              <Text style={styles.bioText}>
+                {poetData.lifeStory || `${poetData.name}，${poetData.dynasty}诗人${poetData.courtesyName ? '，字' + poetData.courtesyName : ''
+                  }，${poetData.placeOfOrigin || '籍贯不详'}人。`}
+              </Text>
+            )}
+
+            {/* 基本信息 */}
+            {this.renderResumeSection('基本信息', 'information-circle-outline',
+              <View>
+                {this.renderResumeItem('字/号', poetData.courtesyName)}
+                {this.renderResumeItem('生卒', poetData.birthAndDeath)}
+                {this.renderResumeItem('籍贯', poetData.placeOfOrigin)}
+              </View>
+            )}
+
+            {/* 仕途经历 */}
+            {poetData.officialPosition?.length > 0 && this.renderResumeSection('仕途经历', 'briefcase-outline',
+              this.renderOfficialTags(poetData.officialPosition)
+            )}
+
+            {/* 代表作品 */}
+            {poetData.representativePoetry?.length > 0 && this.renderResumeSection('代表作品', 'book-outline',
+              <View>
+                {poetData.representativePoetry.map((poem: string, index: number) => (
+                  <TouchableOpacity key={index} style={styles.poemItem}>
+                    <Text style={styles.poemName}>{poem}</Text>
+                    <Icon name="chevron-forward" size={16} color="#ccc" />
+                  </TouchableOpacity>
+                ))}
+              </View>
+            )}
+
+            {/* 历史评价 */}
+            {poetData.historicalEvaluation && this.renderResumeSection('历史评价', 'chatbubble-outline',
+              <View style={styles.evaluationCard}>
+                <Text style={styles.evaluationText}>
+                  {poetData.historicalEvaluation}
+                </Text>
+              </View>
+            )}
+          </View>
+        </ScrollView>
+      </View>
+    );
+  }
 }
 
 const styles = StyleSheet.create({
-    container: {
-        flex: 1,
-        backgroundColor: '#f5f5f5',
-    },
-    infoSection: {
-        marginBottom: 10,
-    },
-    infoRow: {
-        flexDirection: 'row',
-        marginBottom: 8,
-    },
-    infoLabel: {
-        fontSize: 14,
-        fontWeight: 'bold',
-        color: '#333',
-        width: 80,
-    },
-    infoValue: {
-        fontSize: 14,
-        color: '#666',
-        flex: 1,
-    },
-    historicalEvaluation: {
-        fontSize: 16,
-        fontWeight: 'bold',
-        color: '#007AFF',
-        marginBottom: 8,
-    },
-    lifeStory: {
-        fontSize: 14,
-        color: '#666',
-        lineHeight: 20,
-    },
-    poemItem: {
-        fontSize: 14,
-        color: '#333',
-        marginBottom: 5,
-        lineHeight: 20,
-    },
-    divider: {
-        marginVertical: 15,
-    },
-    detailContainer: {
-        flex: 1,
-        backgroundColor: '#f5f5f5',
-    },
-    detailCard: {
-        borderRadius: 15,
-        padding: 20,
-        margin: 10,
-    },
-    header: {
-        flexDirection: 'row',
-        alignItems: 'center',
-        marginBottom: 10,
-    },
-    detailAvatar: {
-        backgroundColor: '#007AFF',
-        marginRight: 15,
-    },
-    headerText: {
-        flex: 1,
-    },
-    detailName: {
-        fontSize: 24,
-        fontWeight: 'bold',
-        color: '#333',
-    },
-    detailDynasty: {
-        fontSize: 16,
-        color: '#666',
-        marginTop: 5,
-    },
-    sectionTitle: {
-        fontSize: 18,
-        fontWeight: 'bold',
-        color: '#333',
-    },
-    
+  container: {
+    flex: 1,
+    backgroundColor: '#f5f7fa',
+  },
+  navBar: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingHorizontal: 16,
+    paddingVertical: 12,
+    backgroundColor: '#667eea',
+  },
+  navButton: {
+    width: 40,
+    height: 40,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  navTitle: {
+    fontSize: 18,
+    fontWeight: '600',
+    color: '#fff',
+  },
+  scrollContent: {
+    paddingBottom: 30,
+  },
+  headerWrapper: {
+    marginBottom: 8,
+  },
+  resumeHeader: {
+    paddingVertical: 16,
+    borderBottomLeftRadius: 32,
+    borderBottomRightRadius: 32,
+    position: 'relative',
+    overflow: 'hidden',
+    backgroundColor: '#8B4513',
+  },
+  headerContent: {
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  resumeAvatar: {
+    backgroundColor: 'rgba(255,255,255,0.2)',
+    borderWidth: 3,
+    borderColor: '#fff',
+    marginBottom: 12,
+  },
+  resumeAvatarText: {
+    fontSize: 42,
+    fontWeight: 'bold',
+    color: '#fff',
+  },
+  resumeName: {
+    fontSize: 28,
+    fontWeight: 'bold',
+    color: '#fff',
+    marginBottom: 8,
+    textAlign: 'center',
+  },
+  dynastyBadge: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: 'rgba(255,255,255,0.2)',
+    paddingHorizontal: 16,
+    paddingVertical: 6,
+    borderRadius: 20,
+  },
+  dynastyText: {
+    fontSize: 14,
+    color: '#fff',
+    marginLeft: 6,
+    fontWeight: '500',
+  },
+  resumeBody: {
+    paddingHorizontal: 16,
+    paddingTop: 8,
+  },
+  resumeSection: {
+    backgroundColor: '#fff',
+    borderRadius: 12,
+    marginBottom: 12,
+    padding: 16,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 1 },
+    shadowOpacity: 0.05,
+    shadowRadius: 4,
+    elevation: 2,
+  },
+  sectionHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginBottom: 12,
+    paddingBottom: 8,
+    borderBottomWidth: 1,
+    borderBottomColor: '#f0f0f0',
+  },
+  sectionTitle: {
+    fontSize: 16,
+    fontWeight: '600',
+    color: '#667eea',
+    marginLeft: 8,
+  },
+  sectionContent: {
+    paddingHorizontal: 4,
+  },
+  resumeItem: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    paddingVertical: 8,
+    borderBottomWidth: 1,
+    borderBottomColor: '#f5f5f5',
+  },
+  itemLabel: {
+    fontSize: 14,
+    color: '#666',
+    width: 70,
+  },
+  itemValue: {
+    flex: 1,
+    fontSize: 14,
+    color: '#333',
+    textAlign: 'right',
+  },
+  bioText: {
+    fontSize: 14,
+    color: '#444',
+    lineHeight: 22,
+  },
+  tagContainer: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: 8,
+  },
+  tag: {
+    backgroundColor: '#f0f7ff',
+    paddingHorizontal: 14,
+    paddingVertical: 6,
+    borderRadius: 16,
+    borderWidth: 1,
+    borderColor: '#d4e4f7',
+  },
+  tagText: {
+    fontSize: 13,
+    color: '#667eea',
+  },
+  poemItem: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingVertical: 10,
+    borderBottomWidth: 1,
+    borderBottomColor: '#f5f5f5',
+  },
+  poemName: {
+    fontSize: 15,
+    color: '#333',
+  },
+  evaluationCard: {
+    backgroundColor: '#f8f9fa',
+    padding: 14,
+    borderRadius: 8,
+  },
+  evaluationText: {
+    fontSize: 14,
+    color: '#555',
+    lineHeight: 22,
+    fontStyle: 'italic',
+  },
 });
 
 export default PoetDetail;
