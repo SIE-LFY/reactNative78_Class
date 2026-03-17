@@ -24,7 +24,7 @@ import {
   NORTH_SOUTH_POETS,
   SUI_POETS,
   TANG_POETS,
-  CELEBRITY_NAME_ACHIEVE_WU_DAI,
+  WU_DAI_POETS,
 } from '../../../constant/constants';
 
 interface Props {
@@ -102,8 +102,8 @@ class PoetList extends Component<Props, State> {
       },
       {
         title: "五代",
-        count: CELEBRITY_NAME_ACHIEVE_WU_DAI.length,
-        data: CELEBRITY_NAME_ACHIEVE_WU_DAI,
+        count: WU_DAI_POETS.length,
+        data: WU_DAI_POETS,
       }
     ];
     if (this.state.selectedDynasty) {
@@ -167,8 +167,8 @@ class PoetList extends Component<Props, State> {
         allPoets = [
           {
             title: "五代",
-            count: CELEBRITY_NAME_ACHIEVE_WU_DAI.length,
-            data: CELEBRITY_NAME_ACHIEVE_WU_DAI,
+            count: WU_DAI_POETS.length,
+            data: WU_DAI_POETS,
           }
         ]
       } else if (this.state.selectedDynasty == '宋朝') {

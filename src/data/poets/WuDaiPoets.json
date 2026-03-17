@@ -1,0 +1,946 @@
+[
+  {
+    "name": "罗隐",
+    "dynasty": "五代吴越",
+    "courtesyName": "昭谏",
+    "birthAndDeath": "公元833年—909年",
+    "placeOfOrigin": "杭州新城（今浙江杭州富阳）",
+    "officialPosition": [
+      "钱塘令",
+      "著作郎"
+    ],
+    "numberOfArticlesAndPoems": "存诗约500首",
+    "historicalEvaluation": "五代十国时期成就最高的诗人，有“五代第一诗人”之称，其诗笔锋犀利，讽刺深刻",
+    "lifeStory": "罗隐本名横，因十举进士不第，改名隐。后投奔吴越王钱镠，历任钱塘令、著作郎等职。其诗善于讽刺，揭露社会黑暗，许多名句如“今朝有酒今朝醉”、“采得百花成蜜后，为谁辛苦为谁甜”等至今传诵。",
+    "representativePoetry": [
+      "《蜂》",
+      "《自遣》",
+      "《雪》",
+      "《西施》"
+    ]
+  },
+  {
+    "name": "韦庄",
+    "dynasty": "五代前蜀",
+    "courtesyName": "端己",
+    "birthAndDeath": "约公元836年—910年",
+    "placeOfOrigin": "京兆杜陵（今陕西西安）",
+    "officialPosition": [
+      "前蜀宰相"
+    ],
+    "numberOfArticlesAndPoems": "存诗300余首，词54首",
+    "historicalEvaluation": "花间派代表词人，与温庭筠并称温韦，其词清丽疏淡，开北宋词风先声",
+    "lifeStory": "韦庄为唐初宰相韦见素后人，乾宁元年进士。晚年入蜀，仕前蜀王建，官至宰相。其诗多怀恋唐室繁华，代表作《秦妇吟》长达1666字，为现存最长唐诗叙事诗。词与温庭筠齐名，但风格更清新自然。",
+    "representativePoetry": [
+      "《菩萨蛮·人人尽说江南好》",
+      "《秦妇吟》",
+      "《台城》"
+    ]
+  },
+  {
+    "name": "李煜",
+    "dynasty": "五代南唐",
+    "courtesyName": "重光",
+    "birthAndDeath": "公元937年—978年",
+    "placeOfOrigin": "彭城（今江苏徐州）",
+    "officialPosition": [
+      "南唐后主"
+    ],
+    "numberOfArticlesAndPoems": "存词30余首，诗10余首",
+    "historicalEvaluation": "千古词帝，被誉为词中之帝，其词突破晚唐五代词风，开北宋一代风气",
+    "lifeStory": "李煜为南唐中主李璟第六子，961年继位，史称李后主。975年宋军破金陵，被俘至汴京，封违命侯。因作感怀故国的《虞美人》而被宋太宗毒死。其词前期多写宫廷生活，后期抒发亡国之痛，境界开阔，感情真挚，语言自然精炼。",
+    "representativePoetry": [
+      "《虞美人·春花秋月何时了》",
+      "《相见欢·无言独上西楼》",
+      "《浪淘沙令·帘外雨潺潺》"
+    ]
+  },
+  {
+    "name": "李璟",
+    "dynasty": "五代南唐",
+    "courtesyName": "伯玉",
+    "birthAndDeath": "公元916年—961年",
+    "placeOfOrigin": "彭城（今江苏徐州）",
+    "officialPosition": [
+      "南唐中主"
+    ],
+    "numberOfArticlesAndPoems": "存词4首，诗若干",
+    "historicalEvaluation": "南唐词派开创者，其词感情真挚，风格清新，与李煜作品合刻为《南唐二主词》",
+    "lifeStory": "李璟为南唐烈祖李昪长子，943年嗣位。在位时南唐疆土最广，但奢侈无度，政治腐败。其词仅存四首，但“小楼吹彻玉笙寒”为千古名句。死后庙号元宗。",
+    "representativePoetry": [
+      "《摊破浣溪沙·菡萏香销翠叶残》",
+      "《摊破浣溪沙·手卷真珠上玉钩》"
+    ]
+  },
+  {
+    "name": "冯延巳",
+    "dynasty": "五代南唐",
+    "courtesyName": "正中",
+    "birthAndDeath": "公元903年—960年",
+    "placeOfOrigin": "广陵（今江苏扬州）",
+    "officialPosition": [
+      "南唐宰相"
+    ],
+    "numberOfArticlesAndPoems": "存词约百首",
+    "historicalEvaluation": "五代词人中作词最多者，开北宋一代词风，王国维评其词“开北宋一代风气”",
+    "lifeStory": "冯延巳在南唐中主李璟朝两度拜相，其词多写闲情逸致，语言清丽，善于以景写情。虽身居高位，但词中却充满忧患意识，反映了南唐国势日蹙的时代氛围。",
+    "representativePoetry": [
+      "《谒金门·风乍起》",
+      "《鹊踏枝·谁道闲情抛掷久》"
+    ]
+  },
+  {
+    "name": "孙光宪",
+    "dynasty": "五代荆南",
+    "courtesyName": "孟文",
+    "birthAndDeath": "公元901年—968年",
+    "placeOfOrigin": "陵州贵平（今四川仁寿）",
+    "officialPosition": [
+      "荆南节度副使",
+      "黄州刺史"
+    ],
+    "numberOfArticlesAndPoems": "存词84首，诗17首",
+    "historicalEvaluation": "花间派重要词人，其词风格清疏，与花间词浮艳不同，著有笔记《北梦琐言》",
+    "lifeStory": "孙光宪仕荆南三世，累官荆南节度副使。入宋后为黄州刺史。他性嗜经籍，藏书数千卷，著有《北梦琐言》记载唐五代遗闻轶事。其词现存84首，在花间词人中数量最多，风格也较为多样。",
+    "representativePoetry": [
+      "《浣溪沙·蓼岸风多橘柚香》",
+      "《菩萨蛮·木棉花映丛祠小》"
+    ]
+  },
+  {
+    "name": "和凝",
+    "dynasty": "五代后晋",
+    "courtesyName": "成绩",
+    "birthAndDeath": "公元898年—955年",
+    "placeOfOrigin": "郓州须昌（今山东东平）",
+    "officialPosition": [
+      "后晋宰相"
+    ],
+    "numberOfArticlesAndPoems": "存词27首，诗若干",
+    "historicalEvaluation": "五代文学家、法医学家，长于短歌艳曲，号曲子相公",
+    "lifeStory": "和凝十九岁登进士第，历仕后梁、后唐、后晋、后汉、后周五朝，后晋时拜中书侍郎同平章事。其词多写男女之情，时称曲子相公。又尝取古今案例著《疑狱集》，为中国法医学重要著作。",
+    "representativePoetry": [
+      "《江城子·竹里风生月上门》",
+      "《春光好·蘋叶软》"
+    ]
+  },
+  {
+    "name": "欧阳炯",
+    "dynasty": "五代后蜀",
+    "courtesyName": "不详",
+    "birthAndDeath": "公元896年—971年",
+    "placeOfOrigin": "益州华阳（今四川成都）",
+    "officialPosition": [
+      "后蜀宰相"
+    ],
+    "numberOfArticlesAndPoems": "存词47首",
+    "historicalEvaluation": "花间派重要词人，为《花间集》作序，其词清丽明快",
+    "lifeStory": "欧阳炯仕前蜀、后蜀，官至宰相。入宋后为翰林学士。他为《花间集》作序，阐述了花间词派的创作主张。其词善写南国风光，如“路入南中，桄榔叶暗蓼花红”等句，富有地方色彩。",
+    "representativePoetry": [
+      "《南乡子·画舸停桡》",
+      "《春光好·天初暖》",
+      "《江城子·晚日金陵岸草平》"
+    ]
+  },
+  {
+    "name": "杜荀鹤",
+    "dynasty": "五代梁",
+    "courtesyName": "彦之",
+    "birthAndDeath": "公元846年—904年",
+    "placeOfOrigin": "池州石埭（今安徽石台）",
+    "officialPosition": [
+      "翰林学士"
+    ],
+    "numberOfArticlesAndPoems": "存诗300余首",
+    "historicalEvaluation": "晚唐五代现实主义诗人，其诗继承杜甫、白居易传统，反映民间疾苦",
+    "lifeStory": "杜荀鹤四十六岁进士及第，后仕梁为翰林学士。其诗多为七律，专主浅近，以白描手法反映社会现实，《山中寡妇》《乱后逢村叟》等作真实描绘了战乱中百姓的苦难。",
+    "representativePoetry": [
+      "《山中寡妇》",
+      "《乱后逢村叟》",
+      "《再经胡城县》"
+    ]
+  },
+  {
+    "name": "贯休",
+    "dynasty": "五代前蜀",
+    "courtesyName": "德隐",
+    "birthAndDeath": "公元832年—912年",
+    "placeOfOrigin": "婺州兰溪（今浙江兰溪）",
+    "officialPosition": [
+      "诗僧"
+    ],
+    "numberOfArticlesAndPoems": "存诗700余首",
+    "historicalEvaluation": "五代著名诗僧，工诗善画，其诗风格奇崛，兼能讽刺时政",
+    "lifeStory": "贯休七岁出家，云游各地。晚年入蜀，受到前蜀王建礼遇。其诗题材广泛，既有佛理禅趣之作，也有讽刺权贵的《公子行》等。善画罗汉，风格奇古，世称禅月大师。",
+    "representativePoetry": [
+      "《公子行》",
+      "《春晚书山家屋壁》"
+    ]
+  },
+  {
+    "name": "齐己",
+    "dynasty": "五代荆南",
+    "courtesyName": "得生",
+    "birthAndDeath": "约公元863年—937年",
+    "placeOfOrigin": "潭州益阳（今湖南益阳）",
+    "officialPosition": [
+      "诗僧"
+    ],
+    "numberOfArticlesAndPoems": "存诗800余首",
+    "historicalEvaluation": "五代著名诗僧，与贯休齐名，其诗清润平淡，有《白莲集》传世",
+    "lifeStory": "齐己幼年出家，酷爱作诗。曾与郑谷唱和，郑谷为其改诗“前村深雪里，昨夜数枝开”为“一枝开”，遂拜郑谷为一字师。其诗以五律见长，风格清润平淡，在唐末五代诗坛独树一帜。",
+    "representativePoetry": [
+      "《早梅》",
+      "《剑客》"
+    ]
+  },
+  {
+    "name": "花蕊夫人",
+    "dynasty": "五代后蜀",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "青城（今四川都江堰）",
+    "officialPosition": [
+      "后蜀孟昶妃"
+    ],
+    "numberOfArticlesAndPoems": "存《宫词》90余首",
+    "historicalEvaluation": "五代著名女诗人，其《宫词》描绘宫廷生活，清新婉丽",
+    "lifeStory": "花蕊夫人姓徐氏，一说姓费氏，为后蜀主孟昶之妃。宋灭蜀后被俘入宋宫，相传为宋太祖所宠。其《宫词》百余首描写宫廷生活，语言清新自然，是研究五代宫廷生活的重要资料。",
+    "representativePoetry": [
+      "《宫词》（九十余首）",
+      "《述国亡诗》"
+    ]
+  },
+  {
+    "name": "伍乔",
+    "dynasty": "五代南唐",
+    "courtesyName": "不详",
+    "birthAndDeath": "？—977年",
+    "placeOfOrigin": "庐江（今安徽庐江）",
+    "officialPosition": [
+      "考功员外郎"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "南唐状元诗人，其诗清幽闲淡，受陆游称赞",
+    "lifeStory": "伍乔南唐保大十三年状元，以《八卦赋》得中主李璟赏识，其文刻石立于国学门外。其诗多写隐逸生活，风格清幽。南唐亡后隐于九华山，晚年归故里。陆游评其诗“调苦寒，每有瘦童羸马之叹”。",
+    "representativePoetry": [
+      "《冬日道中》",
+      "《游西禅》"
+    ]
+  },
+  {
+    "name": "廖匡图",
+    "dynasty": "五代楚",
+    "courtesyName": "赞禹",
+    "birthAndDeath": "公元952年—1003年",
+    "placeOfOrigin": "江西宁都",
+    "officialPosition": [
+      "楚王幕僚"
+    ],
+    "numberOfArticlesAndPoems": "存诗5首",
+    "historicalEvaluation": "五代楚文学家，为楚王马殷天策府十八学士之一",
+    "lifeStory": "廖匡图文学知识渊博，为当时文学界人士所钦佩。湖南楚王马殷聘为幕僚，其子马希范开天策府置十八学士，廖匡图列居第八。与齐己等以文藻知名，有诗集二卷传世。",
+    "representativePoetry": [
+      "《赠泉陵上人》",
+      "《和人赠沈彬》",
+      "《松》"
+    ]
+  },
+  {
+    "name": "李珣",
+    "dynasty": "五代前蜀",
+    "courtesyName": "德润",
+    "birthAndDeath": "约855年—930年",
+    "placeOfOrigin": "梓州（今四川三台）",
+    "officialPosition": [
+      "秀才"
+    ],
+    "numberOfArticlesAndPoems": "存词54首",
+    "historicalEvaluation": "波斯裔花间词人，其词多写南国风光，风格清婉",
+    "lifeStory": "李珣祖先为波斯人，居家梓州。其妹为王衍昭仪。他通医理，兼卖香药，不脱波斯人本色。蜀亡后不仕。其词多感慨之音，《南乡子》十七首写南国风光，富有地方色彩。",
+    "representativePoetry": [
+      "《南乡子·乘彩舫》",
+      "《巫山一段云·古庙依青嶂》"
+    ]
+  },
+  {
+    "name": "牛希济",
+    "dynasty": "五代前蜀",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "陇西（今甘肃）",
+    "officialPosition": [
+      "前蜀翰林学士"
+    ],
+    "numberOfArticlesAndPoems": "存词14首",
+    "historicalEvaluation": "花间派词人，牛峤之侄，其词清丽婉转",
+    "lifeStory": "牛希济为前蜀翰林学士，御史中丞。蜀亡入洛，后唐明宗拜为雍州节度副使。其词《生查子·新月曲如眉》以“红豆不堪看，满眼相思泪”等句著称。",
+    "representativePoetry": [
+      "《生查子·新月曲如眉》",
+      "《临江仙·洞庭波浪颭晴天》"
+    ]
+  },
+  {
+    "name": "鹿虔扆",
+    "dynasty": "五代后蜀",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "后蜀太保"
+    ],
+    "numberOfArticlesAndPoems": "存词6首",
+    "historicalEvaluation": "花间派词人，其词含思凄惋，较少浮艳之习",
+    "lifeStory": "鹿虔扆后蜀进士，官至太保，与欧阳炯等五人俱以工小词供奉后主孟昶，被时人称为“五鬼”（一说此说为虚构）。蜀亡不仕。其词今存6首，《临江仙》吊古伤今，沉痛苍凉。",
+    "representativePoetry": [
+      "《临江仙·金锁重门荒苑静》"
+    ]
+  },
+  {
+    "name": "沈颜",
+    "dynasty": "五代吴",
+    "courtesyName": "可铸",
+    "birthAndDeath": "约921年前后在世",
+    "placeOfOrigin": "吴郡（今江苏苏州）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存诗2首",
+    "historicalEvaluation": "五代吴国诗人，与殷文圭并称吴国诗坛双璧",
+    "lifeStory": "沈颜是唐末南迁江淮文人的代表，其诗风经历从学习姚合、贾岛“苦吟”诗风转向白居易平易诗体的演变，反映出吴地文人群体“学姚贾转宗白”的创作路径。其创作推动乐府诗在江淮地区的复兴。",
+    "representativePoetry": [
+      "《题县令主簿司衙》",
+      "《寄人》"
+    ]
+  },
+  {
+    "name": "陈沆",
+    "dynasty": "五代梁",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "高密（一说庐州）",
+    "officialPosition": [
+      "魏博节度判官"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首及残句",
+    "historicalEvaluation": "后梁开平二年榜眼，齐己赠诗称其“四海方磨剑，空山自读书”",
+    "lifeStory": "陈沆后梁开平二年进士第二人。曾任魏博节度判官，后归隐庐山，黄损、熊皦、虚中等士人尝师事之。其人性情僻野不接俗士，齐己赠诗称其“四海方磨剑，空山自读书”。",
+    "representativePoetry": [
+      "《嘲庐山道士》",
+      "残句“罢却儿女戏，放他花木生”"
+    ]
+  },
+  {
+    "name": "可朋",
+    "dynasty": "五代后蜀",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "眉州（今四川眉山）",
+    "officialPosition": [
+      "诗僧"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "后蜀诗僧，以讽刺诗闻名",
+    "lifeStory": "可朋善诗，曾游净众寺。一日见欧阳炯等人在寺中纳凉饮酒作乐，而寺外农民在烈日中耘田击鼓，即兴作《耘田鼓》诗讽刺。欧阳炯闻诗感伤，立即罢宴。",
+    "representativePoetry": [
+      "《耘田鼓》"
+    ]
+  },
+  {
+    "name": "耿玉真",
+    "dynasty": "五代南唐",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "南唐妇人"
+    ],
+    "numberOfArticlesAndPoems": "存词1首",
+    "historicalEvaluation": "南唐女词人，入宋后相传受刑处死",
+    "lifeStory": "耿玉真为南唐妇人，其事迹见《南唐书》《侯鲭录》。入宋后相传受刑处死。存词一首。",
+    "representativePoetry": [
+      "《菩萨蛮·玉京人去秋萧索》"
+    ]
+  },
+  {
+    "name": "顾敻",
+    "dynasty": "五代后蜀",
+    "courtesyName": "不详",
+    "birthAndDeath": "约928年前后在世",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "后蜀太尉"
+    ],
+    "numberOfArticlesAndPoems": "存词55首",
+    "historicalEvaluation": "花间派词人，其词作风间似温庭筠",
+    "lifeStory": "顾敻前蜀时以小臣给事内庭，后擢茂州刺史。后蜀时累官至太尉。性好诙谐，曾作武举谍以讥刺武官。其词今存55首，见《花间集》。",
+    "representativePoetry": [
+      "《诉衷情·永夜抛人何处去》",
+      "《虞美人·深闺春色劳思想》"
+    ]
+  },
+  {
+    "name": "阎选",
+    "dynasty": "五代后蜀",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存词8首",
+    "historicalEvaluation": "后蜀布衣词人，与欧阳炯等被时人称为“五鬼”",
+    "lifeStory": "阎选为后蜀布衣，工小词。与欧阳炯、鹿虔扆、毛文锡、韩琮被时人称为“五鬼”。其词八首被收入《花间集》，《花间集》称其为阎处士。",
+    "representativePoetry": [
+      "《浣溪沙·寂寞流苏冷绣茵》"
+    ]
+  },
+  {
+    "name": "徐昌图",
+    "dynasty": "五代末宋初",
+    "courtesyName": "不详",
+    "birthAndDeath": "约965年前后在世",
+    "placeOfOrigin": "莆田（今福建莆田）",
+    "officialPosition": [
+      "国子博士"
+    ],
+    "numberOfArticlesAndPoems": "存词3首",
+    "historicalEvaluation": "五代末词人，启北宋一代词风",
+    "lifeStory": "徐昌图为徐寅曾孙，五代末以明经及第。入宋后为国子博士，迁殿中丞。其词风格隽美，为五代词坛有数名手，启北宋一代词风。遗词仅存三首。",
+    "representativePoetry": [
+      "《临江仙·饮散离亭西去》"
+    ]
+  },
+  {
+    "name": "尹鹗",
+    "dynasty": "五代后蜀",
+    "courtesyName": "不详",
+    "birthAndDeath": "约896年前后在世",
+    "placeOfOrigin": "成都（今四川成都）",
+    "officialPosition": [
+      "翰林校书",
+      "参卿"
+    ],
+    "numberOfArticlesAndPoems": "存词17首",
+    "historicalEvaluation": "花间派词人，性滑稽，工诗词，作风与柳永相近",
+    "lifeStory": "尹鹗事前蜀后主王衍，为翰林校书，累官至参卿。性滑稽，工诗词，与李珣友善。其词现存17首，风格与柳永相近，被收入《花间集》、《尊前集》中。",
+    "representativePoetry": [
+      "《菩萨蛮·陇云暗合秋天白》",
+      "《临江仙·深秋寒夜银河静》"
+    ]
+  },
+  {
+    "name": "毛文锡",
+    "dynasty": "五代后蜀",
+    "courtesyName": "平珪",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "高阳（今河北高阳）",
+    "officialPosition": [
+      "翰林学士承旨"
+    ],
+    "numberOfArticlesAndPoems": "存词31首",
+    "historicalEvaluation": "花间派词人，其词以质直为情致",
+    "lifeStory": "毛文锡年十四登进士第，仕前蜀为翰林学士承旨。后蜀时与欧阳炯等五人俱以工小词供奉后主孟昶。其词今存31首，被收入《花间集》。",
+    "representativePoetry": [
+      "《更漏子·春夜阑》",
+      "《甘州遍·秋风紧》"
+    ]
+  },
+  {
+    "name": "牛峤",
+    "dynasty": "五代前蜀",
+    "courtesyName": "松卿",
+    "birthAndDeath": "约公元850年—920年",
+    "placeOfOrigin": "陇西（今甘肃）",
+    "officialPosition": [
+      "给事中"
+    ],
+    "numberOfArticlesAndPoems": "存词32首",
+    "historicalEvaluation": "花间派词人，牛希济之叔，其词以婉约见长",
+    "lifeStory": "牛峤为牛僧孺之孙，乾符五年进士。历官拾遗、补阙、尚书郎。后入蜀，仕前蜀为给事中。其词今存32首，被收入《花间集》。",
+    "representativePoetry": [
+      "《菩萨蛮·舞裙香暖金泥凤》",
+      "《定西番·紫塞月明千里》"
+    ]
+  },
+  {
+    "name": "张泌",
+    "dynasty": "五代后蜀",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "舍人"
+    ],
+    "numberOfArticlesAndPoems": "存词27首",
+    "historicalEvaluation": "花间派词人，其词清丽婉转，多写闺情",
+    "lifeStory": "张泌为花间派重要词人，其词今存27首，被收入《花间集》。作品多写闺中之情，风格清丽婉转，与温庭筠、韦庄相近。",
+    "representativePoetry": [
+      "《浣溪沙·马上凝情忆旧游》",
+      "《江城子·浣花溪上见卿卿》"
+    ]
+  },
+  {
+    "name": "毛熙震",
+    "dynasty": "五代后蜀",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "秘书郎"
+    ],
+    "numberOfArticlesAndPoems": "存词29首",
+    "historicalEvaluation": "花间派词人，其词多写艳情，辞藻华丽",
+    "lifeStory": "毛熙震为后蜀秘书郎，其词今存29首，被收入《花间集》。作品多写闺中艳情，辞藻华丽，风格秾艳。",
+    "representativePoetry": [
+      "《浣溪沙·花榭香红烟景迷》",
+      "《临江仙·幽闺欲曙闻莺啭》"
+    ]
+  },
+  {
+    "name": "魏承班",
+    "dynasty": "五代后蜀",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "太尉"
+    ],
+    "numberOfArticlesAndPoems": "存词21首",
+    "historicalEvaluation": "花间派词人，其词以婉约含蓄见长",
+    "lifeStory": "魏承班为前蜀王建养子魏宏夫之子，事王衍为太尉。其词今存21首，被收入《花间集》。作品多写闺情，婉约含蓄。",
+    "representativePoetry": [
+      "《菩萨蛮·罗裾薄薄秋波染》",
+      "《玉楼春·寂寂画堂梁上燕》"
+    ]
+  },
+  {
+    "name": "薛昭蕴",
+    "dynasty": "五代前蜀",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "河东（今山西永济）",
+    "officialPosition": [
+      "侍郎"
+    ],
+    "numberOfArticlesAndPoems": "存词19首",
+    "historicalEvaluation": "花间派词人，其词多写闺怨离愁",
+    "lifeStory": "薛昭蕴为薛存诚后裔，仕前蜀官至侍郎。其词今存19首，被收入《花间集》。作品多写闺怨离愁，风格婉约。",
+    "representativePoetry": [
+      "《浣溪沙·倾国倾城恨有馀》",
+      "《小重山·春到长门春草青》"
+    ]
+  },
+  {
+    "name": "王衍",
+    "dynasty": "五代前蜀",
+    "courtesyName": "化源",
+    "birthAndDeath": "公元899年—926年",
+    "placeOfOrigin": "许州舞阳（今河南舞钢）",
+    "officialPosition": [
+      "前蜀后主"
+    ],
+    "numberOfArticlesAndPoems": "存诗2首",
+    "historicalEvaluation": "前蜀末代皇帝，其诗风格浮艳，有亡国之音",
+    "lifeStory": "王衍为前蜀高祖王建第十一子，918年继位，史称前蜀后主。在位时奢侈无度，日与狎客、宫人游宴，制作艳词。925年后唐军攻蜀，出降，次年全族被杀。其诗风格浮艳，代表作《醉妆词》等。",
+    "representativePoetry": [
+      "《醉妆词》",
+      "《甘州曲》"
+    ]
+  },
+  {
+    "name": "孟昶",
+    "dynasty": "五代后蜀",
+    "courtesyName": "保元",
+    "birthAndDeath": "公元919年—965年",
+    "placeOfOrigin": "邢州龙岗（今河北邢台）",
+    "officialPosition": [
+      "后蜀后主"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首",
+    "historicalEvaluation": "后蜀末代皇帝，雅好文学，与花蕊夫人并称",
+    "lifeStory": "孟昶为后蜀高祖孟知祥第三子，934年继位，史称后蜀后主。在位三十一年，雅好文学，与花蕊夫人游宴赋诗，广收文人。965年宋军攻蜀，出降，被封秦国公，不久卒。",
+    "representativePoetry": [
+      "《避暑摩诃池上作》"
+    ]
+  },
+  {
+    "name": "韩熙载",
+    "dynasty": "五代南唐",
+    "courtesyName": "叔言",
+    "birthAndDeath": "公元902年—970年",
+    "placeOfOrigin": "潍州北海（今山东潍坊）",
+    "officialPosition": [
+      "中书侍郎"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "南唐文学家，以《韩熙载夜宴图》闻名后世",
+    "lifeStory": "韩熙载后唐同光年间进士，因父被诛，逃奔江南。仕南唐，官至中书侍郎。他博学多才，善为文，家中蓄有歌伎，常与宾客夜宴。顾闳中所绘《韩熙载夜宴图》即描绘其生活场景。",
+    "representativePoetry": [
+      "《感怀诗二首》"
+    ]
+  },
+  {
+    "name": "徐锴",
+    "dynasty": "五代南唐",
+    "courtesyName": "楚金",
+    "birthAndDeath": "公元920年—974年",
+    "placeOfOrigin": "会稽（今浙江绍兴）",
+    "officialPosition": [
+      "内史舍人"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "南唐文字学家、诗人，徐铉之弟",
+    "lifeStory": "徐锴为徐铉之弟，仕南唐为内史舍人。博闻强识，尤精文字学，著有《说文解字系传》，世称小徐本。",
+    "representativePoetry": [
+      "《秋词》"
+    ]
+  },
+  {
+    "name": "成彦雄",
+    "dynasty": "五代南唐",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存诗数十首",
+    "historicalEvaluation": "南唐诗人，多写隐逸生活",
+    "lifeStory": "成彦雄生平不详，其诗多写隐逸生活和山水景色，风格清新自然。",
+    "representativePoetry": [
+      "《村行》",
+      "《江上枫》"
+    ]
+  },
+  {
+    "name": "李宏臬",
+    "dynasty": "五代楚",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "长沙（今湖南长沙）",
+    "officialPosition": [
+      "尚书左仆射"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首",
+    "historicalEvaluation": "天策府十八学士之一，撰溪州铜柱柱文",
+    "lifeStory": "李宏臬年少时即工于作诗，和父亲善夷、弟弟宏节俱有诗名。在马殷执政时任营道县令、都统掌书记等职。后入天策府，授尚书左仆射兼御史大夫。940年，马希范与溪州刺史彭士愁协议罢兵，设立铜柱为划分疆界的标志，李宏臬奉命撰写柱文共2000余字，生动地反映出各族百姓渴求安定和平的美好愿望。",
+    "representativePoetry": [
+      "《题桃源》"
+    ]
+  },
+  {
+    "name": "何仲举",
+    "dynasty": "五代楚",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "道州（今湖南道县）",
+    "officialPosition": [
+      "天策府学士"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "天策府十八学士之一，其诗格调苍凉，意境深远",
+    "lifeStory": "何仲举少年时家庭贫困，13岁时因无力缴纳赋税被关入县狱。县令李宏臬听说他的文名，命人将他带上公堂面试，何仲举当场提笔成诗，李宏臬十分惊叹，立即将他开释。后唐长兴四年赴洛阳参加进士考试，一举及第。返长沙后入天策府，为十八学士之一，在众学士中才华最为突出。",
+    "representativePoetry": [
+      "《秋日晚望》"
+    ]
+  },
+  {
+    "name": "徐仲雅",
+    "dynasty": "五代楚",
+    "courtesyName": "东野",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "秦中（今陕西中部）",
+    "officialPosition": [
+      "天策府学士"
+    ],
+    "numberOfArticlesAndPoems": "存诗6首",
+    "historicalEvaluation": "天策府十八学士之一，以清才闻名",
+    "lifeStory": "徐仲雅原籍秦中，后迁居长沙。马希范常在会春园宴会游乐，命诸学士即席赋诗，以徐仲雅吟诵最多。马希范死后，他见世事混乱，杜门不出。后周行逢得湖南地区，逼徐仲雅就任节度判官，徐仲雅借机辞职退居山寺，作诗讽刺周行逢。",
+    "representativePoetry": [
+      "《赠齐己》",
+      "《咏棕树》"
+    ]
+  },
+  {
+    "name": "刘昭禹",
+    "dynasty": "五代楚",
+    "courtesyName": "休明",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "天策府学士"
+    ],
+    "numberOfArticlesAndPoems": "存诗14首",
+    "historicalEvaluation": "天策府十八学士之一，擅长五言诗，创作态度严谨",
+    "lifeStory": "刘昭禹勤奋好学，朝夕吟索诗句，所作佳句常在静夜中苦思得来。擅长五言诗，创作态度十分严谨，曾评论做诗：“五言如四十贤人，著一屠沽不得”。其诗《晚霁望岳麓》、《送休上人衡岳》等传诵一时。为人虚心，不忌贤才，曾向马希范推荐石文德，使他也成为天策府学士。",
+    "representativePoetry": [
+      "《晚霁望岳麓》",
+      "《送休上人衡岳》"
+    ]
+  },
+  {
+    "name": "石文德",
+    "dynasty": "五代楚",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "连州（今广东连县）",
+    "officialPosition": [
+      "天策府学士"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "天策府十八学士之一，以诗才闻名",
+    "lifeStory": "石文德为连州人，有诗才。刘昭禹见到他的诗篇，深为叹服，说：“君文苑之雄也。”便竭力向马希范推荐，使石文德也成为天策府学士。",
+    "representativePoetry": [
+      "《夏日》"
+    ]
+  },
+  {
+    "name": "拓跋恒",
+    "dynasty": "五代楚",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "天策府学士"
+    ],
+    "numberOfArticlesAndPoems": "存文若干",
+    "historicalEvaluation": "天策府十八学士之一，以正直敢言著称",
+    "lifeStory": "拓跋恒本姓元，为避南楚武穆王马殷之父马元丰之讳，改姓拓跋。武穆王时任职学士兼仆射，文昭王马希范开天策府，置十八学士，拓跋恒与廖匡图、李宏臬、徐仲雅等十八人为学士。为人正直，看到楚国当时外有列国兼并之虞，内有溪州洞蛮之患，上书劝谏，有“足寒伤心，民怨伤国”之语。",
+    "representativePoetry": []
+  },
+  {
+    "name": "廖凝",
+    "dynasty": "五代楚",
+    "courtesyName": "熙绩",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "江西宁都",
+    "officialPosition": [
+      "建昌令"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "五代楚诗人，廖匡图之弟，以咏棋诗闻名",
+    "lifeStory": "廖凝为廖匡图之弟，10岁时作咏棋诗云：“满汀沤不散，一局黑全输。”旁人见了，认为日后必定能名垂于世。廖凝成人后曾任建昌令，不习惯官场应酬，不久解印归家，在修江寺题诗云：“五斗徒劳更折腰，三年二鬓为民焦。今朝解印吟归去，还挈来时旧酒瓢。”退隐后与好友整日饮酒作诗。",
+    "representativePoetry": [
+      "《咏棋诗》",
+      "《题修江寺》"
+    ]
+  },
+  {
+    "name": "李宏节",
+    "dynasty": "五代楚",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "长沙（今湖南长沙）",
+    "officialPosition": [
+      "天策府学士"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "天策府十八学士之一，李宏臬之弟",
+    "lifeStory": "李宏节为李宏臬之弟，也是天策府十八学士之一，文思才识都不在李宏臬之下。后唐同光初年，马殷嘱李宏臬起草谢表，李宏臬拟出一句“马有旋风之队”后，文思艰涩，李宏节随口应对“军有偃月之营”，李宏臬遂成谢表，李宏节的名声由此远扬。",
+    "representativePoetry": []
+  },
+  {
+    "name": "刘昫",
+    "dynasty": "五代后晋",
+    "courtesyName": "耀远",
+    "birthAndDeath": "公元887年—946年",
+    "placeOfOrigin": "涿州归义（今河北雄县）",
+    "officialPosition": [
+      "司空",
+      "平章事"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "五代时期历史学家，监修《旧唐书》，为二十四史之一",
+    "lifeStory": "刘昫在后唐庄宗时任太常博士、翰林学士。后晋时，官至司空、平章事。后晋出帝开运二年受命监修国史、负责编纂《旧唐书》，共二百卷。",
+    "representativePoetry": []
+  },
+  {
+    "name": "王景",
+    "dynasty": "五代后周",
+    "courtesyName": "不详",
+    "birthAndDeath": "公元889年—963年",
+    "placeOfOrigin": "莱州掖县（今山东莱州）",
+    "officialPosition": [
+      "凤翔节度使"
+    ],
+    "numberOfArticlesAndPoems": "存诗9首",
+    "historicalEvaluation": "五代后周名将，历仕六朝，封太原郡王，亦有诗作传世",
+    "lifeStory": "王景历仕后梁、后唐、后晋、后汉、后周、北宋六朝。官至凤翔节度使、西面缘边都部署，封太原郡王。乾德元年去世，年七十五。册赠太傅，追封岐王。",
+    "representativePoetry": [
+      "《过函谷关》"
+    ]
+  },
+  {
+    "name": "刘坦",
+    "dynasty": "五代后周",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "淮扬李重进书记"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首",
+    "historicalEvaluation": "后周显德五年状元，以嗜酒善诗闻名",
+    "lifeStory": "刘坦为后周世宗显德五年戊午科状元。曾为淮扬李重进书记，嗜酒。李曾经命令酒库管理人员：只要刘坦有客，无论需要多少酒，一律供给。没想到管酒库的官吏非常吝啬，每次领酒都很难。刘坦一气之下，大书一绝于官厅墙上。",
+    "representativePoetry": [
+      "《题官厅壁》"
+    ]
+  },
+  {
+    "name": "卢士衡",
+    "dynasty": "五代后唐",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "疑为江南人",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存诗9首",
+    "historicalEvaluation": "后唐天成二年进士第三人，其诗多写山水景物，风格清新自然",
+    "lifeStory": "卢士衡在后唐天成二年（927年）登进士第，为丁亥科进士第三人。曾游天台、钟陵等地，与僧道交往甚密。其诗多寄情山水花草之间，著有《卢士衡集》一卷，今已不传。《全唐诗》存其诗七首，另有补遗二首。",
+    "representativePoetry": [
+      "《松》",
+      "《题牡丹》",
+      "《游灵溪观》",
+      "《僧房听雨》",
+      "《钟陵铁柱》"
+    ]
+  },
+  {
+    "name": "李度",
+    "dynasty": "五代后周",
+    "courtesyName": "不详",
+    "birthAndDeath": "公元932年—988年",
+    "placeOfOrigin": "河南洛阳",
+    "officialPosition": [
+      "虞部员外郎",
+      "直史馆"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "后周显德年间进士第三人，工于诗，有“醉轻浮世事，老重故乡人”之句传世",
+    "lifeStory": "李度在后周显德年间举进士，得枢密使王朴以诗句推荐，擢为进士第三人。释褐永宁县主簿，累迁殿中丞、知歙州。因事左迁绛州团练使，十年不得调。宋太宗见其诗刻石本，召对便殿，擢为虞部员外郎、直史馆。端拱初年奉命出使交州，途中卒于太平军传舍，年五十七。其南使途中每至州府即观览胜迹，形诸篇咏，集为《奉使南游集》，未成而亡。",
+    "representativePoetry": [
+      "《句·醉轻浮世事》"
+    ]
+  },
+  {
+    "name": "钟辐",
+    "dynasty": "五代后周",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "金陵（今江苏南京）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存诗1首",
+    "historicalEvaluation": "后周时金陵才士，以情诗闻名，其爱情故事流传后世",
+    "lifeStory": "钟辐为后周时金陵人，有才学，气豪体傲。与樊若水之女结为夫妻，樊氏才质双盛。后至洛阳应诏试，中甲科第二名，得意不还。一夕，梦见其妻怨诗，诗意凄婉，钟辐怀愧而作诗答之。其故事流传后世，成为五代爱情佳话之一。",
+    "representativePoetry": [
+      "《答樊氏》"
+    ]
+  },
+  {
+    "name": "修睦",
+    "dynasty": "五代",
+    "courtesyName": "楚湘",
+    "birthAndDeath": "？—918年",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "庐山僧正"
+    ],
+    "numberOfArticlesAndPoems": "存诗约20首",
+    "historicalEvaluation": "五代著名诗僧，与贯休、齐己、虚中、处默等为诗友，长于近体",
+    "lifeStory": "修睦为五代时期著名诗僧，号楚湘。唐昭宗光化年间任庐山僧正，与贯休、齐己、虚中、处默等诗僧交游唱和。其诗以近体见长，多写僧居生活和山水之趣。五代初年，应吴国征辟赴金陵，后死于朱瑾之难。",
+    "representativePoetry": [
+      "《题田道者院》",
+      "《庐山》"
+    ]
+  },
+  {
+    "name": "杨玢",
+    "dynasty": "五代前蜀",
+    "courtesyName": "靖夫",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "虢州弘农（今河南灵宝）",
+    "officialPosition": [
+      "礼部尚书",
+      "吏部尚书"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "前蜀官员、诗人，杨虞卿曾孙，以诗文知名",
+    "lifeStory": "杨玢为唐代名臣杨虞卿曾孙。仕前蜀王建，依附宰相张格，累官礼部尚书。光天元年王衍嗣位，张格贬茂州，杨玢亦受牵连贬荥经尉。乾德中迁太常少卿，咸康元年进吏部尚书。其诗今存数首。",
+    "representativePoetry": [
+      "《登慈恩寺塔》"
+    ]
+  },
+  {
+    "name": "徐月英",
+    "dynasty": "五代吴",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "江淮间",
+    "officialPosition": [
+      "名妓"
+    ],
+    "numberOfArticlesAndPoems": "存诗2首，断句2",
+    "historicalEvaluation": "五代吴国名妓，工诗，有诗集传于当时，为五代著名女诗人",
+    "lifeStory": "徐月英为五代吴、南唐之际江淮名妓，与徐温诸子交游。工于诗，有诗集传于当时，今已佚。其诗多写青楼生活和男女之情，风格婉丽。事迹散见于《北梦琐言》、《唐诗纪事》等书。",
+    "representativePoetry": [
+      "《叙怀》",
+      "《送人》"
+    ]
+  },
+  {
+    "name": "皇甫松",
+    "dynasty": "五代",
+    "courtesyName": "子奇",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "睦州新安（今浙江淳安）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存词22首",
+    "historicalEvaluation": "晚唐五代词人，皇甫湜之子，以词名世，多写江南风光",
+    "lifeStory": "皇甫松为唐代古文家皇甫湜之子，工于词，终身未仕。其词多写江南水乡风光和男女之情，风格清新婉丽。作品被收入《花间集》。《全唐诗》存其词二十二首。",
+    "representativePoetry": [
+      "《采莲子·菡萏香连十顷陂》",
+      "《梦江南·兰烬落》",
+      "《浪淘沙·滩头细草接疏林》"
+    ]
+  },
+  {
+    "name": "王仁裕",
+    "dynasty": "五代",
+    "courtesyName": "德辇",
+    "birthAndDeath": "公元880年—956年",
+    "placeOfOrigin": "天水（今甘肃天水）",
+    "officialPosition": [
+      "翰林学士",
+      "户部尚书"
+    ],
+    "numberOfArticlesAndPoems": "存诗一卷",
+    "historicalEvaluation": "五代著名文学家，历仕岐、前蜀、后唐、后晋、后汉、后周六朝，著述甚丰",
+    "lifeStory": "王仁裕少时家贫，以狗马弹射为乐，二十五岁始就学。以文辞知名，历仕岐、前蜀、后唐、后晋、后汉、后周六朝，官至翰林学士、户部尚书。喜为诗，曾作诗万余首，勒成百卷，号《西江集》，今多散佚。著有《开元天宝遗事》等笔记小说。",
+    "representativePoetry": [
+      "《题麦积山天堂》"
+    ]
+  },
+  {
+    "name": "冯道",
+    "dynasty": "五代",
+    "courtesyName": "可道",
+    "birthAndDeath": "公元882年—954年",
+    "placeOfOrigin": "瀛州景城（今河北沧州）",
+    "officialPosition": [
+      "宰相"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "五代著名政治家，历仕后唐、后晋、后汉、后周、契丹五朝八姓十一帝，人称“长乐老”，亦有诗作传世",
+    "lifeStory": "冯道早年曾效力燕王刘守光，后历仕后唐、后晋、后汉、后周四朝，先后效力于十位皇帝，期间还向辽太宗称臣，始终担任将相、三公、三师之位。其为人宽厚，好学能文，曾主持校定《九经》刻版印行。其诗多写处世之道，语言通俗。",
+    "representativePoetry": [
+      "《天道》",
+      "《偶作》"
+    ]
+  }
+]

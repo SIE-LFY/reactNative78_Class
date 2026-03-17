@@ -192,7 +192,15 @@ export const SUI_POETS: any = require('../data/poets/SuiPoets.json');
 // 唐朝诗人
 export const TANG_POETS: any = require('../data/poets/TangPoets.json');
 // 五代十国诗人
-export const CELEBRITY_NAME_ACHIEVE_WU_DAI: any = require('../data/poets/CelebrityNameAndAchievementWuDai.json');
+export const WU_DAI_POETS: any = require('../data/poets/WuDaiPoets.json');
+// 宋朝诗人
+export const SONG_POETS: any = require('../data/poets/SongPoets.json');
+// 元朝诗人
+export const YUAN_POETS: any = require('../data/poets/YuanPoets.json');
+// 明朝诗人
+export const MING_POETS: any = require('../data/poets/MingPoets.json');
+// 清朝诗人
+export const QING_POETS: any = require('../data/poets/QingPoets.json');
 
 // 成语故事列表
 export const IDIOM_STORY: any = require('../data/stories/idiomStories.json');
