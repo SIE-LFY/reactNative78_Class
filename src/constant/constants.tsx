@@ -155,6 +155,8 @@ export const LIANG_DU_FU: any = require('../data/chuHan/Liangdufu.json');
 export const LIANG_JING_FU: any = require('../data/chuHan/Liangjingfu.json');
 // 三都赋
 export const SAN_DU_FU: any = require('../data/chuHan/Sandufu.json');
+// 先秦文章
+export const PRE_QIN_ARTICLE: any = require('../data/preQin/PreQinArticle.json');
 
 // 秦文章
 export const QIN_ARTICLE: any = require('../data/qin/QinArticle.json');
