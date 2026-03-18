@@ -137,7 +137,6 @@ export const DA_XUE: any = require('../data/preQin/Daxue.json');
 export const SHANG_SHU: any = require('../data/preQin/Shangshu.json');
 // 道德经
 export const DAO_DE_JING: any = require('../data/preQin/Daodejing.json');
-
 // 离骚
 export const LI_SAO: any = require('../data/chuHan/Lisao.json');
 // 天问
@@ -156,6 +155,9 @@ export const LIANG_DU_FU: any = require('../data/chuHan/Liangdufu.json');
 export const LIANG_JING_FU: any = require('../data/chuHan/Liangjingfu.json');
 // 三都赋
 export const SAN_DU_FU: any = require('../data/chuHan/Sandufu.json');
+
+// 秦文章
+export const QIN_ARTICLE: any = require('../data/qin/QinArticle.json');
 
 // 建安文学
 export const JIAN_AN: any = require('../data/weiJin/Jianan.json');

@@ -156,7 +156,43 @@ class PoetDetail extends Component<Props, State> {
             {poetData.representativePoetry?.length > 0 && this.renderResumeSection('代表作品', 'book-outline',
               <View>
                 {poetData.representativePoetry.map((poem: string, index: number) => (
-                  <TouchableOpacity key={index} style={styles.poemItem}>
+                  <TouchableOpacity key={index} style={styles.poemItem} 
+                    onPress={() => {
+                      // 先判断是否有书名号，有则只取书名号部分内容，并去掉书名号
+                      const poemName = poem.match(/《(.+?)》/)?.[1] || poem;
+                      const ANCIENT_CLASSICS = [
+                        '诗经', '论语', '大学', '道德经', '尚书', '离骚', '天问',
+                        '九歌', '九章', '子虚赋', '上林赋', '两都赋', '两京赋', '三都赋'
+                      ];
+                      if (ANCIENT_CLASSICS.includes(poemName)) {
+                        this.props.navigation.navigate("PoetryList", {
+                          category: { title: poemName }
+                        });
+                        return;
+                      }
+                      // 如果是含有点且是诗经类，去掉中间的点，取第二段内容
+                      const SHI_JING_CATEGORIES = [
+                        '周南', '召南', '邶风', '鄘风', '卫风', '王风', '郑风',
+                        '齐风', '魏风', '唐风', '秦风', '陈风', '桧风', '曹风', '豳风',
+                        '大雅', '小雅', '周颂', '鲁颂', '商颂'
+                      ];
+                      // poemName中存在SHI_JING_CATEGORIES中的一种
+                      const shiJingCategoryFlag = SHI_JING_CATEGORIES.find(cat => poemName.includes(cat));
+                      if (shiJingCategoryFlag && poemName.includes('·')) {
+                        const poemContent = poemName.split('·')[1];
+                        this.props.navigation.navigate('SearchPoetryList', {
+                          content: poemContent,
+                          dynasty: poetData.dynasty
+                        });
+                        return;
+                      }
+                      // 点击跳转诗词搜索页，搜索该诗词
+                      this.props.navigation?.navigate('SearchPoetryList', {
+                        content: poemName,
+                        dynasty: poetData.dynasty
+                      })
+                    }}
+                  >
                     <Text style={styles.poemName}>{poem}</Text>
                     <Icon name="chevron-forward" size={16} color="#ccc" />
                   </TouchableOpacity>
@@ -210,12 +246,12 @@ const styles = StyleSheet.create({
     marginBottom: 8,
   },
   resumeHeader: {
-    paddingVertical: 16,
-    borderBottomLeftRadius: 32,
-    borderBottomRightRadius: 32,
+    paddingVertical: 15,
+    borderBottomLeftRadius: 50,
+    borderBottomRightRadius: 50,
     position: 'relative',
     overflow: 'hidden',
-    backgroundColor: '#8B4513',
+    backgroundColor: '#476aeb',
   },
   headerContent: {
     alignItems: 'center',

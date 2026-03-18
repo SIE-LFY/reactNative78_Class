@@ -291,6 +291,7 @@ class PoetList extends Component<Props, State> {
 
   renderPoetItem = ({ item }: any) => (
     <ListItem bottomDivider onPress={() => {
+      console.log(item);
       this.props.navigation.navigate("PoetDetail", { poetData: item, })
     }}>
       <Avatar

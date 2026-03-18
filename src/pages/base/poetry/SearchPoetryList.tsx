@@ -16,10 +16,12 @@ import {
 } from 'react-native-elements';
 import publicStyles from '../../styles/publicStyles';
 import {
+    CLASSIC_POETRY,
     TANG_POETRY,
     TANG_CI, 
     SONG_CI,
     SONG_POETRY,
+    QIN_ARTICLE
 } from '../../../constant/constants';
 
 interface Props {
@@ -31,6 +33,7 @@ interface Props {
 interface State {
     title: any,
     search: any,
+    dynasty?: string,
     poetryData: any,
     filteredData: any,
 }
@@ -39,15 +42,16 @@ class SearchPoetryList extends Component<Props, State>  {
     constructor(props: Props) {
         super(props);
         this.state = {
-            title: '诗词搜索',
+            title: '诗词歌赋搜索',
             search: this.props.route && this.props.route.params && this.props.route.params.content ? this.props.route.params.content : '',
+            dynasty: this.props.route && this.props.route.params && this.props.route.params.dynasty ? this.props.route.params.dynasty : '',
             poetryData: [],
             filteredData: []
         };
     }
 
     componentDidMount() {
-        const poetryData = [...TANG_POETRY, ...TANG_CI, ...SONG_CI, ...SONG_POETRY];
+      const poetryData = [...TANG_POETRY, ...TANG_CI, ...SONG_CI, ...SONG_POETRY, ...QIN_ARTICLE, ...CLASSIC_POETRY];
         this.setState({
             poetryData: poetryData,
         },()=>{
