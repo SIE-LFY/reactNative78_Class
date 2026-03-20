@@ -251,7 +251,7 @@ class PoetryDetail extends Component<Props, States> {
                 >
                     {this.actionList.map((action, index) => (
                         <ListItem
-                            key={index}
+                            key={"action_"+index}
                             containerStyle={
                                 action.title === '取消' ? styles.cancelButton : null
                             }

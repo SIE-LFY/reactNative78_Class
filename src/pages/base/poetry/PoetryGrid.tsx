@@ -454,7 +454,7 @@ class AncientLiterature extends Component<Props, State>  {
                 <View style={styles.categoryContainer}>
                     {Object.keys(categories).map((key) => (
                         <TouchableOpacity
-                            key={key}
+                            key={"category_"+key}
                             style={[
                                 styles.categoryButton,
                                 selectedCategory === key && styles.selectedCategoryButton
@@ -524,7 +524,7 @@ class AncientLiterature extends Component<Props, State>  {
                 <Text style={styles.subcategoryTitle}>作品分类</Text>
                 <View style={styles.gridContainer}>
                     {subcategories.map((item:any) => (
-                        <Card key={item.id} containerStyle={[styles.subcategoryCard]}>
+                        <Card key={"subcategory_"+item.id} containerStyle={[styles.subcategoryCard]}>
                             <TouchableOpacity onPress={() => this.handleItemPress(item)} activeOpacity={0.7}>
                                 <Image
                                     source={item.image}

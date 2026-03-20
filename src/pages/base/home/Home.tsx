@@ -81,7 +81,7 @@ class HomeScreen extends Component<Props,State> {
 
     renderBannerItem = (banner:any) => {
         return (
-            <View key={banner.id} style={styles.bannerContainer}>
+            <View key={"banner_"+banner.id} style={styles.bannerContainer}>
                 <Tile
                     imageSrc={banner.image}
                     title={banner.title}
@@ -101,7 +101,7 @@ class HomeScreen extends Component<Props,State> {
     renderCategoryItem = (category:any) => {
         return (
             <TouchableOpacity
-                key={category.id}
+                key={"category_"+category.id}
                 style={styles.categoryItem}
                 onPress={() => this.handleCategoryPress(category)}
             >

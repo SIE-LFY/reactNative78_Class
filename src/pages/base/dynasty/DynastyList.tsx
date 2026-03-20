@@ -161,7 +161,7 @@ class DynastyList extends Component<Props, State> {
               <View>
                 <Text style={styles.sectionSubtitle}>政绩功勋</Text>
                 {emperor.achievements.map((ach: any, idx: number) => (
-                  <View key={idx} style={styles.bulletItem}>
+                  <View key={'achievements_'+idx} style={styles.bulletItem}>
                     <Icon name="star" type="feather" size={12} color="#e67e22" />
                     <Text style={styles.bulletText}> {ach}</Text>
                   </View>
@@ -174,7 +174,7 @@ class DynastyList extends Component<Props, State> {
               <View style={styles.eventsSection}>
                 <Text style={styles.sectionSubtitle}>在位大事</Text>
                 {emperor.important_events.map((event: any, idx: number) => (
-                  <View key={idx} style={styles.eventCard}>
+                  <View key={'important_events_' + idx} style={styles.eventCard}>
                     <Text style={styles.eventName}>{event.name}</Text>
                     {event.year && (
                       <Text style={styles.eventYear}>【{event.year}】</Text>
@@ -198,7 +198,7 @@ class DynastyList extends Component<Props, State> {
     const isExpanded = this.state.expandedDynasties[dynastyId];   
 
     return (
-      <View key={dynastyId} style={styles.dynastyItemContainer}>
+      <View key={"dynasty_"+dynastyId} style={styles.dynastyItemContainer}>
         <TouchableOpacity
           onPress={() => this.toggleDynasty(dynastyId)}
           activeOpacity={0.8}
@@ -257,7 +257,7 @@ class DynastyList extends Component<Props, State> {
               <View style={styles.section}>
                 <Text style={styles.sectionTitle}>重大历史事件</Text>
                 {dynasty.major_events.map((event: any, idx: number) => (
-                  <TouchableOpacity key={idx} style={styles.eventSummaryItem} onPress={() => { this.goToBaiKe(event.name) }}>
+                  <TouchableOpacity key={"event_"+idx} style={styles.eventSummaryItem} onPress={() => { this.goToBaiKe(event.name) }}>
                     <Text style={styles.eventSummaryName}>{event.name}</Text>
                     <Text style={styles.eventSummaryTime}>时间：{event.year}</Text>
                     <Text style={styles.eventSummaryDesc}>{event.description}</Text>
@@ -439,7 +439,7 @@ class DynastyList extends Component<Props, State> {
                 <View style={styles.culturalBox}>
                   <Text style={styles.sectionTitle}>文化成就</Text>
                   {dynasty.cultural_achievements.map((item: any, idx: number) => (
-                    <View key={idx} style={styles.culturalItem}>
+                    <View key={"cultural_"+idx} style={styles.culturalItem}>
                       <Text style={styles.culturalField}>{item.field}：</Text>
                       <Text style={styles.culturalAchievement}>{item.achievement}</Text>
                     </View>
@@ -463,7 +463,7 @@ class DynastyList extends Component<Props, State> {
         const isGroupExpanded = this.state.expandedDynastyGroups[groupId];
 
         return (
-          <View key={groupId} style={styles.groupContainer}>
+          <View key={"group_"+groupId} style={styles.groupContainer}>
             <TouchableOpacity
               onPress={() => this.toggleDynastyGroup(groupId)}
               activeOpacity={0.7}
@@ -514,7 +514,7 @@ class DynastyList extends Component<Props, State> {
     const isExpanded = this.state.expandedDynasties[dynastyId];
 
     return (
-      <View key={dynastyId} style={styles.dynastyWrapper}>
+      <View key={"dynasty_"+dynastyId} style={styles.dynastyWrapper}>
         <TouchableOpacity
           onPress={() => this.toggleDynasty(dynastyId)}
           activeOpacity={0.8}
@@ -563,7 +563,7 @@ class DynastyList extends Component<Props, State> {
                 <View style={styles.eventsSummaryBox}>
                   <Text style={styles.sectionTitle}>重大历史事件</Text>
                   {dynasty.major_historical_events.map((event: any, idx: number) => (
-                    <TouchableOpacity key={idx} style={styles.eventSummaryItem} onPress={() => { this.goToBaiKe(event.name) }}>
+                    <TouchableOpacity key={"event_"+idx} style={styles.eventSummaryItem} onPress={() => { this.goToBaiKe(event.name) }}>
                       <View style={styles.eventSummaryHeader}>
                         <Text style={styles.eventSummaryName}>{event.name}</Text>
                         {(event.time || event.year) && (
@@ -597,7 +597,7 @@ class DynastyList extends Component<Props, State> {
                 <View style={styles.culturalBox}>
                   <Text style={styles.sectionTitle}>文化成就</Text>
                   {dynasty.cultural_achievements.map((item: any, idx: number) => (
-                    <View key={idx} style={styles.culturalItem}>
+                    <View key={"cultural_"+idx} style={styles.culturalItem}>
                       <Text style={styles.culturalField}>{item.field}：</Text>
                       <Text style={styles.culturalAchievement}>{item.achievement}</Text>
                     </View>
@@ -610,7 +610,7 @@ class DynastyList extends Component<Props, State> {
                 <View style={styles.archaeologyBox}>
                   <Text style={styles.sectionTitle}>考古发现</Text>
                   {dynasty.archaeological_evidence.map((item: any, idx: number) => (
-                    <View key={idx} style={styles.archaeologyItem}>
+                    <View key={"archaeology_"+idx} style={styles.archaeologyItem}>
                       <Text style={styles.archaeologyName}>{item.name}</Text>
                       <Text style={styles.archaeologyMeta}>时间：{item.time}</Text>
                       <Text style={styles.archaeologyMeta}>地点：{item.location}</Text>

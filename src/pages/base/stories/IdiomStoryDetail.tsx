@@ -82,7 +82,7 @@ class IdiomStoryDetail extends Component<Props, State> {
         return tags.map((tag: any, index: number) => {
             return (
                 <Animated.View
-                    key={index}
+                    key={"tag_"+index}
                     style={[
                         styles.tag,
                     ]}

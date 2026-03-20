@@ -128,7 +128,7 @@ class PoetryList extends Component<Props, State>  {
     // 渲染列表项
     renderPoetryItem = ({ item }: any,) => {
         return (
-            <Card containerStyle={styles.card} key={item.title}>
+            <Card containerStyle={styles.card} key={"poetry_"+item.title}>
                 <TouchableOpacity
                     activeOpacity={0.8}
                     onPress={() => this.showPoetryDetail(item)}

@@ -363,7 +363,7 @@ class PoetList extends Component<Props, State> {
             horizontal
             data={dynasties}
             renderItem={this.renderDynastyItem}
-            keyExtractor={(item) => item}
+            keyExtractor={(item, index) => "dynasty_" + index}
             showsHorizontalScrollIndicator={false}
             style={styles.dynastyList}
           />
@@ -373,7 +373,7 @@ class PoetList extends Component<Props, State> {
         {groupedSections.length > 0 ? (
           <SectionList
             sections={groupedSections}
-            keyExtractor={(item, index) => item.name + index}
+            keyExtractor={(item, index) => "poet_"+item.name+index}
             renderSectionHeader={this.renderSectionHeader}
             renderItem={this.renderPoetItem}
             stickySectionHeadersEnabled={false}

@@ -102,7 +102,7 @@ class StoryList extends Component<Props, State> {
     renderStoryCard = (story:any) => {
         return (
             <Card
-                key={story.id}
+                key={"story_"+story.id}
                 containerStyle={styles.cardContainer}
                 wrapperStyle={styles.cardWrapper}
             >

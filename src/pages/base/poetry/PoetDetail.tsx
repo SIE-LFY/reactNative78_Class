@@ -94,7 +94,7 @@ class PoetDetail extends Component<Props, State> {
     return (
       <View style={styles.tagContainer}>
         {positions.map((position, index) => (
-          <View key={index} style={styles.tag}>
+          <View key={"position_"+index} style={styles.tag}>
             <Text style={styles.tagText}>{position}</Text>
           </View>
         ))}
@@ -156,7 +156,7 @@ class PoetDetail extends Component<Props, State> {
             {poetData.representativePoetry?.length > 0 && this.renderResumeSection('代表作品', 'book-outline',
               <View>
                 {poetData.representativePoetry.map((poem: string, index: number) => (
-                  <TouchableOpacity key={index} style={styles.poemItem} 
+                  <TouchableOpacity key={"poem_"+index} style={styles.poemItem} 
                     onPress={() => {
                       // 先判断是否有书名号，有则只取书名号部分内容，并去掉书名号
                       const poemName = poem.match(/《(.+?)》/)?.[1] || poem;

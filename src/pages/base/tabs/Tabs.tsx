@@ -124,7 +124,7 @@ function CustomTabBar({ state, descriptors, navigation }:any) {
 
                 return (
                     <TouchableOpacity
-                        key={route.key}
+                        key={"tabBar_"+route.key}
                         onPress={onPress}
                         style={[
                             styles.tabItem,

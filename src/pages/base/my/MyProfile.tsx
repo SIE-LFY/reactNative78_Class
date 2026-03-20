@@ -594,7 +594,7 @@ class UnloggedPersonalPage extends Component<Props, State> {
                 <View style={styles.featuresGrid}>
                     {features.map((feature, index) => (
                         <Card
-                            key={index}
+                            key={"feature_"+index}
                             containerStyle={[
                                 styles.featureCard,
                                 { borderTopColor: feature.color }
@@ -636,7 +636,7 @@ class UnloggedPersonalPage extends Component<Props, State> {
                 <Divider color="#F5F1E8" style={{ marginVertical: 15 }} />
 
                 {benefits.map((benefit, index) => (
-                    <View key={index} style={styles.benefitItem}>
+                    <View key={"benefit_"+index} style={styles.benefitItem}>
                         <View style={styles.benefitIcon}>
                             <Icon
                                 name={benefit.icon}
