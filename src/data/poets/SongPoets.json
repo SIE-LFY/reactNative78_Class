@@ -1,1 +1,3762 @@
-[]
+[
+  {
+    "name": "苏轼",
+    "dynasty": "北宋",
+    "courtesyName": "子瞻，又字和仲",
+    "birthAndDeath": "公元1037年—1101年",
+    "placeOfOrigin": "眉州眉山（今四川省眉山市）",
+    "officialPosition": [
+      "翰林学士",
+      "侍读学士",
+      "礼部尚书"
+    ],
+    "numberOfArticlesAndPoems": "诗存2700余首，词存360余首，文数千篇",
+    "historicalEvaluation": "北宋中期文坛领袖，宋代文学最高成就的代表。诗与黄庭坚并称‘苏黄’，开有宋一代诗歌新貌；词开豪放一派，与辛弃疾并称‘苏辛’；散文与欧阳修并称‘欧苏’，为‘唐宋八大家’之一；且擅书法，为‘宋四家’之一。在文人画领域亦有极高造诣。",
+    "lifeStory": "苏轼一生宦海浮沉，历经仁宗至徽宗五朝。嘉祐二年进士及第，曾任凤翔府判官等职。神宗时因反对王安石新法，自请外放，历任杭州通判，知密州、徐州、湖州。元丰二年因‘乌台诗案’被贬为黄州团练副使。哲宗即位后一度被召回京，任翰林学士等职，后又因政见不合外放杭州、颍州、扬州等地。晚年因新党执政，先后被贬至惠州、儋州。徽宗时遇赦北归，途中病逝于常州。其诗词文皆以豪放洒脱、机趣横生著称，蕴含深刻的人生哲理与超然物外的旷达情怀。",
+    "representativePoetry": [
+      "《饮湖上初晴后雨》",
+      "《题西林壁》",
+      "《惠崇春江晚景》"
+    ],
+    "representativeCi": [
+      "《念奴娇·赤壁怀古》",
+      "《水调歌头·明月几时有》",
+      "《定风波·莫听穿林打叶声》"
+    ],
+    "representativeProse": [
+      "《赤壁赋》",
+      "《后赤壁赋》",
+      "《记承天寺夜游》"
+    ]
+  },
+  {
+    "name": "辛弃疾",
+    "dynasty": "南宋",
+    "courtesyName": "幼安，号稼轩",
+    "birthAndDeath": "公元1140年—1207年",
+    "placeOfOrigin": "山东东路济南府历城县（今山东省济南市）",
+    "officialPosition": [
+      "枢密都承旨"
+    ],
+    "numberOfArticlesAndPoems": "词存620余首",
+    "historicalEvaluation": "南宋豪放派词人代表，与苏轼并称‘苏辛’。其词以雄浑豪放、慷慨悲壮著称，内容多抒发抗金报国之志与壮志难酬之愤，题材广阔，风格多样，极大地开拓了词境。",
+    "lifeStory": "辛弃疾生于金国占领区，青年时率众起义抗金，后归南宋。历任湖北、江西、湖南、福建、浙东等地安抚使等职，任内积极整顿地方军政，为北伐做准备。其抗金主张与当政的主和派不合，屡遭弹劾，曾长期落职闲居于江西上饶、铅山一带。晚年一度被起用，不久又罢归，终忧愤而卒。其词作‘横绝六合，扫空万古’，融汇了战争的体验、壮志的激情与田园的闲适。",
+    "representativePoetry": [
+      "《青玉案·元夕》",
+      "《永遇乐·京口北固亭怀古》",
+      "《破阵子·为陈同甫赋壮词以寄之》"
+    ]
+  },
+  {
+    "name": "李清照",
+    "dynasty": "两宋之交",
+    "courtesyName": "易安居士",
+    "birthAndDeath": "公元1084年—约1155年",
+    "placeOfOrigin": "齐州章丘（今山东省济南市章丘区）",
+    "officialPosition": [],
+    "numberOfArticlesAndPoems": "词存50余首，诗作少量",
+    "historicalEvaluation": "宋代婉约词派代表，被誉为‘千古第一才女’。其词作以婉约含蓄、细腻真挚见长，善用白描手法，语言清丽雅致。前期多写闺情闲趣，后期多抒身世飘零之悲，词境随人生境遇而变，对后世词坛影响深远。",
+    "lifeStory": "李清照生于书香门第，早年生活优渥，与丈夫赵明诚共同致力于金石书画的收藏与研究。靖康之变后，金兵南侵，她流落江南，途中珍藏大量散失。不久赵明诚病逝，她孤身漂泊，晚年境况凄凉。其词作以南渡为界，前期清新婉丽，如《如梦令》；后期哀婉凄苦，如《声声慢》。",
+    "representativePoetry": [
+      "《如梦令·常记溪亭日暮》",
+      "《一剪梅·红藕香残玉簟秋》",
+      "《声声慢·寻寻觅觅》"
+    ]
+  },
+  {
+    "name": "陆游",
+    "dynasty": "南宋",
+    "courtesyName": "务观，号放翁",
+    "birthAndDeath": "公元1125年—1210年",
+    "placeOfOrigin": "越州山阴（今浙江省绍兴市）",
+    "officialPosition": [
+      "宝章阁待制"
+    ],
+    "numberOfArticlesAndPoems": "诗存9300余首，词存130余首",
+    "historicalEvaluation": "南宋著名爱国诗人，与尤袤、杨万里、范成大并称‘中兴四大诗人’。其诗题材广泛，气势奔放，语言晓畅，以抒发抗金报国之志和反映民生疾苦的爱国诗篇最为突出。",
+    "lifeStory": "陆游生于北宋灭亡之际，自幼深受爱国思想熏陶。一生主张北伐抗金，屡遭主和派排挤。曾入蜀投身军旅生活，后官至严州知州，晚年罢职归隐山阴。其诗作数量宏富，贯穿始终的是强烈的爱国情怀。临终前所作《示儿》‘王师北定中原日，家祭无忘告乃翁’千古传诵。",
+    "representativePoetry": [
+      "《示儿》",
+      "《游山西村》",
+      "《十一月四日风雨大作》"
+    ]
+  },
+  {
+    "name": "柳永",
+    "dynasty": "北宋",
+    "courtesyName": "耆卿，原名三变",
+    "birthAndDeath": "约公元984年—约1053年",
+    "placeOfOrigin": "福建崇安（今福建省武夷山市）",
+    "officialPosition": [
+      "屯田员外郎"
+    ],
+    "numberOfArticlesAndPoems": "词存210余首",
+    "historicalEvaluation": "北宋婉约派代表词人，是首位对宋词进行全面革新的词人。他大量创作慢词，长于铺叙，善写都市繁华与羁旅离愁，语言通俗，音律谐婉，在当时流传极广，‘凡有井水处，即能歌柳词’。",
+    "lifeStory": "柳永早年屡试不第，便专注于填词，出入于汴京、苏杭等地的烟花巷陌。后于晚年中进士，历任地方小官，官至屯田员外郎。其词作多描写市井生活、男女情感与羁旅行役之苦，雅俗共赏。代表作《雨霖铃》‘今宵酒醒何处？杨柳岸晓风残月’是婉约词的名篇。",
+    "representativePoetry": [
+      "《雨霖铃·寒蝉凄切》",
+      "《望海潮·东南形胜》",
+      "《八声甘州·对潇潇暮雨洒江天》"
+    ]
+  },
+  {
+    "name": "欧阳修",
+    "dynasty": "北宋",
+    "courtesyName": "永叔，号醉翁、六一居士",
+    "birthAndDeath": "公元1007年—1072年",
+    "placeOfOrigin": "吉州庐陵永丰（今江西省吉安市永丰县）",
+    "officialPosition": [
+      "枢密副使",
+      "参知政事"
+    ],
+    "numberOfArticlesAndPoems": "诗存800余首，词存200余首，文数百篇",
+    "historicalEvaluation": "北宋文坛领袖，‘唐宋八大家’之一。在散文、诗、词、史传等方面均有很高成就。他继承韩愈古文运动的精神，开创了一代文风。其词作婉丽清新，散文平易晓畅，富于情韵。",
+    "lifeStory": "欧阳修幼年丧父，家贫而好学。天圣八年进士及第，曾任翰林学士、枢密副使、参知政事等要职。积极参与庆历新政，晚年思想趋于保守。他爱惜人才，曾巩、王安石、苏轼、苏辙等均出其门下。其散文《醉翁亭记》是千古名篇。",
+    "representativePoetry": [
+      "《蝶恋花·庭院深深深几许》",
+      "《生查子·元夕》",
+      "《醉翁亭记》"
+    ]
+  },
+  {
+    "name": "王安石",
+    "dynasty": "北宋",
+    "courtesyName": "介甫，号半山",
+    "birthAndDeath": "公元1021年—1086年",
+    "placeOfOrigin": "抚州临川（今江西省抚州市）",
+    "officialPosition": [
+      "同中书门下平章事"
+    ],
+    "numberOfArticlesAndPoems": "诗存1500余首，词存20余首",
+    "historicalEvaluation": "北宋政治家、文学家，‘唐宋八大家’之一。其诗‘学杜得其瘦硬’，长于说理与修辞，晚年诗风含蓄深沉、雅丽精绝，世称‘王荆公体’。散文逻辑严谨，笔力雄健。",
+    "lifeStory": "王安石庆历二年进士及第，早年任地方官多年，有治绩。熙宁年间两度拜相，推行变法，史称‘王安石变法’。变法遭到保守派强烈反对，最终失败，他晚年退居江宁。其诗文创作与政治生涯紧密相连，前期作品多言志，后期多写景抒怀。",
+    "representativePoetry": [
+      "《泊船瓜洲》",
+      "《登飞来峰》",
+      "《桂枝香·金陵怀古》"
+    ]
+  },
+  {
+    "name": "秦观",
+    "dynasty": "北宋",
+    "courtesyName": "少游，号淮海居士",
+    "birthAndDeath": "公元1049年—1100年",
+    "placeOfOrigin": "扬州高邮（今江苏省高邮市）",
+    "officialPosition": [
+      "国史院编修"
+    ],
+    "numberOfArticlesAndPoems": "词存100余首",
+    "historicalEvaluation": "北宋婉约派代表词人，为‘苏门四学士’之一。其词以婉约清丽、情韵兼胜著称，尤善描写男女恋情和身世之感，语言精美，意境凄婉，被后世誉为‘词坛婉约之宗’。",
+    "lifeStory": "秦观少有才名，但屡试不第，至36岁方中进士。曾因苏轼推荐任太学博士、国史院编修官。后因新旧党争屡遭贬谪，流放至郴州、雷州等地，最终病逝于藤州。其词多写离愁别恨与贬谪之悲，名句‘两情若是久长时，又岂在朝朝暮暮’传诵千古。",
+    "representativePoetry": [
+      "《鹊桥仙·纤云弄巧》",
+      "《踏莎行·郴州旅舍》",
+      "《浣溪沙·漠漠轻阴晚自开》"
+    ]
+  },
+  {
+    "name": "范仲淹",
+    "dynasty": "北宋",
+    "courtesyName": "希文",
+    "birthAndDeath": "公元989年—1052年",
+    "placeOfOrigin": "苏州吴县（今江苏省苏州市）",
+    "officialPosition": [
+      "参知政事"
+    ],
+    "numberOfArticlesAndPoems": "词存5首",
+    "historicalEvaluation": "北宋政治家、文学家。词作数量虽少，但境界开阔，风格豪放，突破了晚唐以来词的狭小题材，开启了宋代豪放词之先声。散文名篇《岳阳楼记》千古传诵。",
+    "lifeStory": "范仲淹幼年丧父，刻苦攻读。大中祥符八年进士及第，后官至参知政事。他发起‘庆历新政’，力图革新政治，但最终失败。其戍边期间所作《渔家傲》‘塞下秋来风景异’，首开边塞词之先河。其‘先天下之忧而忧，后天下之乐而乐’的胸怀为后世敬仰。",
+    "representativePoetry": [
+      "《渔家傲·秋思》",
+      "《苏幕遮·怀旧》",
+      "《岳阳楼记》"
+    ]
+  },
+  {
+    "name": "晏殊",
+    "dynasty": "北宋",
+    "courtesyName": "同叔",
+    "birthAndDeath": "公元991年—1055年",
+    "placeOfOrigin": "抚州临川（今江西省南昌市进贤县）",
+    "officialPosition": [
+      "同平章事兼枢密使"
+    ],
+    "numberOfArticlesAndPoems": "词存130余首",
+    "historicalEvaluation": "北宋婉约派代表词人。其词承袭南唐遗风，语言婉丽，音韵和谐，内容多写闲适生活和离愁别恨，但能于雍容华贵中见深挚之情。与其子晏几道合称‘二晏’。",
+    "lifeStory": "晏殊以神童入试，赐同进士出身。一生仕途顺遂，官至宰相。他善于发现和提拔人才，范仲淹、欧阳修等均出其门下。其词工于造语，名句‘无可奈何花落去，似曾相识燕归来’广为流传。",
+    "representativePoetry": [
+      "《浣溪沙·一曲新词酒一杯》",
+      "《蝶恋花·槛菊愁烟兰泣露》",
+      "《破阵子·燕子来时新社》"
+    ]
+  },
+  {
+    "name": "晏几道",
+    "dynasty": "北宋",
+    "courtesyName": "叔原，号小山",
+    "birthAndDeath": "约公元1038年—1110年",
+    "placeOfOrigin": "抚州临川（今江西省南昌市）",
+    "officialPosition": [
+      "开封府判官"
+    ],
+    "numberOfArticlesAndPoems": "词存250余首",
+    "historicalEvaluation": "北宋婉约派代表词人，晏殊第七子。与其父合称‘二晏’。其词多写悲欢离合，尤擅追忆往昔恋情，情感深挚，凄婉动人，在艺术上更显细腻含蓄。",
+    "lifeStory": "晏几道出身显赫，但晚年家道中落，生活坎坷。他性情孤傲，不慕权贵，一生沉于下僚。其词多回忆往昔繁华与歌女恋情，如‘当时明月在，曾照彩云归’，充满了今昔盛衰的感慨。",
+    "representativePoetry": [
+      "《临江仙·梦后楼台高锁》",
+      "《鹧鸪天·彩袖殷勤捧玉钟》",
+      "《阮郎归·天边金掌露成霜》"
+    ]
+  },
+  {
+    "name": "周邦彦",
+    "dynasty": "北宋",
+    "courtesyName": "美成，号清真居士",
+    "birthAndDeath": "公元1056年—1121年",
+    "placeOfOrigin": "钱塘（今浙江省杭州市）",
+    "officialPosition": [
+      "大晟府提举"
+    ],
+    "numberOfArticlesAndPoems": "词存180余首",
+    "historicalEvaluation": "北宋婉约词之集大成者，格律派的开山祖师。其词音律精严，章法缜密，语言典雅工丽，尤善铺叙，对南宋姜夔、吴文英等人影响巨大，被誉为‘词中老杜’。",
+    "lifeStory": "周邦彦少年时落魄不羁，后游学汴京。因献《汴都赋》得神宗赏识，被任命为太学正。徽宗时提举大晟府，负责整理古乐、创制新调。其词作多写闺情、羁旅，也有咏物之作，讲究法度和技巧。",
+    "representativePoetry": [
+      "《苏幕遮·燎沉香》",
+      "《六丑·蔷薇谢后作》",
+      "《兰陵王·柳》"
+    ]
+  },
+  {
+    "name": "姜夔",
+    "dynasty": "南宋",
+    "courtesyName": "尧章，号白石道人",
+    "birthAndDeath": "约公元1155年—约1221年",
+    "placeOfOrigin": "饶州鄱阳（今江西省鄱阳县）",
+    "officialPosition": [],
+    "numberOfArticlesAndPoems": "词存80余首",
+    "historicalEvaluation": "南宋格律派词人代表，精通音律，能自度曲。其词格调高旷空灵，语言清劲醇雅，意境幽冷，以‘清空骚雅’的独特风格在南宋词坛独树一帜。",
+    "lifeStory": "姜夔一生未仕，漂泊江湖，靠卖字和友人接济为生。他多才多艺，工诗词、通音律、善书法。其词作多咏物纪游、感时伤世，如《扬州慢》‘二十四桥仍在，波心荡，冷月无声’，寄托家国兴亡之慨。",
+    "representativePoetry": [
+      "《扬州慢·淮左名都》",
+      "《暗香·旧时月色》",
+      "《疏影·苔枝缀玉》"
+    ]
+  },
+  {
+    "name": "贺铸",
+    "dynasty": "北宋",
+    "courtesyName": "方回，号庆湖遗老",
+    "birthAndDeath": "公元1052年—1125年",
+    "placeOfOrigin": "卫州共城（今河南省辉县市）",
+    "officialPosition": [
+      "太平州通判"
+    ],
+    "numberOfArticlesAndPoems": "词存280余首",
+    "historicalEvaluation": "北宋词人。其词风格多样，兼具豪放与婉约之长。善于炼字，尤以描写闲愁著称，名句‘试问闲愁都几许？一川烟草，满城风絮，梅子黄时雨’广为传诵，人称‘贺梅子’。",
+    "lifeStory": "贺铸出身贵族，但性情耿介，不媚权贵，一生沉沦下僚。其词内容广泛，既有慷慨悲壮的豪放之作，也有婉约深情的爱情词。晚年退居苏州，校书自娱。",
+    "representativePoetry": [
+      "《青玉案·凌波不过横塘路》",
+      "《鹧鸪天·重过阊门万事非》",
+      "《六州歌头·少年侠气》"
+    ]
+  },
+  {
+    "name": "黄庭坚",
+    "dynasty": "北宋",
+    "courtesyName": "鲁直，号山谷道人、涪翁",
+    "birthAndDeath": "公元1045年—1105年",
+    "placeOfOrigin": "洪州分宁（今江西省九江市修水县）",
+    "officialPosition": [
+      "起居舍人"
+    ],
+    "numberOfArticlesAndPoems": "诗存1900余首，词存180余首",
+    "historicalEvaluation": "北宋诗人、书法家，‘苏门四学士’之首。诗与苏轼并称‘苏黄’，为江西诗派开山祖师。其诗讲究用典、炼字，提倡‘点铁成金’、‘夺胎换骨’，开创了独特的瘦硬诗风。书法为‘宋四家’之一。",
+    "lifeStory": "黄庭坚治平四年进士及第，历任地方官。他出于苏轼门下，诗名颇盛。后因新旧党争屡遭贬谪，卒于宜州贬所。其诗作在宋代影响极大，江西诗派绵延至今。",
+    "representativePoetry": [
+      "《登快阁》",
+      "《寄黄几复》",
+      "《清平乐·春归何处》"
+    ]
+  },
+  {
+    "name": "杨万里",
+    "dynasty": "南宋",
+    "courtesyName": "廷秀，号诚斋",
+    "birthAndDeath": "公元1127年—1206年",
+    "placeOfOrigin": "吉州吉水（今江西省吉水县）",
+    "officialPosition": [
+      "宝谟阁直学士"
+    ],
+    "numberOfArticlesAndPoems": "诗存4200余首",
+    "historicalEvaluation": "南宋诗人，‘中兴四大诗人’之一。其诗早年学江西诗派，后转而师法自然，创造出新鲜活泼、通俗晓畅的‘诚斋体’，以描写自然景物见长，极富情趣。",
+    "lifeStory": "杨万里绍兴二十四年进士及第，历任地方官。他主张抗金，性格刚直。晚年因不满权臣当道，罢官家居。其诗作数量丰富，多从日常生活与自然景观中取材，构思新巧，幽默诙谐。",
+    "representativePoetry": [
+      "《晓出净慈寺送林子方》",
+      "《小池》",
+      "《宿新市徐公店》"
+    ]
+  },
+  {
+    "name": "范成大",
+    "dynasty": "南宋",
+    "courtesyName": "致能，号石湖居士",
+    "birthAndDeath": "公元1126年—1193年",
+    "placeOfOrigin": "苏州吴县（今江苏省苏州市）",
+    "officialPosition": [
+      "参知政事"
+    ],
+    "numberOfArticlesAndPoems": "诗存1900余首",
+    "historicalEvaluation": "南宋诗人，‘中兴四大诗人’之一。其诗题材广泛，尤以反映农村生活的田园诗著称，使传统的田园诗注入了现实内容，赋以泥土和血汗的气息。",
+    "lifeStory": "范成大绍兴二十四年进士及第，曾出使金国，不畏强暴。晚年退居石湖，所作《四时田园杂兴》六十首，描绘了农村四季的生活场景，是其田园诗的代表作。",
+    "representativePoetry": [
+      "《四时田园杂兴》（其三十一）",
+      "《喜晴》",
+      "《横塘》"
+    ]
+  },
+  {
+    "name": "张孝祥",
+    "dynasty": "南宋",
+    "courtesyName": "安国，号于湖居士",
+    "birthAndDeath": "公元1132年—1170年",
+    "placeOfOrigin": "和州乌江（今安徽省和县）",
+    "officialPosition": [
+      "显谟阁直学士"
+    ],
+    "numberOfArticlesAndPoems": "词存220余首",
+    "historicalEvaluation": "南宋豪放派词人。其词风格豪迈，气势雄放，上承苏轼，下启辛弃疾。词中多抒发爱国情怀和政治感慨，亦不乏清丽婉约之作。",
+    "lifeStory": "张孝祥少年聪慧，绍兴二十四年状元及第。他力主抗金，曾因此遭秦桧陷害。秦桧死后被起用，历官地方，治有声绩。其词《念奴娇·过洞庭》意境高远，被誉为‘孤光自照，肝胆皆冰雪’。",
+    "representativePoetry": [
+      "《念奴娇·过洞庭》",
+      "《六州歌头·长淮望断》",
+      "《西江月·阻风山峰下》"
+    ]
+  },
+  {
+    "name": "陈亮",
+    "dynasty": "南宋",
+    "courtesyName": "同甫，号龙川",
+    "birthAndDeath": "公元1143年—1194年",
+    "placeOfOrigin": "婺州永康（今浙江省永康市）",
+    "officialPosition": [
+      "建康府判官"
+    ],
+    "numberOfArticlesAndPoems": "词存70余首",
+    "historicalEvaluation": "南宋思想家、文学家，永康学派创始人。其词气势豪纵，充满爱国激情，与辛弃疾唱和，风格相近，是辛派词人的重要代表。",
+    "lifeStory": "陈亮才气超迈，喜谈兵略，力主抗金，曾多次上书朝廷，但一生未得重用，屡次下狱。晚年状元及第，授官未就而卒。其词以议论为词，感情激越，如《念奴娇·登多景楼》。",
+    "representativePoetry": [
+      "《念奴娇·登多景楼》",
+      "《水调歌头·送章德茂大卿使虏》",
+      "《贺新郎·寄辛幼安和见怀韵》"
+    ]
+  },
+  {
+    "name": "刘克庄",
+    "dynasty": "南宋",
+    "courtesyName": "潜夫，号后村",
+    "birthAndDeath": "公元1187年—1269年",
+    "placeOfOrigin": "兴化军莆田（今福建省莆田市）",
+    "officialPosition": [
+      "工部尚书",
+      "焕章阁学士"
+    ],
+    "numberOfArticlesAndPoems": "诗存4000余首，词存260余首",
+    "historicalEvaluation": "南宋后期重要的辛派词人。其词继承了辛弃疾的豪放风格，并融入了议论化、散文化的特点，内容多写爱国情怀和对时局的忧虑。",
+    "lifeStory": "刘克庄出身世家，一生宦海沉浮，曾任地方官，晚年官至工部尚书。他关心国事，诗词中常流露出对南宋国势衰微的感慨。其词‘男儿西北有神州’气势豪迈。",
+    "representativePoetry": [
+      "《贺新郎·送陈真州子华》",
+      "《沁园春·梦孚若》",
+      "《玉楼春·戏林推》"
+    ]
+  },
+  {
+    "name": "吴文英",
+    "dynasty": "南宋",
+    "courtesyName": "君特，号梦窗",
+    "birthAndDeath": "约公元1200年—约1260年",
+    "placeOfOrigin": "四明（今浙江省宁波市）",
+    "officialPosition": [],
+    "numberOfArticlesAndPoems": "词存340余首",
+    "historicalEvaluation": "南宋格律派词人代表。其词承袭周邦彦，讲究格律、注重词藻，语言秾丽绵密，意象奇幻独特，意境幽邃，但有时失之晦涩，对后世词坛影响深远。",
+    "lifeStory": "吴文英一生未仕，长期往来于苏杭一带，以清客身份出入贾似道等权贵之门。其词多酬唱咏物、感旧怀人之作，词风密丽，代表作《莺啼序》为词史上最长的词调。",
+    "representativePoetry": [
+      "《风入松·听风听雨过清明》",
+      "《莺啼序·残寒正欺病酒》",
+      "《八声甘州·渺空烟四远》"
+    ]
+  },
+  {
+    "name": "张先",
+    "dynasty": "北宋",
+    "courtesyName": "子野",
+    "birthAndDeath": "公元990年—1078年",
+    "placeOfOrigin": "湖州乌程（今浙江省湖州市）",
+    "officialPosition": [
+      "都官郎中"
+    ],
+    "numberOfArticlesAndPoems": "词存165首",
+    "historicalEvaluation": "北宋婉约派词人，与柳永齐名。其词多写男女之情和诗酒闲愁，善于锤炼字句，因善用‘影’字（‘云破月来花弄影’、‘帘压卷花影’、‘堕飞絮无影’）世称‘张三影’。在词由小令向慢词的过渡中起重要作用[citation:3][citation:5]",
+    "lifeStory": "张先天圣八年进士及第，曾任吴江知县、渝州知州、都官郎中。晚年退居杭州、吴兴一带，常与苏轼等文人雅士交游唱和。其词作含蓄工巧，情韵浓郁，多反映士大夫的诗酒闲适生活和男女之情。",
+    "representativePoetry": [
+      "《天仙子·水调数声持酒听》",
+      "《醉垂鞭·双蝶绣罗裙》",
+      "《千秋岁·数声鶗鴂》"
+    ]
+  },
+  {
+    "name": "梅尧臣",
+    "dynasty": "北宋",
+    "courtesyName": "圣俞",
+    "birthAndDeath": "公元1002年—1060年",
+    "placeOfOrigin": "宣州宣城（今安徽宣城）",
+    "officialPosition": [
+      "国子监直讲",
+      "尚书都官员外郎"
+    ],
+    "numberOfArticlesAndPoems": "存诗2800余首",
+    "historicalEvaluation": "北宋诗人，与苏舜钦并称“苏梅”，开宋诗风气之先，被刘克庄誉为宋诗的开山祖师",
+    "lifeStory": "梅尧臣以恩荫入仕，历官州县，累迁国子监直讲、尚书都官员外郎。其诗主张“意新语工”，风格平淡含蓄，对纠正西昆体浮艳诗风起了重要作用。曾预修《唐书》，未奏而卒。欧阳修称其为“诗老”，自谓不及。",
+    "representativePoetry": [
+      "《汝坟贫女》",
+      "《田家语》",
+      "《鲁山山行》"
+    ]
+  },
+  {
+    "name": "苏舜钦",
+    "dynasty": "北宋",
+    "courtesyName": "子美",
+    "birthAndDeath": "公元1009年—1048年",
+    "placeOfOrigin": "梓州铜山（今四川中江）",
+    "officialPosition": [
+      "集贤校理",
+      "监进奏院"
+    ],
+    "numberOfArticlesAndPoems": "存诗200余首",
+    "historicalEvaluation": "北宋诗人，与梅尧臣并称“苏梅”，诗风豪放超迈，关心现实",
+    "lifeStory": "苏舜钦少以父荫补官，景祐元年进士。因支持范仲淹新政，被劾除名，退居苏州沧浪亭。其诗多反映社会现实，风格豪放，与梅尧臣共同推动了宋诗革新运动。",
+    "representativePoetry": [
+      "《庆州败》",
+      "《城南感怀呈永叔》",
+      "《淮中晚泊犊头》"
+    ]
+  },
+  {
+    "name": "王禹偁",
+    "dynasty": "北宋",
+    "courtesyName": "元之",
+    "birthAndDeath": "公元954年—1001年",
+    "placeOfOrigin": "济州钜野（今山东巨野）",
+    "officialPosition": [
+      "翰林学士"
+    ],
+    "numberOfArticlesAndPoems": "存诗500余首",
+    "historicalEvaluation": "北宋文学家，白体诗人代表，宋代最早提倡向杜甫、白居易学习的诗人",
+    "lifeStory": "王禹偁太平兴国八年进士，官至翰林学士。为人刚直敢言，三遭贬黜。其诗学白居易，关心民生疾苦，是宋初诗坛成就最高的诗人，对宋诗发展有重要影响。",
+    "representativePoetry": [
+      "《村行》",
+      "《对雪》",
+      "《畲田词》"
+    ]
+  },
+  {
+    "name": "林逋",
+    "dynasty": "北宋",
+    "courtesyName": "君复",
+    "birthAndDeath": "公元968年—1028年",
+    "placeOfOrigin": "杭州钱塘（今浙江杭州）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存诗300余首",
+    "historicalEvaluation": "北宋隐逸诗人，晚唐体代表，以咏梅诗闻名，谥号和靖先生",
+    "lifeStory": "林逋终身不仕不娶，隐居西湖孤山，种梅养鹤，人称“梅妻鹤子”。其诗多写隐逸生活和山水景物，风格清隽淡远。《山园小梅》中“疏影横斜水清浅，暗香浮动月黄昏”为千古咏梅绝唱。",
+    "representativePoetry": [
+      "《山园小梅》",
+      "《孤山寺端上人房写望》"
+    ]
+  },
+  {
+    "name": "杨亿",
+    "dynasty": "北宋",
+    "courtesyName": "大年",
+    "birthAndDeath": "公元974年—1020年",
+    "placeOfOrigin": "建州浦城（今福建浦城）",
+    "officialPosition": [
+      "翰林学士"
+    ],
+    "numberOfArticlesAndPoems": "存诗200余首",
+    "historicalEvaluation": "北宋文学家，西昆体代表诗人，主持编纂《册府元龟》",
+    "lifeStory": "杨亿十一岁以神童召试，授秘书省正字。真宗时官至翰林学士。与刘筠、钱惟演等唱和，编为《西昆酬唱集》，形成西昆体，词藻华丽，多用典故，风靡宋初三朝。",
+    "representativePoetry": [
+      "《泪》",
+      "《无题》"
+    ]
+  },
+  {
+    "name": "刘筠",
+    "dynasty": "北宋",
+    "courtesyName": "子仪",
+    "birthAndDeath": "公元971年—1031年",
+    "placeOfOrigin": "大名（今河北大名）",
+    "officialPosition": [
+      "翰林学士"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "北宋诗人，西昆体代表，与杨亿齐名",
+    "lifeStory": "刘筠咸平元年进士，历官翰林学士、知制诰。与杨亿、钱惟演等唱和，为西昆体主要作家。其诗工于对仗，辞藻华美。",
+    "representativePoetry": [
+      "《柳絮》"
+    ]
+  },
+  {
+    "name": "钱惟演",
+    "dynasty": "北宋",
+    "courtesyName": "希圣",
+    "birthAndDeath": "公元977年—1034年",
+    "placeOfOrigin": "杭州钱塘（今浙江杭州）",
+    "officialPosition": [
+      "枢密使"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "北宋诗人，西昆体代表，吴越王钱俶之子",
+    "lifeStory": "钱惟演为吴越王钱俶第十四子，入宋后历官枢密使、同中书门下平章事。与杨亿、刘筠等唱和，为西昆体重要作家。",
+    "representativePoetry": [
+      "《对竹思鹤》"
+    ]
+  },
+  {
+    "name": "谢逸",
+    "dynasty": "北宋",
+    "courtesyName": "无逸",
+    "birthAndDeath": "公元1068年—1112年",
+    "placeOfOrigin": "临川（今江西抚州）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存词60余首，诗数百首",
+    "historicalEvaluation": "北宋诗人、词人，江西诗派重要成员，与弟谢薖并称“二谢”",
+    "lifeStory": "谢逸屡举进士不第，以布衣终老。工诗词，为江西诗派代表，与黄庭坚、晁补之等交游。词作以婉约见长，有《溪堂词》传世。",
+    "representativePoetry": [
+      "《蝶恋花·豆蔻梢头春色浅》",
+      "《江神子·杏花村馆酒旗风》"
+    ]
+  },
+  {
+    "name": "谢薖",
+    "dynasty": "北宋",
+    "courtesyName": "幼槃",
+    "birthAndDeath": "公元1074年—1116年",
+    "placeOfOrigin": "临川（今江西抚州）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存诗数百首",
+    "historicalEvaluation": "北宋诗人，谢逸之弟，与兄并称“二谢”，江西诗派成员",
+    "lifeStory": "谢薖为谢逸之弟，亦以诗文名世，终身未仕。其诗学黄庭坚，风格清丽，与兄同为江西诗派重要作家。",
+    "representativePoetry": [
+      "《鸣鸠》"
+    ]
+  },
+  {
+    "name": "晁补之",
+    "dynasty": "北宋",
+    "courtesyName": "无咎",
+    "birthAndDeath": "公元1053年—1110年",
+    "placeOfOrigin": "济州钜野（今山东巨野）",
+    "officialPosition": [
+      "礼部郎中"
+    ],
+    "numberOfArticlesAndPoems": "存诗数百首，存词160余首",
+    "historicalEvaluation": "北宋文学家，“苏门四学士”之一，工诗词散文",
+    "lifeStory": "晁补之元丰二年进士，历官礼部郎中、知河中府等。文章温润典缛，为苏轼所称赏。词学东坡，风格豪放。有《鸡肋集》、《晁氏琴趣外篇》传世。",
+    "representativePoetry": [
+      "《摸鱼儿·东皋寓居》",
+      "《盐角儿·毫社观梅》"
+    ]
+  },
+  {
+    "name": "张耒",
+    "dynasty": "北宋",
+    "courtesyName": "文潜",
+    "birthAndDeath": "公元1054年—1114年",
+    "placeOfOrigin": "楚州淮阴（今江苏淮安）",
+    "officialPosition": [
+      "太常少卿"
+    ],
+    "numberOfArticlesAndPoems": "存诗2300余首",
+    "historicalEvaluation": "北宋诗人，“苏门四学士”之一，诗风平易舒坦",
+    "lifeStory": "张耒熙宁六年进士，历官太常少卿、知颍州等。其诗学白居易、张籍，平易流畅，不尚雕琢。与晁补之齐名，时称“晁张”。",
+    "representativePoetry": [
+      "《夜坐》",
+      "《秋日》"
+    ]
+  },
+  {
+    "name": "李之仪",
+    "dynasty": "北宋",
+    "courtesyName": "端叔",
+    "birthAndDeath": "公元1048年—1117年",
+    "placeOfOrigin": "沧州无棣（今山东无棣）",
+    "officialPosition": [
+      "枢密院编修"
+    ],
+    "numberOfArticlesAndPoems": "存词80余首",
+    "historicalEvaluation": "北宋词人，以《卜算子》闻名，苏轼门人",
+    "lifeStory": "李之仪元丰年间进士，历官枢密院编修、提举河东常平等。因坐党籍编管太平州，遂居姑熟。其词长于小令，清婉深挚，名句“我住长江头，君住长江尾”千古传诵。",
+    "representativePoetry": [
+      "《卜算子·我住长江头》",
+      "《临江仙·登凌歊台感怀》"
+    ]
+  },
+  {
+    "name": "毛滂",
+    "dynasty": "北宋",
+    "courtesyName": "泽民",
+    "birthAndDeath": "公元1056年—约1124年",
+    "placeOfOrigin": "衢州江山（今浙江江山）",
+    "officialPosition": [
+      "知秀州"
+    ],
+    "numberOfArticlesAndPoems": "存词200余首",
+    "historicalEvaluation": "北宋词人，以词受知于苏轼，词风清疏洒脱",
+    "lifeStory": "毛滂元祐年间为杭州法曹，以乐府词受知于苏轼，名声大振。历官武康知县、知秀州等。其词多写羁旅闲愁，自然洒脱。有《东堂词》传世。",
+    "representativePoetry": [
+      "《惜分飞·富阳僧舍作别语赠妓琼芳》",
+      "《玉楼春·己卯岁元日》"
+    ]
+  },
+  {
+    "name": "王观",
+    "dynasty": "北宋",
+    "courtesyName": "通叟",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "如皋（今江苏如皋）",
+    "officialPosition": [
+      "翰林学士"
+    ],
+    "numberOfArticlesAndPoems": "存词16首",
+    "historicalEvaluation": "北宋词人，其词风格清丽，以《卜算子·送鲍浩然之浙东》闻名",
+    "lifeStory": "王观嘉祐二年进士，累官翰林学士。因赋应制词忤太后，被谪，自号逐客。其词受柳永影响，但较之雅致。有《冠柳集》，已佚。",
+    "representativePoetry": [
+      "《卜算子·送鲍浩然之浙东》"
+    ]
+  },
+  {
+    "name": "万俟咏",
+    "dynasty": "北宋",
+    "courtesyName": "雅言",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "大晟府制撰"
+    ],
+    "numberOfArticlesAndPoems": "存词30余首",
+    "historicalEvaluation": "北宋词人，精通音律，与周邦彦等同在大晟府",
+    "lifeStory": "万俟咏自号词隐，崇宁年间充大晟府制撰，与周邦彦、田为等共同整理古音。其词讲究音律，语言典雅。",
+    "representativePoetry": [
+      "《长相思·雨》",
+      "《诉衷情·送春》"
+    ]
+  },
+  {
+    "name": "吕渭老",
+    "dynasty": "北宋",
+    "courtesyName": "圣求",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "秀州（今浙江嘉兴）",
+    "officialPosition": [
+      "朝士"
+    ],
+    "numberOfArticlesAndPoems": "存词130余首",
+    "historicalEvaluation": "北宋词人，词风婉媚，善写闺情",
+    "lifeStory": "吕渭老宣和末年在朝为官。其词多写男女之情，风格婉约，语言流丽。有《圣求词》传世。",
+    "representativePoetry": [
+      "《好事近·飞雪过江来》",
+      "《浣溪沙·烟柳濛濛鹊做巢》"
+    ]
+  },
+  {
+    "name": "叶梦得",
+    "dynasty": "南宋",
+    "courtesyName": "少蕴",
+    "birthAndDeath": "公元1077年—1148年",
+    "placeOfOrigin": "苏州吴县（今江苏苏州）",
+    "officialPosition": [
+      "户部尚书"
+    ],
+    "numberOfArticlesAndPoems": "存词100余首",
+    "historicalEvaluation": "南宋词人，南渡后词风转为豪放，开爱国词派先声",
+    "lifeStory": "叶梦得绍圣四年进士，南渡后官至户部尚书。其词以南渡为界，前期婉丽，后期简淡雄杰，多写家国之慨。有《石林词》。",
+    "representativePoetry": [
+      "《水调歌头·秋色渐将晚》",
+      "《点绛唇·绍兴乙卯登绝顶小亭》"
+    ]
+  },
+  {
+    "name": "陈与义",
+    "dynasty": "南宋",
+    "courtesyName": "去非",
+    "birthAndDeath": "公元1090年—1138年",
+    "placeOfOrigin": "洛阳（今河南洛阳）",
+    "officialPosition": [
+      "参知政事"
+    ],
+    "numberOfArticlesAndPoems": "存诗600余首，存词20余首",
+    "historicalEvaluation": "南宋诗人，江西诗派代表，诗风悲壮苍凉，开南宋爱国诗先声",
+    "lifeStory": "陈与义政和三年进士，南渡后官至参知政事。其诗学杜甫，尤擅七律，南渡后诗风慷慨悲凉。有《简斋集》。",
+    "representativePoetry": [
+      "《临江仙·夜登小阁忆洛中旧游》",
+      "《伤春》",
+      "《牡丹》"
+    ]
+  },
+  {
+    "name": "向子諲",
+    "dynasty": "南宋",
+    "courtesyName": "伯恭",
+    "birthAndDeath": "公元1085年—1152年",
+    "placeOfOrigin": "临江（今江西清江）",
+    "officialPosition": [
+      "户部侍郎"
+    ],
+    "numberOfArticlesAndPoems": "存词170余首",
+    "historicalEvaluation": "南宋词人，自号芗林居士，词风南渡后多感慨",
+    "lifeStory": "向子諲以恩荫入仕，南渡后知潭州，官至户部侍郎。其词以南渡为界，前期多写闺情，后期多写故国之思。有《酒边词》。",
+    "representativePoetry": [
+      "《秦楼月·芳菲歇》",
+      "《阮郎归·绍兴乙卯大雪行鄱阳道中》"
+    ]
+  },
+  {
+    "name": "蔡伸",
+    "dynasty": "南宋",
+    "courtesyName": "伸道",
+    "birthAndDeath": "公元1088年—1156年",
+    "placeOfOrigin": "莆田（今福建莆田）",
+    "officialPosition": [
+      "左中大夫"
+    ],
+    "numberOfArticlesAndPoems": "存词170余首",
+    "historicalEvaluation": "南宋词人，蔡襄之孙，词风婉约",
+    "lifeStory": "蔡伸宣和中官彭城倅，历左中大夫。其词多写离愁别绪，风格婉丽。有《友古词》。",
+    "representativePoetry": [
+      "《苏武慢·雁落平沙》"
+    ]
+  },
+  {
+    "name": "刘一止",
+    "dynasty": "南宋",
+    "courtesyName": "行简",
+    "birthAndDeath": "公元1078年—1161年",
+    "placeOfOrigin": "湖州归安（今浙江湖州）",
+    "officialPosition": [
+      "给事中"
+    ],
+    "numberOfArticlesAndPoems": "存诗数百首，存词40余首",
+    "historicalEvaluation": "南宋诗人、词人，以文章知名",
+    "lifeStory": "刘一止宣和三年进士，绍兴中官监察御史，累迁给事中。其诗清丽，词亦婉约。有《苕溪词》。",
+    "representativePoetry": [
+      "《喜迁莺·晓行》"
+    ]
+  },
+  {
+    "name": "赵长卿",
+    "dynasty": "南宋",
+    "courtesyName": "无",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "南丰（今江西南丰）",
+    "officialPosition": [
+      "宗室"
+    ],
+    "numberOfArticlesAndPoems": "存词300余首",
+    "historicalEvaluation": "南宋词人，自号仙源居士，词作数量丰富",
+    "lifeStory": "赵长卿为宋宗室，生平不详。其词多写风花雪月，通俗流畅。有《惜香乐府》十卷。",
+    "representativePoetry": [
+      "《临江仙·暮春》"
+    ]
+  },
+  {
+    "name": "康与之",
+    "dynasty": "南宋",
+    "courtesyName": "伯可",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "滑州（今河南滑县）",
+    "officialPosition": [
+      "郎中"
+    ],
+    "numberOfArticlesAndPoems": "存词30余首",
+    "historicalEvaluation": "南宋词人，渡江初以词受知于高宗，词风婉丽",
+    "lifeStory": "康与之建炎初上《中兴十策》，有名于时。后以词受知高宗，官郎中。其词多写宫廷生活，风格婉丽。",
+    "representativePoetry": [
+      "《长相思·游西湖》",
+      "《满江红·杜鹃》"
+    ]
+  },
+  {
+    "name": "程垓",
+    "dynasty": "南宋",
+    "courtesyName": "正伯",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "眉山（今四川眉山）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词150余首",
+    "historicalEvaluation": "南宋词人，其词受苏轼影响，风格清丽",
+    "lifeStory": "程垓生平不详，其词集名《书舟雅词》，多写羁旅行役，风格婉约。",
+    "representativePoetry": [
+      "《水龙吟·夜来风雨匆匆》"
+    ]
+  },
+  {
+    "name": "张镃",
+    "dynasty": "南宋",
+    "courtesyName": "功甫",
+    "birthAndDeath": "公元1153年—约1211年",
+    "placeOfOrigin": "西秦（今陕西）",
+    "officialPosition": [
+      "奉议郎"
+    ],
+    "numberOfArticlesAndPoems": "存词80余首",
+    "historicalEvaluation": "南宋词人，与姜夔交游，词风清丽",
+    "lifeStory": "张镃为张俊之曾孙，官奉议郎。其词清丽可诵，有《玉照堂词》。",
+    "representativePoetry": [
+      "《满庭芳·促织儿》"
+    ]
+  },
+  {
+    "name": "刘过",
+    "dynasty": "南宋",
+    "courtesyName": "改之",
+    "birthAndDeath": "公元1154年—1206年",
+    "placeOfOrigin": "吉州太和（今江西泰和）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存词80余首",
+    "historicalEvaluation": "南宋词人，辛派词人代表，与辛弃疾交游，词风豪放",
+    "lifeStory": "刘过四次应举不中，流落江湖间，与陆游、辛弃疾、陈亮等交游。其词多写抗金报国之志，风格豪放。有《龙洲词》。",
+    "representativePoetry": [
+      "《沁园春·斗酒彘肩》",
+      "《唐多令·芦叶满汀洲》"
+    ]
+  },
+  {
+    "name": "张辑",
+    "dynasty": "南宋",
+    "courtesyName": "宗瑞",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "鄱阳（今江西鄱阳）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词40余首",
+    "historicalEvaluation": "南宋词人，受姜夔影响，词风清雅",
+    "lifeStory": "张辑生平不详，其词有《东泽绮语债》，多写江湖之趣。",
+    "representativePoetry": [
+      "《月上瓜洲·南徐多景楼作》"
+    ]
+  },
+  {
+    "name": "黄机",
+    "dynasty": "南宋",
+    "courtesyName": "几仲",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "东阳（今浙江东阳）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词90余首",
+    "historicalEvaluation": "南宋词人，辛派词人，词风豪放",
+    "lifeStory": "黄机尝仕宦，与岳珂唱和。其词学辛弃疾，多写报国情怀。有《竹斋诗余》。",
+    "representativePoetry": [
+      "《霜天晓角·仪真江上夜泊》"
+    ]
+  },
+  {
+    "name": "卢祖皋",
+    "dynasty": "南宋",
+    "courtesyName": "申之",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "永嘉（今浙江温州）",
+    "officialPosition": [
+      "军器少监"
+    ],
+    "numberOfArticlesAndPoems": "存词20余首",
+    "historicalEvaluation": "南宋词人，楼钥之甥，词风婉约",
+    "lifeStory": "卢祖皋庆元年间进士，嘉定中为军器少监。其词婉约清丽，有《蒲江词》。",
+    "representativePoetry": [
+      "《江城子·画楼帘幕卷新晴》"
+    ]
+  },
+  {
+    "name": "高观国",
+    "dynasty": "南宋",
+    "courtesyName": "宾王",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "山阴（今浙江绍兴）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存词100余首",
+    "historicalEvaluation": "南宋词人，与史达祖齐名，词风工整",
+    "lifeStory": "高观国生平不详，与史达祖同时，常相唱和。其词工于咏物，格律严谨。有《竹屋痴语》。",
+    "representativePoetry": [
+      "《少年游·草》",
+      "《齐天乐·中秋夜怀梅溪》"
+    ]
+  },
+  {
+    "name": "汪莘",
+    "dynasty": "南宋",
+    "courtesyName": "叔耕",
+    "birthAndDeath": "公元1155年—1227年",
+    "placeOfOrigin": "休宁（今安徽休宁）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存诗数百首，存词60余首",
+    "historicalEvaluation": "南宋诗人、词人，自号方壶居士，多写隐逸生活",
+    "lifeStory": "汪莘嘉定年间曾三上书言事，不报，后筑室柳溪，隐居以终。其诗词多写隐逸情怀。有《方壶存稿》。",
+    "representativePoetry": [
+      "《沁园春·忆黄山》"
+    ]
+  },
+  {
+    "name": "赵以夫",
+    "dynasty": "南宋",
+    "courtesyName": "川父",
+    "birthAndDeath": "公元1189年—1256年",
+    "placeOfOrigin": "长乐（今福建长乐）",
+    "officialPosition": [
+      "知漳州"
+    ],
+    "numberOfArticlesAndPoems": "存词30余首",
+    "historicalEvaluation": "南宋词人，有《虚斋乐府》",
+    "lifeStory": "赵以夫端平年间知漳州，历官侍郎。其词婉约，与姜夔、吴文英同时。",
+    "representativePoetry": [
+      "《扬州慢·琼花》"
+    ]
+  },
+  {
+    "name": "洪瑹",
+    "dynasty": "南宋",
+    "courtesyName": "叔玙",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词20余首",
+    "historicalEvaluation": "南宋词人，自号空同词客",
+    "lifeStory": "洪瑹生平不详，其词婉约清丽，有《空同词》。",
+    "representativePoetry": [
+      "《菩萨蛮·宿水口》"
+    ]
+  },
+  {
+    "name": "陈允平",
+    "dynasty": "南宋",
+    "courtesyName": "君衡",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "明州（今浙江宁波）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词200余首",
+    "historicalEvaluation": "南宋词人，与周密、王沂孙齐名，词风清丽",
+    "lifeStory": "陈允平宋末尝为教官，入元不仕。其词多咏物之作，清丽婉约。有《日湖渔唱》。",
+    "representativePoetry": [
+      "《唐多令·秋暮有感》"
+    ]
+  },
+  {
+    "name": "石孝友",
+    "dynasty": "南宋",
+    "courtesyName": "次仲",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "南昌（今江西南昌）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词150余首",
+    "historicalEvaluation": "南宋词人，其词通俗晓畅，多用俚语",
+    "lifeStory": "石孝友生平不详，其词集名《金谷遗音》，风格通俗，多用方言。",
+    "representativePoetry": [
+      "《卜算子·见也如何暮》"
+    ]
+  },
+  {
+    "name": "魏夫人",
+    "dynasty": "北宋",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "襄阳（今湖北襄阳）",
+    "officialPosition": [
+      "丞相曾布之妻"
+    ],
+    "numberOfArticlesAndPoems": "存词10余首",
+    "historicalEvaluation": "北宋女词人，与李清照同时，词风婉约",
+    "lifeStory": "魏夫人为丞相曾布之妻，封鲁国夫人。其词婉约含蓄，朱熹曾称其词“富于词”。",
+    "representativePoetry": [
+      "《菩萨蛮·溪山掩映斜阳里》"
+    ]
+  },
+  {
+    "name": "朱淑真",
+    "dynasty": "南宋",
+    "courtesyName": "幽栖居士",
+    "birthAndDeath": "约公元1135年—约1180年",
+    "placeOfOrigin": "钱塘（今浙江杭州）",
+    "officialPosition": [
+      "女诗人"
+    ],
+    "numberOfArticlesAndPoems": "存诗300余首，存词30余首",
+    "historicalEvaluation": "南宋女诗人，与李清照齐名，其诗词多写爱情不幸",
+    "lifeStory": "朱淑真生于仕宦家庭，相传因婚嫁不满，抑郁而终。其诗词多写闺怨，情感真挚，语言流丽。有《断肠集》。",
+    "representativePoetry": [
+      "《蝶恋花·送春》",
+      "《生查子·元夕》",
+      "《落花》"
+    ]
+  },
+  {
+    "name": "岳飞",
+    "dynasty": "南宋",
+    "courtesyName": "鹏举",
+    "birthAndDeath": "公元1103年—1142年",
+    "placeOfOrigin": "相州汤阴（今河南汤阴）",
+    "officialPosition": [
+      "枢密副使"
+    ],
+    "numberOfArticlesAndPoems": "存词3首",
+    "historicalEvaluation": "南宋抗金名将，民族英雄，词作充满爱国激情",
+    "lifeStory": "岳飞出身寒微，二十岁从军，身经百战，屡建奇功。绍兴十年大破金兵于郾城，进军朱仙镇。被赵构、秦桧以“莫须有”罪名杀害。其词仅存三首，但《满江红》千古传诵，充满爱国激情。",
+    "representativePoetry": [
+      "《满江红·怒发冲冠》",
+      "《小重山·昨夜寒蛩不住鸣》"
+    ]
+  },
+  {
+    "name": "李纲",
+    "dynasty": "南宋",
+    "courtesyName": "伯纪",
+    "birthAndDeath": "公元1083年—1140年",
+    "placeOfOrigin": "邵武（今福建邵武）",
+    "officialPosition": [
+      "宰相"
+    ],
+    "numberOfArticlesAndPoems": "存词50余首",
+    "historicalEvaluation": "南宋抗金名相，政治家、词人",
+    "lifeStory": "李纲政和二年进士，靖康元年金兵围汴京，力主抗战，为亲征行营使。高宗即位后一度为相，不久被贬。其词多写爱国情怀。",
+    "representativePoetry": [
+      "《六么令·次韵和贺方回金陵怀古》"
+    ]
+  },
+  {
+    "name": "赵师侠",
+    "dynasty": "南宋",
+    "courtesyName": "介之",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "新淦（今江西新干）",
+    "officialPosition": [
+      "江华郡丞"
+    ],
+    "numberOfArticlesAndPoems": "存词150余首",
+    "historicalEvaluation": "南宋词人，其词多写山水闲情",
+    "lifeStory": "赵师侠淳熙年间进士，曾官江华郡丞。其词多写山水景物和闲适生活，风格清雅。有《坦庵词》。",
+    "representativePoetry": [
+      "《鹧鸪天·豫章大阅》"
+    ]
+  },
+  {
+    "name": "周紫芝",
+    "dynasty": "南宋",
+    "courtesyName": "少隐",
+    "birthAndDeath": "公元1082年—1155年",
+    "placeOfOrigin": "宣州（今安徽宣城）",
+    "officialPosition": [
+      "枢密院编修"
+    ],
+    "numberOfArticlesAndPoems": "存诗数千首，存词150余首",
+    "historicalEvaluation": "南宋诗人、词人，其词清丽婉约",
+    "lifeStory": "周紫芝绍兴年间进士，历官枢密院编修、知兴国军。其诗词多写闲适生活，语言清丽。有《竹坡词》。",
+    "representativePoetry": [
+      "《踏莎行·情似游丝》"
+    ]
+  },
+  {
+    "name": "杨无咎",
+    "dynasty": "南宋",
+    "courtesyName": "补之",
+    "birthAndDeath": "公元1097年—1171年",
+    "placeOfOrigin": "清江（今江西樟树）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存词170余首",
+    "historicalEvaluation": "南宋词人、画家，以咏梅词见长",
+    "lifeStory": "杨无咎号逃禅老人，高宗时因不附秦桧，累征不起。善画梅，词亦多咏梅之作。有《逃禅词》。",
+    "representativePoetry": [
+      "《柳梢青·茅舍疏篱》"
+    ]
+  },
+  {
+    "name": "戴复古",
+    "dynasty": "南宋",
+    "courtesyName": "式之",
+    "birthAndDeath": "公元1167年—约1248年",
+    "placeOfOrigin": "台州黄岩（今浙江黄岩）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存诗900余首，存词40余首",
+    "historicalEvaluation": "南宋江湖诗派代表诗人，师从陆游，诗风质朴",
+    "lifeStory": "戴复古一生未仕，浪游江湖，长达四十年。其诗词多写民生疾苦和爱国情怀，语言质朴。有《石屏诗集》。",
+    "representativePoetry": [
+      "《柳梢青·岳阳楼》",
+      "《江村晚眺》"
+    ]
+  },
+  {
+    "name": "汪元量",
+    "dynasty": "南宋末",
+    "courtesyName": "大有",
+    "birthAndDeath": "公元1241年—约1317年",
+    "placeOfOrigin": "钱塘（今浙江杭州）",
+    "officialPosition": [
+      "宫廷琴师"
+    ],
+    "numberOfArticlesAndPoems": "存诗数百首，存词50余首",
+    "historicalEvaluation": "南宋遗民诗人，以诗记宋亡之痛，人称“诗史”",
+    "lifeStory": "汪元量原为南宋宫廷琴师，宋亡随三宫被掳北上，后为道士南归。其诗词多写亡国之痛，情感沉痛。有《水云集》。",
+    "representativePoetry": [
+      "《湖州歌》",
+      "《钱塘歌》"
+    ]
+  },
+  {
+    "name": "谢翱",
+    "dynasty": "南宋末",
+    "courtesyName": "皋羽",
+    "birthAndDeath": "公元1249年—1295年",
+    "placeOfOrigin": "福州长溪（今福建霞浦）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存诗200余首",
+    "historicalEvaluation": "南宋遗民诗人，文天祥部将，诗风奇崛",
+    "lifeStory": "谢翱曾从文天祥抗元，任咨议参军。宋亡不仕，漫游两浙以终。其诗多写亡国之痛，风格奇崛。",
+    "representativePoetry": [
+      "《登西台恸哭记》",
+      "《秋夜词》"
+    ]
+  },
+  {
+    "name": "林景熙",
+    "dynasty": "南宋末",
+    "courtesyName": "德旸",
+    "birthAndDeath": "公元1242年—1310年",
+    "placeOfOrigin": "温州平阳（今浙江平阳）",
+    "officialPosition": [
+      "从政郎"
+    ],
+    "numberOfArticlesAndPoems": "存诗300余首",
+    "historicalEvaluation": "南宋遗民诗人，与谢翱、汪元量并称宋末三大家",
+    "lifeStory": "林景熙咸淳七年进士，宋亡不仕，隐居家乡。其诗多写故国之思，风格沉郁。",
+    "representativePoetry": [
+      "《山窗新糊有故朝封事稿阅之有感》"
+    ]
+  },
+  {
+    "name": "张炎",
+    "dynasty": "南宋末",
+    "courtesyName": "叔夏",
+    "birthAndDeath": "公元1248年—约1320年",
+    "placeOfOrigin": "临安（今浙江杭州）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存词300余首",
+    "historicalEvaluation": "南宋词人、词论家，宋末四大家之一，著有《词源》",
+    "lifeStory": "张炎为南宋名将张俊之后，宋亡后家道中落，流落以终。其词多写故国之思，风格清雅。所著《词源》是宋代重要词学理论著作。",
+    "representativePoetry": [
+      "《高阳台·西湖春感》",
+      "《解连环·孤雁》"
+    ]
+  },
+  {
+    "name": "严羽",
+    "dynasty": "南宋",
+    "courtesyName": "仪卿",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "邵武（今福建邵武）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存诗100余首",
+    "historicalEvaluation": "南宋文学批评家，著有《沧浪诗话》，影响深远",
+    "lifeStory": "严羽一生未仕，隐居不仕。所著《沧浪诗话》以禅喻诗，提倡“妙悟”，对明清诗学影响巨大。",
+    "representativePoetry": [
+      "《沧浪诗话》"
+    ]
+  },
+  {
+    "name": "陈师道",
+    "dynasty": "北宋",
+    "courtesyName": "履常",
+    "birthAndDeath": "公元1053年—1102年",
+    "placeOfOrigin": "徐州彭城（今江苏徐州）",
+    "officialPosition": [
+      "秘书省正字"
+    ],
+    "numberOfArticlesAndPoems": "存诗400余首，存词50余首",
+    "historicalEvaluation": "北宋诗人，江西诗派代表，与黄庭坚并称“黄陈”，诗风简古",
+    "lifeStory": "陈师道早年受业于曾巩，后得苏轼赏识。一生清贫自守，官至秘书省正字。其诗学黄庭坚，以苦吟著称，风格简古。有《后山集》、《后山词》传世。",
+    "representativePoetry": [
+      "《别三子》",
+      "《示三子》",
+      "《绝句·书当快意读易尽》"
+    ]
+  },
+  {
+    "name": "李廌",
+    "dynasty": "北宋",
+    "courtesyName": "方叔",
+    "birthAndDeath": "公元1059年—1109年",
+    "placeOfOrigin": "华州（今陕西华县）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存词4首",
+    "historicalEvaluation": "北宋文学家，“苏门六君子”之一，以文章知名",
+    "lifeStory": "李廌少以文谒苏轼，甚得赏识，与黄庭坚、秦观等交游。然屡试不第，终身未仕，家贫而好学。有《济南集》。",
+    "representativePoetry": [
+      "《虞美人·玉阑干外清江浦》"
+    ]
+  },
+  {
+    "name": "王令",
+    "dynasty": "北宋",
+    "courtesyName": "逢原",
+    "birthAndDeath": "公元1032年—1059年",
+    "placeOfOrigin": "元城（今河北大名）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存诗480余首",
+    "historicalEvaluation": "北宋诗人，王安石推重其才，诗风奇崛豪放",
+    "lifeStory": "王令少时孤贫，力学不倦。王安石见其诗而奇之，妻以夫人之妹。其诗多反映民生疾苦，风格奇崛。惜英年早逝，年仅二十八。有《广陵集》。",
+    "representativePoetry": [
+      "《暑旱苦热》",
+      "《送春》"
+    ]
+  },
+  {
+    "name": "唐庚",
+    "dynasty": "北宋",
+    "courtesyName": "子西",
+    "birthAndDeath": "公元1070年—1120年",
+    "placeOfOrigin": "眉州丹棱（今四川丹棱）",
+    "officialPosition": [
+      "提举京畿常平"
+    ],
+    "numberOfArticlesAndPoems": "存诗数百首",
+    "historicalEvaluation": "北宋诗人，与苏轼同乡，人称“小东坡”，诗风简练",
+    "lifeStory": "唐庚绍圣年间进士，历官州县，后入为宗子博士。其诗文深受苏轼影响，风格简练。有《唐子西集》。",
+    "representativePoetry": [
+      "《春日郊外》",
+      "《栖禅暮归书所见》"
+    ]
+  },
+  {
+    "name": "韩驹",
+    "dynasty": "北宋",
+    "courtesyName": "子苍",
+    "birthAndDeath": "公元1080年—1135年",
+    "placeOfOrigin": "仙井监（今四川仁寿）",
+    "officialPosition": [
+      "中书舍人"
+    ],
+    "numberOfArticlesAndPoems": "存诗数百首",
+    "historicalEvaluation": "北宋诗人，江西诗派代表，诗风清丽",
+    "lifeStory": "韩驹政和年间赐进士出身，历官中书舍人。其诗学黄庭坚，为江西诗派重要作家。有《陵阳集》。",
+    "representativePoetry": [
+      "《夜泊宁陵》"
+    ]
+  },
+  {
+    "name": "徐俯",
+    "dynasty": "北宋",
+    "courtesyName": "师川",
+    "birthAndDeath": "公元1075年—1141年",
+    "placeOfOrigin": "洪州分宁（今江西修水）",
+    "officialPosition": [
+      "参知政事"
+    ],
+    "numberOfArticlesAndPoems": "存词17首",
+    "historicalEvaluation": "北宋诗人，黄庭坚外甥，江西诗派成员",
+    "lifeStory": "徐俯为黄庭坚外甥，七岁能诗，为舅氏所奇。南渡后官至参知政事。其诗早年学黄庭坚，晚年不拘一格。",
+    "representativePoetry": [
+      "《春游湖》"
+    ]
+  },
+  {
+    "name": "汪藻",
+    "dynasty": "南宋",
+    "courtesyName": "彦章",
+    "birthAndDeath": "公元1079年—1154年",
+    "placeOfOrigin": "饶州德兴（今江西德兴）",
+    "officialPosition": [
+      "显谟阁学士"
+    ],
+    "numberOfArticlesAndPoems": "存诗数百首，存词4首",
+    "historicalEvaluation": "南宋文学家，工骈文，诗学苏轼",
+    "lifeStory": "汪藻崇宁二年进士，南渡后历官显谟阁学士、知湖州等。其四六文为南宋之冠，诗学苏轼，清丽典雅。有《浮溪集》。",
+    "representativePoetry": [
+      "《点绛唇·新月娟娟》"
+    ]
+  },
+  {
+    "name": "王庭珪",
+    "dynasty": "南宋",
+    "courtesyName": "民瞻",
+    "birthAndDeath": "公元1080年—1172年",
+    "placeOfOrigin": "吉州安福（今江西安福）",
+    "officialPosition": [
+      "直敷文阁"
+    ],
+    "numberOfArticlesAndPoems": "存诗数百首",
+    "historicalEvaluation": "南宋诗人，因送胡铨诗触怒秦桧，流放夜郎",
+    "lifeStory": "王庭珪政和年间进士，曾任茶陵丞。胡铨上书乞斩秦桧被贬，他作诗送行，语涉讥刺，被流放夜郎。秦桧死后召还，年九十余卒。",
+    "representativePoetry": [
+      "《送胡邦衡之新州贬所》"
+    ]
+  },
+  {
+    "name": "王灼",
+    "dynasty": "南宋",
+    "courtesyName": "晦叔",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "遂宁（今四川遂宁）",
+    "officialPosition": [
+      "幕职"
+    ],
+    "numberOfArticlesAndPoems": "存诗数百首，词学著作《碧鸡漫志》",
+    "historicalEvaluation": "南宋词论家、诗人，所著《碧鸡漫志》为重要词学文献",
+    "lifeStory": "王灼绍兴年间曾为幕职，生平不详。所著《碧鸡漫志》五卷，考证词调源流，论述词学理论，对后世影响深远。",
+    "representativePoetry": [
+      "《碧鸡漫志》（词学著作）"
+    ]
+  },
+  {
+    "name": "吴儆",
+    "dynasty": "南宋",
+    "courtesyName": "益恭",
+    "birthAndDeath": "公元1125年—1183年",
+    "placeOfOrigin": "休宁（今安徽休宁）",
+    "officialPosition": [
+      "知州"
+    ],
+    "numberOfArticlesAndPoems": "存词30余首",
+    "historicalEvaluation": "南宋词人，与朱熹友善，词风清雅",
+    "lifeStory": "吴儆绍兴二十七年进士，历官知州。与朱熹交游，理学素养深厚。其词清雅可诵。有《竹洲集》。",
+    "representativePoetry": [
+      "《西江月·山色不随春老》"
+    ]
+  },
+  {
+    "name": "李处全",
+    "dynasty": "南宋",
+    "courtesyName": "粹伯",
+    "birthAndDeath": "公元1131年—1189年",
+    "placeOfOrigin": "徐州丰县（今江苏丰县）",
+    "officialPosition": [
+      "殿中侍御史"
+    ],
+    "numberOfArticlesAndPoems": "存词40余首",
+    "historicalEvaluation": "南宋词人，其词多写羁旅闲愁",
+    "lifeStory": "李处全绍兴三十年进士，历官殿中侍御史。其词婉约清丽。有《晦庵词》。",
+    "representativePoetry": [
+      "《水调歌头·冒大风渡沙子》"
+    ]
+  },
+  {
+    "name": "赵彦端",
+    "dynasty": "南宋",
+    "courtesyName": "德庄",
+    "birthAndDeath": "公元1121年—1175年",
+    "placeOfOrigin": "鄱阳（今江西鄱阳）",
+    "officialPosition": [
+      "直宝文阁"
+    ],
+    "numberOfArticlesAndPoems": "存词150余首",
+    "historicalEvaluation": "南宋词人，其词婉约清丽，曾受宋孝宗称赞",
+    "lifeStory": "赵彦端绍兴八年进士，历官直宝文阁、知建宁府。其词婉约清丽，名句“波底夕阳红湿”为孝宗所称赏。有《介庵词》。",
+    "representativePoetry": [
+      "《点绛唇·途中逢管倅》",
+      "《谒金门·休相忆》"
+    ]
+  },
+  {
+    "name": "王质",
+    "dynasty": "南宋",
+    "courtesyName": "景文",
+    "birthAndDeath": "公元1135年—1189年",
+    "placeOfOrigin": "兴国（今江西兴国）",
+    "officialPosition": [
+      "枢密院编修"
+    ],
+    "numberOfArticlesAndPoems": "存诗数百首，存词70余首",
+    "historicalEvaluation": "南宋诗人、词人，其词多写山水闲情",
+    "lifeStory": "王质绍兴三十年进士，历官枢密院编修。其诗词多写山水田园，风格清旷。有《雪山集》、《雪山词》。",
+    "representativePoetry": [
+      "《山行即事》",
+      "《江城子·细风吹起翠田田》"
+    ]
+  },
+  {
+    "name": "沈端节",
+    "dynasty": "南宋",
+    "courtesyName": "约之",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "吴兴（今浙江湖州）",
+    "officialPosition": [
+      "知芜湖"
+    ],
+    "numberOfArticlesAndPoems": "存词40余首",
+    "historicalEvaluation": "南宋词人，其词婉约含蓄",
+    "lifeStory": "沈端节尝为芜湖令，知衡州，提举江东茶盐。其词婉约，有《克斋词》。",
+    "representativePoetry": [
+      "《虞美人·去年寒食初相见》"
+    ]
+  },
+  {
+    "name": "葛长庚",
+    "dynasty": "南宋",
+    "courtesyName": "白叟",
+    "birthAndDeath": "公元1134年—1229年",
+    "placeOfOrigin": "闽清（今福建闽清）",
+    "officialPosition": [
+      "道士"
+    ],
+    "numberOfArticlesAndPoems": "存词130余首",
+    "historicalEvaluation": "南宋道士、词人，号白玉蟾，词风清旷飘逸",
+    "lifeStory": "葛长庚为南宋著名道士，道教南宗五祖之一。博学多才，工诗词，其词多写仙道生活和山水之趣，风格清旷。有《海璚词》。",
+    "representativePoetry": [
+      "《水调歌头·江上春山远》",
+      "《行香子·题罗浮》"
+    ]
+  },
+  {
+    "name": "刘学箕",
+    "dynasty": "南宋",
+    "courtesyName": "习之",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "崇安（今福建武夷山）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存词30余首",
+    "historicalEvaluation": "南宋词人，刘子翚之孙，词风清雅",
+    "lifeStory": "刘学箕为刘子翚之孙，隐居不仕。其词清雅婉约，有《方是闲居士词》。",
+    "representativePoetry": [
+      "《贺新郎·往事何堪说》"
+    ]
+  },
+  {
+    "name": "洪咨夔",
+    "dynasty": "南宋",
+    "courtesyName": "舜俞",
+    "birthAndDeath": "公元1176年—1236年",
+    "placeOfOrigin": "於潜（今浙江临安）",
+    "officialPosition": [
+      "刑部尚书"
+    ],
+    "numberOfArticlesAndPoems": "存诗数千首，存词30余首",
+    "historicalEvaluation": "南宋诗人、词人，诗风清劲",
+    "lifeStory": "洪咨夔嘉泰二年进士，历官刑部尚书、翰林学士。其诗学杜甫，词亦清劲。有《平斋词》。",
+    "representativePoetry": [
+      "《眼儿媚·平沙芳草渡头村》"
+    ]
+  },
+  {
+    "name": "魏了翁",
+    "dynasty": "南宋",
+    "courtesyName": "华父",
+    "birthAndDeath": "公元1178年—1237年",
+    "placeOfOrigin": "邛州蒲江（今四川蒲江）",
+    "officialPosition": [
+      "资政殿学士"
+    ],
+    "numberOfArticlesAndPoems": "存词80余首",
+    "historicalEvaluation": "南宋理学家、词人，理学思想融入词作",
+    "lifeStory": "魏了翁庆元五年进士，历官资政殿学士。为南宋著名理学家，其词多写理学感悟，风格典雅。有《鹤山词》。",
+    "representativePoetry": [
+      "《醉落魄·人日南山约应提刑懋之》"
+    ]
+  },
+  {
+    "name": "李好古",
+    "dynasty": "南宋",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词10余首",
+    "historicalEvaluation": "南宋词人，其词多写爱国情怀",
+    "lifeStory": "李好古生平不详，其词多写抗金报国之志，风格豪放，属辛派词人。",
+    "representativePoetry": [
+      "《江城子·平沙浅草接天长》"
+    ]
+  },
+  {
+    "name": "李曾伯",
+    "dynasty": "南宋",
+    "courtesyName": "长孺",
+    "birthAndDeath": "公元1198年—1268年",
+    "placeOfOrigin": "覃怀（今河南沁阳）",
+    "officialPosition": [
+      "观文殿学士"
+    ],
+    "numberOfArticlesAndPoems": "存词200余首",
+    "historicalEvaluation": "南宋词人，辛派词人，词风豪放",
+    "lifeStory": "李曾伯历官观文殿学士、知庆元府等。其词学辛弃疾，多写爱国情怀，风格豪放。有《可斋词》。",
+    "representativePoetry": [
+      "《沁园春·丙午登多景楼和吴履斋韵》"
+    ]
+  },
+  {
+    "name": "方岳",
+    "dynasty": "南宋",
+    "courtesyName": "巨山",
+    "birthAndDeath": "公元1199年—1262年",
+    "placeOfOrigin": "祁门（今安徽祁门）",
+    "officialPosition": [
+      "吏部侍郎"
+    ],
+    "numberOfArticlesAndPoems": "存诗数千首，存词70余首",
+    "historicalEvaluation": "南宋诗人、词人，诗风清健，词亦清雅",
+    "lifeStory": "方岳绍定五年进士，历官吏部侍郎。其诗受杨万里影响，词亦清雅可诵。有《秋崖词》。",
+    "representativePoetry": [
+      "《水调歌头·平山堂用东坡韵》",
+      "《春思》"
+    ]
+  },
+  {
+    "name": "萧泰来",
+    "dynasty": "南宋",
+    "courtesyName": "则阳",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "临江（今江西清江）",
+    "officialPosition": [
+      "御史"
+    ],
+    "numberOfArticlesAndPoems": "存词2首",
+    "historicalEvaluation": "南宋词人，以咏梅词闻名",
+    "lifeStory": "萧泰来绍定二年进士，历官御史。其《霜天晓角·梅》为咏梅名篇。",
+    "representativePoetry": [
+      "《霜天晓角·梅》"
+    ]
+  },
+  {
+    "name": "邓剡",
+    "dynasty": "南宋末",
+    "courtesyName": "光荐",
+    "birthAndDeath": "公元1232年—1303年",
+    "placeOfOrigin": "庐陵（今江西吉安）",
+    "officialPosition": [
+      "文天祥幕僚"
+    ],
+    "numberOfArticlesAndPoems": "存词10余首",
+    "historicalEvaluation": "南宋遗民词人，文天祥战友，词多亡国之痛",
+    "lifeStory": "邓剡与文天祥同乡，曾入文天祥幕府抗元。宋亡不仕，漂泊以终。其词多写故国之思，情感沉痛。",
+    "representativePoetry": [
+      "《浪淘沙·疏雨洗天清》",
+      "《酹江月·驿中言别》"
+    ]
+  },
+  {
+    "name": "刘辰翁",
+    "dynasty": "南宋末",
+    "courtesyName": "会孟",
+    "birthAndDeath": "公元1232年—1297年",
+    "placeOfOrigin": "庐陵（今江西吉安）",
+    "officialPosition": [
+      "濂溪书院山长"
+    ],
+    "numberOfArticlesAndPoems": "存词350余首",
+    "historicalEvaluation": "南宋遗民词人，辛派词人后劲，词多故国之思",
+    "lifeStory": "刘辰翁景定三年进士，曾任濂溪书院山长。宋亡不仕，隐居以终。其词多写亡国之痛，风格遒劲。有《须溪词》。",
+    "representativePoetry": [
+      "《兰陵王·丙子送春》",
+      "《永遇乐·璧月初晴》",
+      "《柳梢青·春感》"
+    ]
+  },
+  {
+    "name": "周密的词学交游群体",
+    "dynasty": "南宋末",
+    "courtesyName": "",
+    "birthAndDeath": "",
+    "placeOfOrigin": "",
+    "officialPosition": [],
+    "numberOfArticlesAndPoems": "",
+    "historicalEvaluation": "宋末遗民词人群体，包括王沂孙、张炎、唐珏、仇远等",
+    "lifeStory": "周密、王沂孙、张炎、唐珏、仇远等人为宋末元初遗民词人群体，常结社唱和，寄托故国之思。其词多咏物之作，隐晦曲折，寄慨遥深。",
+    "representativePoetry": []
+  },
+  {
+    "name": "王沂孙",
+    "dynasty": "南宋末",
+    "courtesyName": "圣与",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "会稽（今浙江绍兴）",
+    "officialPosition": [
+      "庆元路学正"
+    ],
+    "numberOfArticlesAndPoems": "存词60余首",
+    "historicalEvaluation": "南宋词人，宋末四大家之一，以咏物词见长",
+    "lifeStory": "王沂孙宋亡后仕元，为庆元路学正。其词多咏物之作，隐晦曲折，寄托遥深。有《花外集》一卷。",
+    "representativePoetry": [
+      "《眉妩·新月》",
+      "《齐天乐·蝉》",
+      "《水龙吟·落叶》"
+    ]
+  },
+  {
+    "name": "唐珏",
+    "dynasty": "南宋末",
+    "courtesyName": "玉潜",
+    "birthAndDeath": "公元1247年—？",
+    "placeOfOrigin": "会稽（今浙江绍兴）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存词4首",
+    "historicalEvaluation": "南宋遗民词人，以收葬宋帝遗骨闻名，词作寄托故国之思",
+    "lifeStory": "唐珏为宋末遗民，元僧杨琏真伽发掘宋帝陵墓，唐珏与友人收遗骨重葬。其词多写亡国之痛，情感沉痛。",
+    "representativePoetry": [
+      "《水龙吟·浮翠山房拟赋白莲》"
+    ]
+  },
+  {
+    "name": "仇远",
+    "dynasty": "南宋末元初",
+    "courtesyName": "仁近",
+    "birthAndDeath": "公元1247年—1326年",
+    "placeOfOrigin": "钱塘（今浙江杭州）",
+    "officialPosition": [
+      "溧阳州学教授"
+    ],
+    "numberOfArticlesAndPoems": "存词100余首",
+    "historicalEvaluation": "宋末元初诗人、词人，与周密、张炎等唱和",
+    "lifeStory": "仇远宋末即以诗名，入元后曾任溧阳州学教授。其词多写闲适生活和故国之思。有《无弦琴谱》。",
+    "representativePoetry": [
+      "《齐天乐·蝉》"
+    ]
+  },
+  {
+    "name": "文及翁",
+    "dynasty": "南宋末",
+    "courtesyName": "时学",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "绵州（今四川绵阳）",
+    "officialPosition": [
+      "签书枢密院事"
+    ],
+    "numberOfArticlesAndPoems": "存词1首",
+    "historicalEvaluation": "南宋末年词人，其词充满亡国之痛",
+    "lifeStory": "文及翁宝祐元年进士，历官签书枢密院事。宋亡不仕。其《贺新郎·西湖》一阕，以西湖为题，寄寓亡国之慨。",
+    "representativePoetry": [
+      "《贺新郎·西湖》"
+    ]
+  },
+  {
+    "name": "郑思肖",
+    "dynasty": "南宋末",
+    "courtesyName": "忆翁",
+    "birthAndDeath": "公元1241年—1318年",
+    "placeOfOrigin": "连江（今福建连江）",
+    "officialPosition": [
+      "和靖书院山长"
+    ],
+    "numberOfArticlesAndPoems": "存诗数百首",
+    "historicalEvaluation": "南宋遗民诗人、画家，号所南，坐必南向，以示不忘宋室",
+    "lifeStory": "郑思肖宋末为和靖书院山长。宋亡后隐居吴下，坐卧必南向，以示不忘宋室。善画兰，不画土，寓国土被夺之意。其诗多写故国之思。",
+    "representativePoetry": [
+      "《寒菊》",
+      "《德祐二年岁旦》"
+    ]
+  },
+  {
+    "name": "家铉翁",
+    "dynasty": "南宋末",
+    "courtesyName": "则堂",
+    "birthAndDeath": "公元1213年—1297年",
+    "placeOfOrigin": "眉州（今四川眉山）",
+    "officialPosition": [
+      "端明殿学士"
+    ],
+    "numberOfArticlesAndPoems": "存词3首",
+    "historicalEvaluation": "南宋末年词人，出使元朝被留，守节不降",
+    "lifeStory": "家铉翁以荫补官，德祐二年赐进士出身。出使元朝被留，拒不出仕，羁留北方十九年。其词多写故国之思。",
+    "representativePoetry": [
+      "《念奴娇·送陈正言》"
+    ]
+  },
+  {
+    "name": "陈克",
+    "dynasty": "北宋",
+    "courtesyName": "子高",
+    "birthAndDeath": "公元1081年—1137年",
+    "placeOfOrigin": "临海（今浙江临海）",
+    "officialPosition": [
+      "敕令所删定官"
+    ],
+    "numberOfArticlesAndPoems": "存词50余首",
+    "historicalEvaluation": "北宋末南宋初词人，侨寓金陵，词风婉雅，多写闲情逸致",
+    "lifeStory": "陈克为临海人，侨寓金陵。元丰间以吕安老荐入幕府得官，任敕令所删定官。其词婉雅闲丽，有《赤城词》一卷传世[citation:1]。",
+    "representativePoetry": [
+      "《菩萨蛮·赤栏桥尽香街直》",
+      "《临江仙·四海十年兵不解》"
+    ]
+  },
+  {
+    "name": "左誉",
+    "dynasty": "南宋",
+    "courtesyName": "与言",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "天台（今浙江天台）",
+    "officialPosition": [
+      "历仕后为浮屠"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，后出家为僧，著有《筠翁长短句》",
+    "lifeStory": "左誉历仕后去为浮屠，所著有《筠翁长短句》[citation:1]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "寇准",
+    "dynasty": "北宋",
+    "courtesyName": "平仲",
+    "birthAndDeath": "公元961年—1023年",
+    "placeOfOrigin": "华州下邽（今陕西渭南）",
+    "officialPosition": [
+      "宰相",
+      "莱国公"
+    ],
+    "numberOfArticlesAndPoems": "存诗20余首，存词5首",
+    "historicalEvaluation": "北宋政治家、诗人，晚唐体代表，诗风清丽深婉",
+    "lifeStory": "寇准太平兴国五年进士，历官同中书门下平章事，封莱国公。其诗学晚唐，多写山林之思，风格清丽深婉。有《寇莱公集》[citation:5]。",
+    "representativePoetry": [
+      "《江南春·波渺渺》",
+      "《春日登楼怀归》"
+    ]
+  },
+  {
+    "name": "尤袤",
+    "dynasty": "南宋",
+    "courtesyName": "延之",
+    "birthAndDeath": "公元1127年—1194年",
+    "placeOfOrigin": "常州无锡（今江苏无锡）",
+    "officialPosition": [
+      "礼部尚书"
+    ],
+    "numberOfArticlesAndPoems": "存诗数十首",
+    "historicalEvaluation": "南宋诗人，中兴四大诗人之一，与陆游、杨万里、范成大齐名",
+    "lifeStory": "尤袤绍兴十八年进士，历官礼部尚书。其诗与陆游、杨万里、范成大并称“中兴四大诗人”，然诗作多散佚，仅存数十首。有《梁溪遗稿》[citation:5]。",
+    "representativePoetry": [
+      "《雪》",
+      "《别林景思》"
+    ]
+  },
+  {
+    "name": "徐照",
+    "dynasty": "南宋",
+    "courtesyName": "道晖",
+    "birthAndDeath": "？—1211年",
+    "placeOfOrigin": "永嘉（今浙江温州）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存诗200余首",
+    "historicalEvaluation": "南宋诗人，永嘉四灵之一，自号山民，诗风清瘦",
+    "lifeStory": "徐照为永嘉四灵之一，终身未仕。其诗学晚唐贾岛、姚合，风格清瘦，以苦吟著称[citation:5][citation:8]。有《芳兰轩集》。",
+    "representativePoetry": [
+      "《促促词》",
+      "《山中》"
+    ]
+  },
+  {
+    "name": "徐玑",
+    "dynasty": "南宋",
+    "courtesyName": "文渊",
+    "birthAndDeath": "公元1162年—1214年",
+    "placeOfOrigin": "永嘉（今浙江温州）",
+    "officialPosition": [
+      "建安主簿"
+    ],
+    "numberOfArticlesAndPoems": "存诗200余首",
+    "historicalEvaluation": "南宋诗人，永嘉四灵之一，诗风清苦",
+    "lifeStory": "徐玑历官建安主簿等职。其诗学晚唐，风格清苦，为永嘉四灵之一[citation:5]。有《二薇亭集》。",
+    "representativePoetry": [
+      "《新凉》",
+      "《泊舟呈灵晖》"
+    ]
+  },
+  {
+    "name": "翁卷",
+    "dynasty": "南宋",
+    "courtesyName": "续古",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "永嘉（今浙江温州）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存诗100余首",
+    "historicalEvaluation": "南宋诗人，永嘉四灵之一，诗风清峭",
+    "lifeStory": "翁卷为永嘉四灵之一，终身未仕。其诗学晚唐，风格清峭，以《乡村四月》最为著名[citation:5]。有《苇碧轩集》。",
+    "representativePoetry": [
+      "《乡村四月》",
+      "《野望》"
+    ]
+  },
+  {
+    "name": "赵师秀",
+    "dynasty": "南宋",
+    "courtesyName": "紫芝",
+    "birthAndDeath": "公元1170年—1219年",
+    "placeOfOrigin": "永嘉（今浙江温州）",
+    "officialPosition": [
+      "高安推官"
+    ],
+    "numberOfArticlesAndPoems": "存诗200余首",
+    "historicalEvaluation": "南宋诗人，永嘉四灵之首，诗风清丽，以五律见长",
+    "lifeStory": "赵师秀为宋宗室，永嘉四灵之首。历官高安推官。其诗学晚唐贾岛、姚合，尤工五律，风格清丽[citation:5]。有《清苑斋集》。",
+    "representativePoetry": [
+      "《约客》",
+      "《雁荡宝冠寺》"
+    ]
+  },
+  {
+    "name": "朱熹",
+    "dynasty": "南宋",
+    "courtesyName": "元晦",
+    "birthAndDeath": "公元1130年—1200年",
+    "placeOfOrigin": "徽州婺源（今江西婺源）",
+    "officialPosition": [
+      "焕章阁待制"
+    ],
+    "numberOfArticlesAndPoems": "存诗1200余首，存词20余首",
+    "historicalEvaluation": "南宋理学家、教育家、诗人，理学集大成者，诗作蕴含哲理",
+    "lifeStory": "朱熹绍兴十八年进士，历官焕章阁待制。为南宋著名理学家，其诗作多蕴含理学思想，语言简淡，富有哲理[citation:5]。有《晦庵集》。",
+    "representativePoetry": [
+      "《春日》",
+      "《观书有感》"
+    ]
+  },
+  {
+    "name": "谢枋得",
+    "dynasty": "南宋末",
+    "courtesyName": "君直",
+    "birthAndDeath": "公元1226年—1289年",
+    "placeOfOrigin": "信州弋阳（今江西弋阳）",
+    "officialPosition": [
+      "江东提刑"
+    ],
+    "numberOfArticlesAndPoems": "存诗数十首",
+    "historicalEvaluation": "南宋遗民诗人，抗元志士，元初拒荐不屈，绝食而死",
+    "lifeStory": "谢枋得宝祐四年进士，历官江东提刑。宋亡后隐居建宁，元朝屡次征召，坚辞不就，最终绝食而死。其诗多写故国之思，情感沉痛[citation:9]。",
+    "representativePoetry": [
+      "《武夷山中》",
+      "《庆全庵桃花》"
+    ]
+  },
+  {
+    "name": "宗泽",
+    "dynasty": "南宋",
+    "courtesyName": "汝霖",
+    "birthAndDeath": "公元1060年—1128年",
+    "placeOfOrigin": "义乌（今浙江义乌）",
+    "officialPosition": [
+      "知开封府"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "南宋抗金名将，谥忠简，诗文慷慨激昂",
+    "lifeStory": "宗泽元祐六年进士，钦宗时官至义兵都总管副元帅。高宗即位，知开封府，屡败金兵。疏请高宗还汴，凡二十八上不报，忧愤发疽而卒。赠观文殿学士，谥忠简[citation:7]。",
+    "representativePoetry": [
+      "《早发》"
+    ]
+  },
+  {
+    "name": "葛胜仲",
+    "dynasty": "南宋",
+    "courtesyName": "鲁卿",
+    "birthAndDeath": "公元1072年—1144年",
+    "placeOfOrigin": "丹阳（今江苏丹阳）",
+    "officialPosition": [
+      "华文阁待制"
+    ],
+    "numberOfArticlesAndPoems": "存词80余首",
+    "historicalEvaluation": "南宋词人，葛立方之父，词风清雅",
+    "lifeStory": "葛胜仲绍圣四年进士，又试学官及词科皆第一，官至华文阁待制。高宗建炎中知湖州。有《丹阳集》[citation:7]。",
+    "representativePoetry": [
+      "《点绛唇·秋晚寒斋》"
+    ]
+  },
+  {
+    "name": "吕颐浩",
+    "dynasty": "南宋",
+    "courtesyName": "元直",
+    "birthAndDeath": "公元1071年—1139年",
+    "placeOfOrigin": "齐州（今山东济南）",
+    "officialPosition": [
+      "同中书门下平章事"
+    ],
+    "numberOfArticlesAndPoems": "存文数十篇",
+    "historicalEvaluation": "南宋宰相，与张浚倡议平苗刘之逆，有再造功",
+    "lifeStory": "吕颐浩绍圣年间进士，高宗时两入政府，同中书门下平章事。才具文武，其《筹边》、《战守》诸策，料敌如神。有《忠穆集》[citation:7]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "赵鼎",
+    "dynasty": "南宋",
+    "courtesyName": "元镇",
+    "birthAndDeath": "公元1085年—1147年",
+    "placeOfOrigin": "解州闻喜（今山西闻喜）",
+    "officialPosition": [
+      "尚书左仆射"
+    ],
+    "numberOfArticlesAndPoems": "存词40余首",
+    "historicalEvaluation": "南宋名相，力主抗金，为秦桧所忌，绝食而死，谥忠简",
+    "lifeStory": "赵鼎崇宁五年进士，高宗朝官至尚书左仆射同中书门下平章事。为秦桧所忌，安置潮州，移吉阳军，遂不食卒。中兴名臣，与宗泽、李纲可称鼎足[citation:7]。",
+    "representativePoetry": [
+      "《点绛唇·香冷金炉》",
+      "《满江红·丁未九月南渡泊舟仪真江口作》"
+    ]
+  },
+  {
+    "name": "王安中",
+    "dynasty": "南宋",
+    "courtesyName": "履道",
+    "birthAndDeath": "公元1076年—1134年",
+    "placeOfOrigin": "中山曲阳（今河北曲阳）",
+    "officialPosition": [
+      "大名尹"
+    ],
+    "numberOfArticlesAndPoems": "存词数十首",
+    "historicalEvaluation": "南宋词人，工于骈体，词风婉丽",
+    "lifeStory": "王安中登进士第，累官大名尹。虽人品有议，而工于著作，骈体尤佳。有《初寮集》[citation:7]。",
+    "representativePoetry": [
+      "《蝶恋花·千古铜台今莫问》"
+    ]
+  },
+  {
+    "name": "洪皓",
+    "dynasty": "南宋",
+    "courtesyName": "光弼",
+    "birthAndDeath": "公元1088年—1155年",
+    "placeOfOrigin": "鄱阳（今江西鄱阳）",
+    "officialPosition": [
+      "徽猷阁待制"
+    ],
+    "numberOfArticlesAndPoems": "存诗数十首",
+    "historicalEvaluation": "南宋使臣，使金十五年不屈，节侔苏武",
+    "lifeStory": "洪皓政和五年进士，高宗建炎三年使金，金人迫使事刘豫，不从，流递冷山，凡留金十五年而归。以忤秦桧贬官。节侔苏武，文章开适、迈、遵之先。有《鄱阳集》[citation:7]。",
+    "representativePoetry": [
+      "《江梅引·忆江梅》"
+    ]
+  },
+  {
+    "name": "朱翌",
+    "dynasty": "南宋",
+    "courtesyName": "新仲",
+    "birthAndDeath": "公元1097年—1167年",
+    "placeOfOrigin": "舒州（今安徽潜山）",
+    "officialPosition": [
+      "中书舍人"
+    ],
+    "numberOfArticlesAndPoems": "存诗数百首",
+    "historicalEvaluation": "南宋诗人，父从苏、黄游，具有家学，周必大以杜牧拟之",
+    "lifeStory": "朱翌政和中登进士第，南渡后官中书舍人。其父从苏、黄游，具有家学。今文佚诗存，有《猗觉寮记》、《灊山集》[citation:7]。",
+    "representativePoetry": [
+      "《点绛唇·流水泠泠》"
+    ]
+  },
+  {
+    "name": "孙觌",
+    "dynasty": "南宋",
+    "courtesyName": "仲益",
+    "birthAndDeath": "公元1081年—1169年",
+    "placeOfOrigin": "晋陵（今江苏常州）",
+    "officialPosition": [
+      "翰林学士"
+    ],
+    "numberOfArticlesAndPoems": "存诗数百首",
+    "historicalEvaluation": "南宋文学家，工于诗文，四六尤佳，与汪藻、綦崇礼相颉颃",
+    "lifeStory": "孙觌徽宗末年由蔡攸荐为侍御史，钦宗时官吏、户二部侍郎，翰林学士。虽人品有议，而工于诗文，四六尤佳。有《鸿庆居士集》[citation:7]。",
+    "representativePoetry": [
+      "《枫桥三绝》"
+    ]
+  },
+  {
+    "name": "刘子翚",
+    "dynasty": "南宋",
+    "courtesyName": "彦冲",
+    "birthAndDeath": "公元1101年—1147年",
+    "placeOfOrigin": "崇安（今福建武夷山）",
+    "officialPosition": [
+      "兴化军通判"
+    ],
+    "numberOfArticlesAndPoems": "存诗数百首",
+    "historicalEvaluation": "南宋诗人、理学家，朱熹之师，学者称屏山先生",
+    "lifeStory": "刘子翚以父任承务郎，通判兴化军，后移疾归隐武夷山。与胡宪、刘勉之讲学，朱子之师也。诗文皆无语录习气。著《屏山集》[citation:7]。",
+    "representativePoetry": [
+      "《汴京纪事二十首》"
+    ]
+  },
+  {
+    "name": "陈东",
+    "dynasty": "南宋",
+    "courtesyName": "少阳",
+    "birthAndDeath": "公元1086年—1127年",
+    "placeOfOrigin": "镇江丹阳（今江苏丹阳）",
+    "officialPosition": [
+      "太学生"
+    ],
+    "numberOfArticlesAndPoems": "存文数十篇",
+    "historicalEvaluation": "南宋太学生，以忠义之气发为文章，因上书论黄潜善、汪伯彦被处死",
+    "lifeStory": "陈东钦宗时入太学，尝伏阙上书，请去蔡京等六贼而用李纲。高宗即位，又劾黄潜善、汪伯彦，为二人所构论死。后追赠朝奉郎秘阁修撰[citation:7]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "欧阳澈",
+    "dynasty": "南宋",
+    "courtesyName": "德明",
+    "birthAndDeath": "公元1097年—1127年",
+    "placeOfOrigin": "崇仁（今江西崇仁）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存诗数十首",
+    "historicalEvaluation": "南宋爱国志士，与陈东同时上书论黄潜善、汪伯彦，同被处死",
+    "lifeStory": "欧阳澈高宗建炎初徒步走行在，上书请诛黄潜善、汪伯彦，与陈东俱论死。汪、黄败后，追赠秘阁修撰。有《欧阳修撰集》[citation:7]。",
+    "representativePoetry": [
+      "《临川野望》"
+    ]
+  },
+  {
+    "name": "王铚",
+    "dynasty": "南宋",
+    "courtesyName": "性之",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "汝阴（今安徽阜阳）",
+    "officialPosition": [
+      "枢密院编修"
+    ],
+    "numberOfArticlesAndPoems": "存诗数十首",
+    "historicalEvaluation": "南宋文学家，自称汝阴老农，诗近温、李",
+    "lifeStory": "王铚绍兴初以荐为枢密院编修官，忤秦桧被斥。居庐山，后避地剡溪山中，以觞咏自娱。诗近温、李。著有《雪溪诗集》等[citation:7]。",
+    "representativePoetry": [
+      "《春近》"
+    ]
+  },
+  {
+    "name": "张九成",
+    "dynasty": "南宋",
+    "courtesyName": "子韶",
+    "birthAndDeath": "公元1092年—1159年",
+    "placeOfOrigin": "钱塘（今浙江杭州）",
+    "officialPosition": [
+      "刑部侍郎"
+    ],
+    "numberOfArticlesAndPoems": "存诗数十首",
+    "historicalEvaluation": "南宋理学家、诗人，自号无垢居士，谥文忠",
+    "lifeStory": "张九成绍兴二年进士第一，历仕至刑部侍郎。忤秦桧，谪居南安军。桧死，起知温州。有《横浦集》[citation:7]。",
+    "representativePoetry": [
+      "《论语绝句一百首》"
+    ]
+  },
+  {
+    "name": "黄公度",
+    "dynasty": "南宋",
+    "courtesyName": "师宪",
+    "birthAndDeath": "公元1109年—1156年",
+    "placeOfOrigin": "莆田（今福建莆田）",
+    "officialPosition": [
+      "考功员外郎"
+    ],
+    "numberOfArticlesAndPoems": "存词15首",
+    "historicalEvaluation": "南宋词人，与赵鼎善，为桧所忌，词风清雅",
+    "lifeStory": "黄公度绍兴八年进士第一，任签书平海军节度判官，历官考功员外郎。与赵鼎善，为桧所忌，谪守南恩。有《知稼翁集》[citation:7]。",
+    "representativePoetry": [
+      "《菩萨蛮·眉尖早识愁滋味》"
+    ]
+  },
+  {
+    "name": "葛立方",
+    "dynasty": "南宋",
+    "courtesyName": "常之",
+    "birthAndDeath": "？—1164年",
+    "placeOfOrigin": "丹阳（今江苏丹阳）",
+    "officialPosition": [
+      "吏部侍郎"
+    ],
+    "numberOfArticlesAndPoems": "存词40余首",
+    "historicalEvaluation": "南宋词人，葛胜仲之子，自号归愚居士，词风清雅",
+    "lifeStory": "葛立方绍兴八年进士，历官吏部侍郎，忤秦桧罢归。自号归愚居士。有《归愚集》[citation:7]。",
+    "representativePoetry": [
+      "《卜算子·席间再作》"
+    ]
+  },
+  {
+    "name": "杨炎正",
+    "dynasty": "南宋",
+    "courtesyName": "济翁",
+    "birthAndDeath": "公元1145年—？",
+    "placeOfOrigin": "庐陵（今江西吉安）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词50余首",
+    "historicalEvaluation": "南宋词人，自号止济翁，与辛弃疾唱和，词风豪放",
+    "lifeStory": "杨炎正偃蹇仕进，悒悒不得志。清海有山曰西樵，尝寓居其中，因取以名集。乐府一卷，名西樵语业[citation:8]。",
+    "representativePoetry": [
+      "《水调歌头·寒眼乱空阔》"
+    ]
+  },
+  {
+    "name": "刘镇",
+    "dynasty": "南宋",
+    "courtesyName": "叔安",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "南海（今广东广州）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，嘉泰二年进士，自号随如子",
+    "lifeStory": "刘镇嘉泰二年进士，自号随如子，著有随如百咏[citation:8]。",
+    "representativePoetry": [
+      "《玉楼春·东山探梅》"
+    ]
+  },
+  {
+    "name": "危稹",
+    "dynasty": "南宋",
+    "courtesyName": "逢吉",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "临川（今江西抚州）",
+    "officialPosition": [
+      "屯田郎中"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，淳熙十四年进士，有《巽斋集》",
+    "lifeStory": "危稹淳熙十四年进士，调南康军教授，历官著作郎，进屯田郎中，忤执政，出知潮州。后以提举崇禧观致仕。所著有巽斋集[citation:8]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "吴礼之",
+    "dynasty": "南宋",
+    "courtesyName": "子和",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "钱塘（今浙江杭州）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词20余首",
+    "historicalEvaluation": "南宋词人，有《顺受老人词》五卷",
+    "lifeStory": "吴礼之字子和，钱塘人。有顺受老人词五卷[citation:8]。",
+    "representativePoetry": [
+      "《霜天晓角·连环易缺》"
+    ]
+  },
+  {
+    "name": "刘光祖",
+    "dynasty": "南宋",
+    "courtesyName": "德修",
+    "birthAndDeath": "公元1142年—1222年",
+    "placeOfOrigin": "简州（今四川简阳）",
+    "officialPosition": [
+      "起居郎"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，谥文节，有《鹤林词》一卷",
+    "lifeStory": "刘光祖登进士第，绍兴中官侍御史。宁宗立，改司农少卿，迁起居郎。韩侂胄严道学之禁，光祖撰涪州学记，坐谤讪夺职，累起至显谟阁直学士，卒谥文节。有鹤林词一卷[citation:8]。",
+    "representativePoetry": [
+      "《江城子·画堂霜重晓寒消》"
+    ]
+  },
+  {
+    "name": "马庄父",
+    "dynasty": "南宋",
+    "courtesyName": "子严",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "建安（今福建建瓯）",
+    "officialPosition": [
+      "岳阳守"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，自号古洲居士，尝为岳阳守",
+    "lifeStory": "马庄父自号古洲居士，尝为岳阳守，𬤥岳阳志二卷传于世[citation:8]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "刘宰",
+    "dynasty": "南宋",
+    "courtesyName": "平国",
+    "birthAndDeath": "公元1166年—1239年",
+    "placeOfOrigin": "金坛（今江苏金坛）",
+    "officialPosition": [
+      "太常寺丞"
+    ],
+    "numberOfArticlesAndPoems": "存诗数十首",
+    "historicalEvaluation": "南宋诗人，号漫堂，谥文清，著有《漫塘集》",
+    "lifeStory": "刘宰绍熙元年进士，调江陵尉，告归。理宗立，召为太常寺丞，至吴门，拜疏竟归。朝廷嘉其节，卒谥文清。著有漫塘集三十卷[citation:8]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "李洪兄弟",
+    "dynasty": "南宋",
+    "courtesyName": "",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "庐陵（今江西吉安）",
+    "officialPosition": [
+      "进士"
+    ],
+    "numberOfArticlesAndPoems": "存词数十首",
+    "historicalEvaluation": "南宋词人，李洪与弟李漳、李泳、李泉、李浙并举进士，著《李氏花萼集》",
+    "lifeStory": "李洪字子大，庐陵人。与弟漳、泳、泉、浙并举进士，著李氏花萼集五卷[citation:8]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "郑域",
+    "dynasty": "南宋",
+    "courtesyName": "中卿",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "三山（今福建福州）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，号松窗，庆元中随张贵谟使北",
+    "lifeStory": "郑域字中卿，号松窗，三山人。庆元中随张贵谟使北，著燕谷剽闻二卷[citation:8]。",
+    "representativePoetry": [
+      "《昭君怨·梅花》"
+    ]
+  },
+  {
+    "name": "许棐",
+    "dynasty": "南宋",
+    "courtesyName": "忱父",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "海盐（今浙江海盐）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，有《梅屋稿》",
+    "lifeStory": "许棐字忱父，海盐人。有梅屋稿及献丑集，俱自为之序[citation:8]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "黄铢",
+    "dynasty": "南宋",
+    "courtesyName": "子厚",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "建安（今福建建瓯）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，自号谷城翁，朱熹为序其集",
+    "lifeStory": "黄铢自号谷城翁，建安人。有谷城集，朱熹为序[citation:8]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "严仁",
+    "dynasty": "南宋",
+    "courtesyName": "次山",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "邵武（今福建邵武）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词30余首",
+    "historicalEvaluation": "南宋词人，与同族严参、严羽称邵武三严，有《清江欸乃词》",
+    "lifeStory": "严仁字次山，邵武人，与同族严参、严羽称邵武三严。有清江欸乃词一卷[citation:8]。",
+    "representativePoetry": [
+      "《鹧鸪天·一曲危弦断客肠》"
+    ]
+  },
+  {
+    "name": "易祓",
+    "dynasty": "南宋",
+    "courtesyName": "彦祥",
+    "birthAndDeath": "公元1156年—1240年",
+    "placeOfOrigin": "宁乡（今湖南宁乡）",
+    "officialPosition": [
+      "礼部尚书"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，宁宗朝登进士第一，有《山斋集》",
+    "lifeStory": "易祓宁宗朝登进士第一，累官至礼部尚书，有山斋集[citation:8]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "赵蕃",
+    "dynasty": "南宋",
+    "courtesyName": "昌甫",
+    "birthAndDeath": "公元1143年—1229年",
+    "placeOfOrigin": "郑州（今河南郑州）",
+    "officialPosition": [
+      "奉议郎"
+    ],
+    "numberOfArticlesAndPoems": "存诗数百首",
+    "historicalEvaluation": "南宋诗人，号章泉，谥文节，与刘宰同召不赴",
+    "lifeStory": "赵蕃以荫补仕，尝受学于刘清之。清之守衡州，乃求监衡州酒库以卒业焉。旋乞祠归。理宗朝，与刘宰同召，不赴。景定中，追谥文节[citation:8]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "赵善扛",
+    "dynasty": "南宋",
+    "courtesyName": "文鼎",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词10余首",
+    "historicalEvaluation": "南宋词人，宋宗室，别号解林居士",
+    "lifeStory": "赵善扛字文鼎，宋宗室，别号解林居士[citation:8]。",
+    "representativePoetry": [
+      "《重叠金·春游》"
+    ]
+  },
+  {
+    "name": "毛幵",
+    "dynasty": "南宋",
+    "courtesyName": "平仲",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "信安（今浙江衢州）",
+    "officialPosition": [
+      "州倅"
+    ],
+    "numberOfArticlesAndPoems": "存词30余首",
+    "historicalEvaluation": "南宋词人，与尤袤友善，有《樵隐词》一卷",
+    "lifeStory": "毛幵为礼部尚书毛友之子，仕止州倅，与尤袤友善，袤尝为序其集，有樵隐词一卷[citation:8]。",
+    "representativePoetry": [
+      "《水调歌头·次刘若讷韵》"
+    ]
+  },
+  {
+    "name": "赵汝迕",
+    "dynasty": "南宋",
+    "courtesyName": "叔午",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "乐清（今浙江乐清）",
+    "officialPosition": [
+      "雷州佥判"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，嘉定中进士，以诗忤权要谪官",
+    "lifeStory": "赵汝迕嘉定中进士，佥判雷州，以诗忤权要谪官[citation:8]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "章颖",
+    "dynasty": "南宋",
+    "courtesyName": "茂献",
+    "birthAndDeath": "公元1141年—1224年",
+    "placeOfOrigin": "临江军（今江西清江）",
+    "officialPosition": [
+      "礼部尚书"
+    ],
+    "numberOfArticlesAndPoems": "存文数十篇",
+    "historicalEvaluation": "南宋文学家，淳熙二年试南宫第一，谥文肃",
+    "lifeStory": "章颖淳熙二年试南宫第一，历官礼部尚书兼侍读，赠光禄大夫，谥文肃[citation:8]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "郭应祥",
+    "dynasty": "南宋",
+    "courtesyName": "承禧",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "临江军（今江西清江）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词80余首",
+    "historicalEvaluation": "南宋词人，自号遁斋，有《笑笑词》一卷",
+    "lifeStory": "郭应祥自号遁斋，临江军人。嘉定中进士，尝官楚越间。有笑笑词一卷[citation:8]。",
+    "representativePoetry": [
+      "《鹊桥仙·立春》"
+    ]
+  },
+  {
+    "name": "陆淞",
+    "dynasty": "南宋",
+    "courtesyName": "子逸",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "山阴（今浙江绍兴）",
+    "officialPosition": [
+      "辰州知州"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，陆游之兄，号雪窗",
+    "lifeStory": "陆淞字子逸，号雪窗，山阴人，左丞佃之孙，游之从兄弟，尝官辰州[citation:8]。",
+    "representativePoetry": [
+      "《瑞鹤仙·脸霞红印枕》"
+    ]
+  },
+  {
+    "name": "韩淲",
+    "dynasty": "南宋",
+    "courtesyName": "仲止",
+    "birthAndDeath": "公元1159年—1224年",
+    "placeOfOrigin": "上饶（今江西上饶）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词30余首",
+    "historicalEvaluation": "南宋词人，号涧泉，尚书韩元吉之子，有《涧泉诗余》",
+    "lifeStory": "韩淲字仲止，号涧泉，尚书元吉子。有涧泉诗余一卷[citation:8]。",
+    "representativePoetry": [
+      "《鹧鸪天·老去情怀酒味中》"
+    ]
+  },
+  {
+    "name": "吴潜",
+    "dynasty": "南宋",
+    "courtesyName": "毅夫",
+    "birthAndDeath": "公元1195年—1262年",
+    "placeOfOrigin": "宁国（今安徽宁国）",
+    "officialPosition": [
+      "左丞相"
+    ],
+    "numberOfArticlesAndPoems": "存词250余首",
+    "historicalEvaluation": "南宋政治家、词人，嘉定十年进士第一，有《履斋诗余》",
+    "lifeStory": "吴潜嘉定十年进士第一。淳祐中参知政事，拜右丞相兼枢密使，进左丞相。景定初为贾似道所陷，安置循州卒，追赠少师。有履斋诗余二卷[citation:8]。",
+    "representativePoetry": [
+      "《满江红·送李御带珙》",
+      "《南柯子·池水凝新碧》"
+    ]
+  },
+  {
+    "name": "王迈",
+    "dynasty": "南宋",
+    "courtesyName": "实之",
+    "birthAndDeath": "公元1184年—1248年",
+    "placeOfOrigin": "仙游（今福建仙游）",
+    "officialPosition": [
+      "右司郎官"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，嘉定十年以第四人登第，有《臞轩集》",
+    "lifeStory": "王迈嘉定十年以第四人登第，官教授。为郑清之所知，因论事镌秩，历判外州。清之再相，召入为右司郎官，卒赠司农少卿[citation:8]。",
+    "representativePoetry": [
+      "《沁园春·臞老今朝》"
+    ]
+  },
+  {
+    "name": "李昴英",
+    "dynasty": "南宋",
+    "courtesyName": "俊明",
+    "birthAndDeath": "公元1201年—1257年",
+    "placeOfOrigin": "番禺（今广东广州）",
+    "officialPosition": [
+      "吏部侍郎"
+    ],
+    "numberOfArticlesAndPoems": "存词30余首",
+    "historicalEvaluation": "南宋词人，宝庆中进士第三人，谥忠简，有《文溪词》",
+    "lifeStory": "李昴英宝庆中进士第三人，任临汀推官，累官至吏部侍郎，谥忠简。有文溪词一卷[citation:8]。",
+    "representativePoetry": [
+      "《摸鱼儿·送王子文知太平州》"
+    ]
+  },
+  {
+    "name": "章谦亨",
+    "dynasty": "南宋",
+    "courtesyName": "牧叔",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "吴兴（今浙江湖州）",
+    "officialPosition": [
+      "铅山令"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，章颖之子，为铅山令",
+    "lifeStory": "章谦亨字牧叔，吴兴人，为铅山令[citation:8]。",
+    "representativePoetry": [
+      "《浪淘沙·云藏鹅湖山》"
+    ]
+  },
+  {
+    "name": "姚镛",
+    "dynasty": "南宋",
+    "courtesyName": "希声",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "吉州判官"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，自号雪篷，以平寇功擢守章贡",
+    "lifeStory": "姚镛为吉州判官，以平寇功，擢守章贡。端平初贬衡阳[citation:8]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "陈经国",
+    "dynasty": "南宋",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，有《龟峰词》一卷",
+    "lifeStory": "陈经国嘉禧、淳祐间人，有龟峰词一卷[citation:8]。",
+    "representativePoetry": [
+      "《沁园春·刘山春》"
+    ]
+  },
+  {
+    "name": "陈从古",
+    "dynasty": "南宋",
+    "courtesyName": "晞颜",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "金坛（今江苏金坛）",
+    "officialPosition": [
+      "直秘阁"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，有《洮湖集》",
+    "lifeStory": "陈从古举进士，历知衡、饶、信三州，入直秘阁。所著有洮湖集[citation:8]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "杨伯嵓",
+    "dynasty": "南宋",
+    "courtesyName": "彦瞻",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，号泳斋",
+    "lifeStory": "杨伯嵓字彦瞻，号泳斋[citation:8]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "周晋",
+    "dynasty": "南宋",
+    "courtesyName": "明叔",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "济南（今山东济南）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，周密之父，号啸斋",
+    "lifeStory": "周晋字明叔，号啸斋[citation:8]。",
+    "representativePoetry": [
+      "《点绛唇·访牟存叟南漪钓隐》"
+    ]
+  },
+  {
+    "name": "杨缵",
+    "dynasty": "南宋",
+    "courtesyName": "继翁",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，号守斋，精通音律",
+    "lifeStory": "杨缵字继翁，号守斋[citation:8]。",
+    "representativePoetry": [
+      "《八六子·扫芳林》"
+    ]
+  },
+  {
+    "name": "翁孟寅",
+    "dynasty": "南宋",
+    "courtesyName": "宾旸",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，号五峰",
+    "lifeStory": "翁孟寅字宾旸，号五峰[citation:8]。",
+    "representativePoetry": [
+      "《阮郎归·月高楼外柳花明》"
+    ]
+  },
+  {
+    "name": "汪晫",
+    "dynasty": "南宋",
+    "courtesyName": "处微",
+    "birthAndDeath": "公元1162年—1227年",
+    "placeOfOrigin": "绩溪（今安徽绩溪）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存诗数百首",
+    "historicalEvaluation": "南宋诗人，隐士，里人私谥康范先生，有《环谷存稿》",
+    "lifeStory": "汪晫开禧中尝一至阙下，不就举试而归。栖隐山中，结庐曰环谷，著有环谷存稿，里人私谥曰康范先生[citation:8]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "赵汝茪",
+    "dynasty": "南宋",
+    "courtesyName": "参晦",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，宋宗室，号霞山",
+    "lifeStory": "赵汝茪字参晦，号霞山[citation:8]。",
+    "representativePoetry": [
+      "《梅花引·对花时节不曾忺》"
+    ]
+  },
+  {
+    "name": "冯去非",
+    "dynasty": "南宋",
+    "courtesyName": "可迁",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "南昌（今江西南昌）",
+    "officialPosition": [
+      "宗学谕"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，号深居，因不肯署名禁书碑被罢",
+    "lifeStory": "冯去非淳祐元年进士，尝干办淮东转运。宝祐四年召为宗学谕。理宗下诏立石禁三学诸生上书，去非不肯书名，遂罢归[citation:8]。",
+    "representativePoetry": [
+      "《喜迁莺·凉生遥渚》"
+    ]
+  },
+  {
+    "name": "陆睿",
+    "dynasty": "南宋",
+    "courtesyName": "景思",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，号云西",
+    "lifeStory": "陆睿字景思，号云西[citation:8]。",
+    "representativePoetry": [
+      "《瑞鹤仙·湿云粘雁影》"
+    ]
+  },
+  {
+    "name": "张矩",
+    "dynasty": "南宋",
+    "courtesyName": "方叔",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "润州（今江苏镇江）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，有《芸窗词》一卷",
+    "lifeStory": "张矩字方叔，润州人。有芸窗词一卷[citation:8]。",
+    "representativePoetry": [
+      "《孤鸾·次虚斋先生梅词韵》"
+    ]
+  },
+  {
+    "name": "连久道",
+    "dynasty": "南宋",
+    "courtesyName": "可久",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "汉阳（今湖北武汉）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，有《清江欸乃》",
+    "lifeStory": "连久道字可久，汉阳人[citation:8]。",
+    "representativePoetry": [
+      "《卜算子·五凤望中仙》"
+    ]
+  },
+  {
+    "name": "赵希迈",
+    "dynasty": "南宋",
+    "courtesyName": "瑞行",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，号西里",
+    "lifeStory": "赵希迈字瑞行，号西里[citation:8]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "王澡",
+    "dynasty": "南宋",
+    "courtesyName": "身甫",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "宁海（今浙江宁海）",
+    "officialPosition": [
+      "太常博士"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，有《瓦全居士诗词》二卷",
+    "lifeStory": "王澡初名津，字子知，官太常博士。有瓦全居士诗词二卷[citation:8]。",
+    "representativePoetry": [
+      "《霜天晓角·梅》"
+    ]
+  },
+  {
+    "name": "赵与䥏",
+    "dynasty": "南宋",
+    "courtesyName": "庆御",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，号昆仑",
+    "lifeStory": "赵与䥏字庆御，号昆仑[citation:8]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "楼盘",
+    "dynasty": "南宋",
+    "courtesyName": "考甫",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，号曲涧",
+    "lifeStory": "楼盘字考甫，号曲涧[citation:8]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "钟过",
+    "dynasty": "南宋",
+    "courtesyName": "改之",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，号梅心",
+    "lifeStory": "钟过字改之，号梅心[citation:8]。",
+    "representativePoetry": [
+      "《步蟾宫·东风又送酴醿信》"
+    ]
+  },
+  {
+    "name": "方千里",
+    "dynasty": "南宋",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "三衢（今浙江衢州）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词90余首",
+    "historicalEvaluation": "南宋词人，有和清真词，与周邦彦、杨泽民词合刻《三英集》",
+    "lifeStory": "方千里三衢人。有和清真词。时人合周邦彦、方千里词刻之，号三英集[citation:8]。",
+    "representativePoetry": [
+      "《苏幕遮·扇留风》"
+    ]
+  },
+  {
+    "name": "杨泽民",
+    "dynasty": "南宋",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "乐安（今江西乐安）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词90余首",
+    "historicalEvaluation": "南宋词人，有续和清真词，与周邦彦、方千里词合刻",
+    "lifeStory": "杨泽民乐安人，有续和清真词[citation:8]。",
+    "representativePoetry": [
+      "《蝶恋花·春景》"
+    ]
+  },
+  {
+    "name": "尹焕",
+    "dynasty": "南宋",
+    "courtesyName": "惟晓",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "山阴（今浙江绍兴）",
+    "officialPosition": [
+      "左司郎官"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，号梅津，有《梅津集》",
+    "lifeStory": "尹焕字惟晓，号梅津，山阴人。登进士，仕至右司郎官，历左司。有梅津集[citation:8]。",
+    "representativePoetry": [
+      "《霓裳中序第一·青颦粲素靥》"
+    ]
+  },
+  {
+    "name": "冯取洽",
+    "dynasty": "南宋",
+    "courtesyName": "熙之",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "延平（今福建南平）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，自号双溪翁",
+    "lifeStory": "冯取洽字熙之，延平人，自号双溪翁[citation:8]。",
+    "representativePoetry": [
+      "《沁园春·次韵四友吴会卿次子西上》"
+    ]
+  },
+  {
+    "name": "陈以庄",
+    "dynasty": "南宋",
+    "courtesyName": "敬叟",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "建安（今福建建瓯）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，号月溪，有《月溪集》",
+    "lifeStory": "陈以庄字敬叟，号月溪，建安人。有月溪集[citation:8]。",
+    "representativePoetry": [
+      "《水调歌头·丁未春登多景楼》"
+    ]
+  },
+  {
+    "name": "宋祁",
+    "dynasty": "北宋",
+    "courtesyName": "子京",
+    "birthAndDeath": "公元998年—1061年",
+    "placeOfOrigin": "雍丘（今河南杞县）",
+    "officialPosition": [
+      "翰林学士"
+    ],
+    "numberOfArticlesAndPoems": "存诗数十首，存词6首",
+    "historicalEvaluation": "北宋文学家、史学家，与兄宋庠并称二宋，以词《玉楼春》闻名",
+    "lifeStory": "宋祁天圣二年进士，历官翰林学士。曾与欧阳修同修《新唐书》。其词以《玉楼春》中“红杏枝头春意闹”闻名，世称“红杏尚书”[citation:9]。",
+    "representativePoetry": [
+      "《玉楼春·春景》",
+      "《鹧鸪天·画毂雕鞍狭路逢》"
+    ]
+  },
+  {
+    "name": "苏洵",
+    "dynasty": "北宋",
+    "courtesyName": "明允",
+    "birthAndDeath": "公元1009年—1066年",
+    "placeOfOrigin": "眉州眉山（今四川眉山）",
+    "officialPosition": [
+      "校书郎"
+    ],
+    "numberOfArticlesAndPoems": "存诗数十首",
+    "historicalEvaluation": "北宋文学家，唐宋八大家之一，与子苏轼、苏辙并称三苏",
+    "lifeStory": "苏洵年二十七始发愤为学，嘉祐年间与二子同至京师，得欧阳修推誉，名动一时。其文雄健，诗亦质朴有力。有《嘉祐集》[citation:9][citation:10]。",
+    "representativePoetry": [
+      "《九日和韩魏公》",
+      "《游嘉州龙岩》"
+    ]
+  },
+  {
+    "name": "苏辙",
+    "dynasty": "北宋",
+    "courtesyName": "子由",
+    "birthAndDeath": "公元1039年—1112年",
+    "placeOfOrigin": "眉州眉山（今四川眉山）",
+    "officialPosition": [
+      "门下侍郎"
+    ],
+    "numberOfArticlesAndPoems": "存诗1500余首",
+    "historicalEvaluation": "北宋文学家，唐宋八大家之一，与父苏洵、兄苏轼并称三苏",
+    "lifeStory": "苏辙嘉祐二年进士，历官门下侍郎。其文汪洋澹泊，诗亦清雅。有《栾城集》[citation:9][citation:10]。",
+    "representativePoetry": [
+      "《逍遥堂会宿二首》",
+      "《水调歌头·徐州中秋》"
+    ]
+  },
+  {
+    "name": "曾巩",
+    "dynasty": "北宋",
+    "courtesyName": "子固",
+    "birthAndDeath": "公元1019年—1083年",
+    "placeOfOrigin": "建昌南丰（今江西南丰）",
+    "officialPosition": [
+      "中书舍人"
+    ],
+    "numberOfArticlesAndPoems": "存诗400余首",
+    "historicalEvaluation": "北宋文学家，唐宋八大家之一，以散文著称，诗亦清雅",
+    "lifeStory": "曾巩嘉祐二年进士，历官中书舍人。为欧阳修门下，文风古雅平正，诗亦清新。有《元丰类稿》[citation:9].",
+    "representativePoetry": [
+      "《城南》",
+      "《西楼》"
+    ]
+  },
+  {
+    "name": "惠崇",
+    "dynasty": "北宋",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "淮南（今江苏扬州）",
+    "officialPosition": [
+      "诗僧"
+    ],
+    "numberOfArticlesAndPoems": "存诗数十首",
+    "historicalEvaluation": "北宋诗僧，九僧之一，善画，以“惠崇小景”闻名，苏轼曾为其画题诗",
+    "lifeStory": "惠崇为北宋初期九僧之一，工诗善画，尤擅画鹅雁鹭鸶，人称“惠崇小景”。苏轼《惠崇春江晚景》诗即为其画作题咏[citation:10]。",
+    "representativePoetry": [
+      "《池上鹭分赋得明字》"
+    ]
+  },
+  {
+    "name": "希昼",
+    "dynasty": "北宋",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "诗僧"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "北宋诗僧，九僧之一，诗风清峭俊逸",
+    "lifeStory": "希昼为北宋初期九僧之一，与惠崇等同有诗名，诗风清峭俊逸[citation:10]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "保暹",
+    "dynasty": "北宋",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "诗僧"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "北宋诗僧，九僧之一，诗风清峭俊逸",
+    "lifeStory": "保暹为北宋初期九僧之一，与惠崇等同有诗名[citation:10]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "文兆",
+    "dynasty": "北宋",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "诗僧"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "北宋诗僧，九僧之一，诗风清峭俊逸",
+    "lifeStory": "文兆为北宋初期九僧之一[citation:10]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "行肇",
+    "dynasty": "北宋",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "诗僧"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "北宋诗僧，九僧之一，诗风清峭俊逸",
+    "lifeStory": "行肇为北宋初期九僧之一[citation:10]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "简长",
+    "dynasty": "北宋",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "诗僧"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "北宋诗僧，九僧之一，诗风清峭俊逸",
+    "lifeStory": "简长为北宋初期九僧之一[citation:10]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "惟凤",
+    "dynasty": "北宋",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "诗僧"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "北宋诗僧，九僧之一，诗风清峭俊逸",
+    "lifeStory": "惟凤为北宋初期九僧之一[citation:10]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "宇昭",
+    "dynasty": "北宋",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "诗僧"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "北宋诗僧，九僧之一，诗风清峭俊逸",
+    "lifeStory": "宇昭为北宋初期九僧之一[citation:10]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "怀古",
+    "dynasty": "北宋",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "诗僧"
+    ],
+    "numberOfArticlesAndPoems": "存诗数首",
+    "historicalEvaluation": "北宋诗僧，九僧之一，诗风清峭俊逸",
+    "lifeStory": "怀古为北宋初期九僧之一[citation:10]。",
+    "representativePoetry": []
+  },
+  {
+    "name": "王以宁",
+    "dynasty": "南宋",
+    "courtesyName": "周士",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "湘潭（今湖南湘潭）",
+    "officialPosition": [
+      "宣抚使"
+    ],
+    "numberOfArticlesAndPoems": "存词30余首",
+    "historicalEvaluation": "南宋词人，以敢言直谏著称，词风豪放，多写抗金报国之志",
+    "lifeStory": "王以宁建炎初以布衣上书，被召为宣抚司参谋，后累官至宣抚使。为人刚直敢言，屡忤权贵。其词多写家国情怀，风格豪放，有《王周士词》。",
+    "representativePoetry": [
+      "《水调歌头·呈汉阳使君》",
+      "《满庭芳·重九》"
+    ]
+  },
+  {
+    "name": "程大昌",
+    "dynasty": "南宋",
+    "courtesyName": "泰之",
+    "birthAndDeath": "公元1123年—1195年",
+    "placeOfOrigin": "徽州休宁（今安徽休宁）",
+    "officialPosition": [
+      "吏部尚书"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋学者、词人，精于考证，著有《演繁露》，词作清新雅致",
+    "lifeStory": "程大昌绍兴二十一年进士，历官吏部尚书。博学多识，尤精于考证之学。其词虽不多，然清新可诵。",
+    "representativePoetry": [
+      "《水调歌头·中秋》",
+      "《浣溪沙·次韵》"
+    ]
+  },
+  {
+    "name": "王千秋",
+    "dynasty": "南宋",
+    "courtesyName": "锡老",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "东平（今山东东平）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词70余首",
+    "historicalEvaluation": "南宋词人，自号审斋，词风清丽婉约，多写闲适生活",
+    "lifeStory": "王千秋寓居金陵，自号审斋。其词清丽婉约，多写山水闲情。有《审斋词》。",
+    "representativePoetry": [
+      "《醉蓬莱·送汤丞相》",
+      "《贺新郎·石城吊古》"
+    ]
+  },
+  {
+    "name": "袁去华",
+    "dynasty": "南宋",
+    "courtesyName": "宣卿",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "奉新（今江西奉新）",
+    "officialPosition": [
+      "善化令"
+    ],
+    "numberOfArticlesAndPoems": "存词90余首",
+    "historicalEvaluation": "南宋词人，词风婉约，善写羁旅离愁，有《袁宣卿词》",
+    "lifeStory": "袁去华绍兴十五年进士，任善化令。其词婉约含蓄，多写羁旅离愁。有《袁宣卿词》。",
+    "representativePoetry": [
+      "《水调歌头·定王台》",
+      "《瑞鹤仙·郊原初过雨》"
+    ]
+  },
+  {
+    "name": "李石",
+    "dynasty": "南宋",
+    "courtesyName": "知几",
+    "birthAndDeath": "公元1108年—1181年",
+    "placeOfOrigin": "资阳（今四川资阳）",
+    "officialPosition": [
+      "太学博士"
+    ],
+    "numberOfArticlesAndPoems": "存词30余首",
+    "historicalEvaluation": "南宋文学家、词人，苏轼乡人，词风清丽，有《方舟集》",
+    "lifeStory": "李石为苏轼乡人，好苏学。绍兴二十一年进士，历官太学博士。其词清丽，有《方舟集》。",
+    "representativePoetry": [
+      "《临江仙·佳人》",
+      "《八声甘州·怀归》"
+    ]
+  },
+  {
+    "name": "赵磻老",
+    "dynasty": "南宋",
+    "courtesyName": "渭师",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "东平（今山东东平）",
+    "officialPosition": [
+      "秘阁修撰"
+    ],
+    "numberOfArticlesAndPoems": "存词10余首",
+    "historicalEvaluation": "南宋词人，与辛弃疾交游，词风清雅",
+    "lifeStory": "赵磻老在宋孝宗朝曾为秘阁修撰，与辛弃疾有交游。其词清雅，有《拙庵词》。",
+    "representativePoetry": [
+      "《念奴娇·中秋》",
+      "《水调歌头·寿辛侍郎》"
+    ]
+  },
+  {
+    "name": "陈三聘",
+    "dynasty": "南宋",
+    "courtesyName": "梦弼",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "吴郡（今江苏苏州）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词70余首",
+    "historicalEvaluation": "南宋词人，有和范石湖词，词风清丽",
+    "lifeStory": "陈三聘有和范石湖词一卷，词风清丽婉约，与范成大词相唱和。",
+    "representativePoetry": [
+      "《满江红·冬至》",
+      "《水调歌头·送别》"
+    ]
+  },
+  {
+    "name": "郭应祥",
+    "dynasty": "南宋",
+    "courtesyName": "承禧",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "临江（今江西清江）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词80余首",
+    "historicalEvaluation": "南宋词人，自号遁斋，词风通俗晓畅，多写节序闲适",
+    "lifeStory": "郭应祥自号遁斋，临江军人。嘉定中进士，尝官楚越间。有《笑笑词》一卷，多写节序闲适，通俗晓畅。",
+    "representativePoetry": [
+      "《鹊桥仙·立春》",
+      "《菩萨蛮·分宜》"
+    ]
+  },
+  {
+    "name": "韩淲",
+    "dynasty": "南宋",
+    "courtesyName": "仲止",
+    "birthAndDeath": "公元1159年—1224年",
+    "placeOfOrigin": "上饶（今江西上饶）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词30余首",
+    "historicalEvaluation": "南宋词人，号涧泉，韩元吉之子，词风清雅，有《涧泉诗余》",
+    "lifeStory": "韩淲字仲止，号涧泉，尚书韩元吉子。有《涧泉诗余》一卷，词风清雅。",
+    "representativePoetry": [
+      "《鹧鸪天·老去情怀酒味中》",
+      "《临江仙·寒食》"
+    ]
+  },
+  {
+    "name": "俞国宝",
+    "dynasty": "南宋",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "临川（今江西抚州）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存词10余首",
+    "historicalEvaluation": "南宋词人，以《风入松》一词闻名，词风清丽婉约",
+    "lifeStory": "俞国宝为江西诗派诗人俞处俊之孙，工于词。其《风入松·一春长费买花钱》一词，为宋孝宗所称赏，传诵一时。",
+    "representativePoetry": [
+      "《风入松·一春长费买花钱》"
+    ]
+  },
+  {
+    "name": "洪咨夔",
+    "dynasty": "南宋",
+    "courtesyName": "舜俞",
+    "birthAndDeath": "公元1176年—1236年",
+    "placeOfOrigin": "於潜（今浙江临安）",
+    "officialPosition": [
+      "刑部尚书"
+    ],
+    "numberOfArticlesAndPoems": "存词30余首",
+    "historicalEvaluation": "南宋诗人、词人，诗风清劲，词亦清雅，有《平斋词》",
+    "lifeStory": "洪咨夔嘉泰二年进士，历官刑部尚书、翰林学士。其诗学杜甫，词亦清劲。有《平斋词》。",
+    "representativePoetry": [
+      "《眼儿媚·平沙芳草渡头村》",
+      "《浣溪沙·寿蔡子及》"
+    ]
+  },
+  {
+    "name": "魏了翁",
+    "dynasty": "南宋",
+    "courtesyName": "华父",
+    "birthAndDeath": "公元1178年—1237年",
+    "placeOfOrigin": "邛州蒲江（今四川蒲江）",
+    "officialPosition": [
+      "资政殿学士"
+    ],
+    "numberOfArticlesAndPoems": "存词80余首",
+    "historicalEvaluation": "南宋理学家、词人，理学思想融入词作，风格典雅，有《鹤山词》",
+    "lifeStory": "魏了翁庆元五年进士，历官资政殿学士。为南宋著名理学家，其词多写理学感悟，风格典雅。有《鹤山词》。",
+    "representativePoetry": [
+      "《醉落魄·人日南山约应提刑懋之》",
+      "《鹧鸪天·六十日再赋》"
+    ]
+  },
+  {
+    "name": "李好古",
+    "dynasty": "南宋",
+    "courtesyName": "不详",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "不详",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词10余首",
+    "historicalEvaluation": "南宋词人，辛派词人，词风豪放，多写爱国情怀",
+    "lifeStory": "李好古生平不详，其词多写抗金报国之志，风格豪放，属辛派词人。",
+    "representativePoetry": [
+      "《江城子·平沙浅草接天长》",
+      "《水调歌头·和金焦》"
+    ]
+  },
+  {
+    "name": "李曾伯",
+    "dynasty": "南宋",
+    "courtesyName": "长孺",
+    "birthAndDeath": "公元1198年—1268年",
+    "placeOfOrigin": "覃怀（今河南沁阳）",
+    "officialPosition": [
+      "观文殿学士"
+    ],
+    "numberOfArticlesAndPoems": "存词200余首",
+    "historicalEvaluation": "南宋词人，辛派词人，词风豪放，多写爱国情怀，有《可斋词》",
+    "lifeStory": "李曾伯历官观文殿学士、知庆元府等。其词学辛弃疾，多写爱国情怀，风格豪放。有《可斋词》。",
+    "representativePoetry": [
+      "《沁园春·丙午登多景楼和吴履斋韵》",
+      "《水调歌头·送章德茂》"
+    ]
+  },
+  {
+    "name": "方岳",
+    "dynasty": "南宋",
+    "courtesyName": "巨山",
+    "birthAndDeath": "公元1199年—1262年",
+    "placeOfOrigin": "祁门（今安徽祁门）",
+    "officialPosition": [
+      "吏部侍郎"
+    ],
+    "numberOfArticlesAndPoems": "存词70余首",
+    "historicalEvaluation": "南宋诗人、词人，诗风清健，词亦清雅，有《秋崖词》",
+    "lifeStory": "方岳绍定五年进士，历官吏部侍郎。其诗受杨万里影响，词亦清雅可诵。有《秋崖词》。",
+    "representativePoetry": [
+      "《水调歌头·平山堂用东坡韵》",
+      "《满江红·九日》"
+    ]
+  },
+  {
+    "name": "萧泰来",
+    "dynasty": "南宋",
+    "courtesyName": "则阳",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "临江（今江西清江）",
+    "officialPosition": [
+      "御史"
+    ],
+    "numberOfArticlesAndPoems": "存词2首",
+    "historicalEvaluation": "南宋词人，以《霜天晓角·梅》一词闻名，咏物精妙",
+    "lifeStory": "萧泰来绍定二年进士，历官御史。其《霜天晓角·梅》为咏梅名篇，精妙传神。",
+    "representativePoetry": [
+      "《霜天晓角·梅》"
+    ]
+  },
+  {
+    "name": "刘子寰",
+    "dynasty": "南宋",
+    "courtesyName": "圻父",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "建阳（今福建建阳）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词10余首",
+    "historicalEvaluation": "南宋词人，与刘克庄同时，词风清雅",
+    "lifeStory": "刘子寰尝游于真德秀之门，与刘克庄同时，有《篁㟳词》。",
+    "representativePoetry": [
+      "《花发沁园春·呈史沧洲》",
+      "《醉蓬莱·寿参政》"
+    ]
+  },
+  {
+    "name": "陈人杰",
+    "dynasty": "南宋",
+    "courtesyName": "经国",
+    "birthAndDeath": "公元1218年—1243年",
+    "placeOfOrigin": "闽清（今福建闽清）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存词31首",
+    "historicalEvaluation": "南宋词人，以《沁园春》三十一首闻名，词风豪放，多写家国之慨",
+    "lifeStory": "陈人杰早夭，年仅二十六岁。其《沁园春》三十一首，多写家国之慨和身世之感，风格豪放。",
+    "representativePoetry": [
+      "《沁园春·丁酉岁感事》",
+      "《沁园春·问杜鹃》"
+    ]
+  },
+  {
+    "name": "张绍文",
+    "dynasty": "南宋",
+    "courtesyName": "庶成",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "润州（今江苏镇江）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词数首",
+    "historicalEvaluation": "南宋词人，张矩之子，词风清雅",
+    "lifeStory": "张绍文为张矩之子，尝学诗于周弼，有《江村遗稿》。",
+    "representativePoetry": [
+      "《酹江月·淮城感兴》"
+    ]
+  },
+  {
+    "name": "潘牥",
+    "dynasty": "南宋",
+    "courtesyName": "庭坚",
+    "birthAndDeath": "公元1204年—1246年",
+    "placeOfOrigin": "闽县（今福建福州）",
+    "officialPosition": [
+      "太学正"
+    ],
+    "numberOfArticlesAndPoems": "存词10余首",
+    "historicalEvaluation": "南宋词人，以直言敢谏著称，词风清丽",
+    "lifeStory": "潘牥端平二年进士，历官太学正。其为人刚直敢言，词亦清丽可诵。有《紫岩集》。",
+    "representativePoetry": [
+      "《南乡子·题南剑州妓馆》",
+      "《水龙吟·题连州翼然亭》"
+    ]
+  },
+  {
+    "name": "朱继芳",
+    "dynasty": "南宋",
+    "courtesyName": "季实",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "建安（今福建建瓯）",
+    "officialPosition": [
+      "进士"
+    ],
+    "numberOfArticlesAndPoems": "存诗数百首",
+    "historicalEvaluation": "南宋诗人，江湖派诗人，诗风清丽",
+    "lifeStory": "朱继芳嘉定年间进士，为江湖派诗人，诗风清丽，有《静佳集》。",
+    "representativePoetry": [
+      "《尘外》",
+      "《溪桥》"
+    ]
+  },
+  {
+    "name": "叶绍翁",
+    "dynasty": "南宋",
+    "courtesyName": "嗣宗",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "龙泉（今浙江龙泉）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存诗数十首",
+    "historicalEvaluation": "南宋诗人，江湖派诗人，以《游园不值》闻名，诗风清新",
+    "lifeStory": "叶绍翁为江湖派诗人，诗风清新自然。《游园不值》中“春色满园关不住，一枝红杏出墙来”为千古名句。",
+    "representativePoetry": [
+      "《游园不值》",
+      "《夜书所见》"
+    ]
+  },
+  {
+    "name": "高翥",
+    "dynasty": "南宋",
+    "courtesyName": "九万",
+    "birthAndDeath": "公元1170年—1241年",
+    "placeOfOrigin": "余姚（今浙江余姚）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存诗数百首",
+    "historicalEvaluation": "南宋诗人，江湖派诗人，诗风清丽，有《菊涧集》",
+    "lifeStory": "高翥为江湖派诗人，一生布衣，诗风清丽，多写山水田园。有《菊涧集》。",
+    "representativePoetry": [
+      "《秋日》",
+      "《晓出黄山寺》"
+    ]
+  },
+  {
+    "name": "赵师秀",
+    "dynasty": "南宋",
+    "courtesyName": "紫芝",
+    "birthAndDeath": "公元1170年—1219年",
+    "placeOfOrigin": "永嘉（今浙江温州）",
+    "officialPosition": [
+      "高安推官"
+    ],
+    "numberOfArticlesAndPoems": "存诗200余首",
+    "historicalEvaluation": "南宋诗人，永嘉四灵之首，诗风清丽，以五律见长",
+    "lifeStory": "赵师秀为宋宗室，永嘉四灵之首。历官高安推官。其诗学晚唐贾岛、姚合，尤工五律，风格清丽。有《清苑斋集》。",
+    "representativePoetry": [
+      "《约客》",
+      "《雁荡宝冠寺》"
+    ]
+  },
+  {
+    "name": "翁卷",
+    "dynasty": "南宋",
+    "courtesyName": "续古",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "永嘉（今浙江温州）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存诗100余首",
+    "historicalEvaluation": "南宋诗人，永嘉四灵之一，诗风清峭",
+    "lifeStory": "翁卷为永嘉四灵之一，终身未仕。其诗学晚唐，风格清峭，以《乡村四月》最为著名。有《苇碧轩集》。",
+    "representativePoetry": [
+      "《乡村四月》",
+      "《野望》"
+    ]
+  },
+  {
+    "name": "徐照",
+    "dynasty": "南宋",
+    "courtesyName": "道晖",
+    "birthAndDeath": "？—1211年",
+    "placeOfOrigin": "永嘉（今浙江温州）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存诗200余首",
+    "historicalEvaluation": "南宋诗人，永嘉四灵之一，自号山民，诗风清瘦",
+    "lifeStory": "徐照为永嘉四灵之一，终身未仕。其诗学晚唐贾岛、姚合，风格清瘦，以苦吟著称。有《芳兰轩集》。",
+    "representativePoetry": [
+      "《促促词》",
+      "《山中》"
+    ]
+  },
+  {
+    "name": "徐玑",
+    "dynasty": "南宋",
+    "courtesyName": "文渊",
+    "birthAndDeath": "公元1162年—1214年",
+    "placeOfOrigin": "永嘉（今浙江温州）",
+    "officialPosition": [
+      "建安主簿"
+    ],
+    "numberOfArticlesAndPoems": "存诗200余首",
+    "historicalEvaluation": "南宋诗人，永嘉四灵之一，诗风清苦",
+    "lifeStory": "徐玑历官建安主簿等职。其诗学晚唐，风格清苦，为永嘉四灵之一。有《二薇亭集》。",
+    "representativePoetry": [
+      "《新凉》",
+      "《泊舟呈灵晖》"
+    ]
+  },
+  {
+    "name": "姜夔",
+    "dynasty": "南宋",
+    "courtesyName": "尧章",
+    "birthAndDeath": "约1155年—约1221年",
+    "placeOfOrigin": "鄱阳（今江西鄱阳）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存词80余首",
+    "historicalEvaluation": "南宋词人、音乐家，格律词派代表，精通音律，能自度曲，词风清空骚雅",
+    "lifeStory": "姜夔一生布衣，靠卖字和朋友接济为生。庆元中，曾上书乞正太常雅乐。他多才多艺，精通音律，能自度曲，其词格律严密，作品素以空灵含蓄著称。杨万里、范成大等对其诗极为推崇。",
+    "representativePoetry": [
+      "《扬州慢·淮左名都》",
+      "《暗香·旧时月色》",
+      "《疏影·苔枝缀玉》"
+    ]
+  },
+  {
+    "name": "史达祖",
+    "dynasty": "南宋",
+    "courtesyName": "邦卿",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "汴（今河南开封）",
+    "officialPosition": [
+      "韩侂胄门下堂吏"
+    ],
+    "numberOfArticlesAndPoems": "存词110余首",
+    "historicalEvaluation": "南宋词人，以咏物词见长，词风工巧，有《梅溪词》",
+    "lifeStory": "史达祖为韩侂胄门下堂吏，韩败后受牵连被贬死。其词工于咏物，语言精工，与姜夔、吴文英等齐名。有《梅溪词》二卷。",
+    "representativePoetry": [
+      "《双双燕·咏燕》",
+      "《绮罗香·咏春雨》"
+    ]
+  },
+  {
+    "name": "高观国",
+    "dynasty": "南宋",
+    "courtesyName": "宾王",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "山阴（今浙江绍兴）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存词100余首",
+    "historicalEvaluation": "南宋词人，与史达祖齐名，词风工整清丽，有《竹屋痴语》",
+    "lifeStory": "高观国生平不详，与史达祖同时，常相唱和。其词工于咏物，格律严谨。有《竹屋痴语》。",
+    "representativePoetry": [
+      "《少年游·草》",
+      "《齐天乐·中秋夜怀梅溪》"
+    ]
+  },
+  {
+    "name": "卢祖皋",
+    "dynasty": "南宋",
+    "courtesyName": "申之",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "永嘉（今浙江温州）",
+    "officialPosition": [
+      "军器少监"
+    ],
+    "numberOfArticlesAndPoems": "存词20余首",
+    "historicalEvaluation": "南宋词人，楼钥之甥，词风婉约清丽，有《蒲江词》",
+    "lifeStory": "卢祖皋庆元年间进士，嘉定中为军器少监。其词婉约清丽，有《蒲江词》。",
+    "representativePoetry": [
+      "《江城子·画楼帘幕卷新晴》",
+      "《宴清都·春讯飞琼管》"
+    ]
+  },
+  {
+    "name": "张辑",
+    "dynasty": "南宋",
+    "courtesyName": "宗瑞",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "鄱阳（今江西鄱阳）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词40余首",
+    "historicalEvaluation": "南宋词人，受姜夔影响，词风清雅，有《东泽绮语债》",
+    "lifeStory": "张辑生平不详，其词有《东泽绮语债》，多写江湖之趣，受姜夔影响。",
+    "representativePoetry": [
+      "《月上瓜洲·南徐多景楼作》",
+      "《疏帘淡月·秋思》"
+    ]
+  },
+  {
+    "name": "黄机",
+    "dynasty": "南宋",
+    "courtesyName": "几仲",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "东阳（今浙江东阳）",
+    "officialPosition": [
+      "不详"
+    ],
+    "numberOfArticlesAndPoems": "存词90余首",
+    "historicalEvaluation": "南宋词人，辛派词人，词风豪放，与辛弃疾唱和，有《竹斋诗余》",
+    "lifeStory": "黄机尝仕宦，与岳珂唱和。其词学辛弃疾，多写报国情怀。有《竹斋诗余》。",
+    "representativePoetry": [
+      "《霜天晓角·仪真江上夜泊》",
+      "《满江红·送郑都事》"
+    ]
+  },
+  {
+    "name": "张镃",
+    "dynasty": "南宋",
+    "courtesyName": "功甫",
+    "birthAndDeath": "公元1153年—约1211年",
+    "placeOfOrigin": "西秦（今陕西）",
+    "officialPosition": [
+      "奉议郎"
+    ],
+    "numberOfArticlesAndPoems": "存词80余首",
+    "historicalEvaluation": "南宋词人，号约斋，与姜夔交游，词风清丽，有《玉照堂词》",
+    "lifeStory": "张镃为张俊之曾孙，官奉议郎。自号约斋，与姜夔交游甚密。其词清丽可诵，有《玉照堂词》。",
+    "representativePoetry": [
+      "《满庭芳·促织儿》",
+      "《宴山亭·幽梦初回》"
+    ]
+  },
+  {
+    "name": "刘过",
+    "dynasty": "南宋",
+    "courtesyName": "改之",
+    "birthAndDeath": "公元1154年—1206年",
+    "placeOfOrigin": "吉州太和（今江西泰和）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存词80余首",
+    "historicalEvaluation": "南宋词人，辛派词人代表，与辛弃疾交游，词风豪放，有《龙洲词》",
+    "lifeStory": "刘过四次应举不中，流落江湖间，与陆游、辛弃疾、陈亮等交游。其词多写抗金报国之志，风格豪放。有《龙洲词》。",
+    "representativePoetry": [
+      "《沁园春·斗酒彘肩》",
+      "《唐多令·芦叶满汀洲》"
+    ]
+  },
+  {
+    "name": "刘仙伦",
+    "dynasty": "南宋",
+    "courtesyName": "叔儗",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "庐陵（今江西吉安）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存词30余首",
+    "historicalEvaluation": "南宋词人，与刘过齐名，并称庐陵二刘，词风豪放",
+    "lifeStory": "刘仙伦为布衣，与刘过齐名，时称庐陵二刘。其词豪放，有《招山词》。",
+    "representativePoetry": [
+      "《贺新郎·题吴江》",
+      "《念奴娇·送张明之赴京西》"
+    ]
+  },
+  {
+    "name": "赵以夫",
+    "dynasty": "南宋",
+    "courtesyName": "用父",
+    "birthAndDeath": "公元1189年—1256年",
+    "placeOfOrigin": "长乐（今福建长乐）",
+    "officialPosition": [
+      "资政殿学士"
+    ],
+    "numberOfArticlesAndPoems": "存词60余首",
+    "historicalEvaluation": "南宋词人，有《虚斋乐府》，词风清雅",
+    "lifeStory": "赵以夫为宋宗室，历官资政殿学士。其词清雅，有《虚斋乐府》。",
+    "representativePoetry": [
+      "《扬州慢·琼花》",
+      "《念奴娇·重九席上》"
+    ]
+  },
+  {
+    "name": "吴文英",
+    "dynasty": "南宋",
+    "courtesyName": "君特",
+    "birthAndDeath": "约1200年—约1260年",
+    "placeOfOrigin": "四明（今浙江宁波）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存词340余首",
+    "historicalEvaluation": "南宋词人，格律词派代表，词风密丽深涩，有《梦窗词》",
+    "lifeStory": "吴文英一生未仕，以布衣终老。从吴毅夫游。其词工于雕琢，语言秾丽，意象密集，讲究格律音韵。有《梦窗词》。",
+    "representativePoetry": [
+      "《风入松·听风听雨过清明》",
+      "《八声甘州·渺空烟四远》",
+      "《莺啼序·残寒正欺病酒》"
+    ]
+  },
+  {
+    "name": "周密",
+    "dynasty": "南宋末",
+    "courtesyName": "公谨",
+    "birthAndDeath": "公元1232年—1298年",
+    "placeOfOrigin": "济南（今山东济南）",
+    "officialPosition": [
+      "义乌令"
+    ],
+    "numberOfArticlesAndPoems": "存词150余首",
+    "historicalEvaluation": "南宋词人、文学家，宋末四大家之一，词风清雅，有《草窗词》",
+    "lifeStory": "周密宋末曾任义乌令。宋亡后不仕，居杭州，以著述自娱。其词格律严谨，风格清丽。著有《草窗词》、《武林旧事》、《齐东野语》等。",
+    "representativePoetry": [
+      "《曲游春·禁苑东风外》",
+      "《一萼红·登蓬莱阁有感》"
+    ]
+  },
+  {
+    "name": "张炎",
+    "dynasty": "南宋末",
+    "courtesyName": "叔夏",
+    "birthAndDeath": "公元1248年—约1320年",
+    "placeOfOrigin": "临安（今浙江杭州）",
+    "officialPosition": [
+      "布衣"
+    ],
+    "numberOfArticlesAndPoems": "存词300余首",
+    "historicalEvaluation": "南宋词人、词论家，宋末四大家之一，著有《词源》，有《山中白云词》",
+    "lifeStory": "张炎为南宋名将张俊之后，宋亡后家道中落，流落以终。其词多写故国之思，风格清雅。所著《词源》是宋代重要词学理论著作。",
+    "representativePoetry": [
+      "《高阳台·西湖春感》",
+      "《解连环·孤雁》"
+    ]
+  },
+  {
+    "name": "王沂孙",
+    "dynasty": "南宋末",
+    "courtesyName": "圣与",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "会稽（今浙江绍兴）",
+    "officialPosition": [
+      "庆元路学正"
+    ],
+    "numberOfArticlesAndPoems": "存词60余首",
+    "historicalEvaluation": "南宋词人，宋末四大家之一，以咏物词见长，有《花外集》",
+    "lifeStory": "王沂孙宋亡后仕元，为庆元路学正。其词多咏物之作，隐晦曲折，寄托遥深。有《花外集》一卷。",
+    "representativePoetry": [
+      "《眉妩·新月》",
+      "《齐天乐·蝉》",
+      "《水龙吟·落叶》"
+    ]
+  },
+  {
+    "name": "蒋捷",
+    "dynasty": "南宋末",
+    "courtesyName": "胜欲",
+    "birthAndDeath": "生卒年不详",
+    "placeOfOrigin": "义兴（今江苏宜兴）",
+    "officialPosition": [
+      "进士"
+    ],
+    "numberOfArticlesAndPoems": "存词90余首",
+    "historicalEvaluation": "南宋词人，宋末四大家之一，词风多样，有《竹山词》",
+    "lifeStory": "蒋捷咸淳十年进士。宋亡后隐居不仕，抱节以终。其词多写亡国之痛和故国之思，风格多样。有《竹山词》一卷。",
+    "representativePoetry": [
+      "《虞美人·听雨》",
+      "《一剪梅·舟过吴江》",
+      "《贺新郎·兵后寓吴》"
+    ]
+  }
+]
