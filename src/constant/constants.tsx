@@ -207,6 +207,8 @@ export const YUAN_POETS: any = require('../data/poets/YuanPoets.json');
 export const MING_POETS: any = require('../data/poets/MingPoets.json');
 // 清朝诗人
 export const QING_POETS: any = require('../data/poets/QingPoets.json');
+// 近代诗人
+export const MODERN_POETS: any = require('../data/poets/ModernPoets.json');
 
 // 成语故事列表
 export const IDIOM_STORY: any = require('../data/stories/idiomStories.json');

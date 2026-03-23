@@ -29,6 +29,7 @@ import {
   YUAN_POETS,
   MING_POETS,
   QING_POETS,
+  MODERN_POETS,
 } from '../../../constant/constants';
 
 interface Props {
@@ -54,7 +55,7 @@ class PoetList extends Component<Props, State> {
       selectedDynasty: null,
       selectedPoet: null,
       dynasties: [
-        '先秦', '秦朝', '两汉', '魏晋', '南北朝', '隋朝', '唐朝', '五代', '宋朝', '元朝', '明朝', '清朝'
+        '先秦', '秦朝', '两汉', '魏晋', '南北朝', '隋朝', '唐朝', '五代', '宋朝', '元朝', '明朝', '清朝', '近代'
       ],
       filteredPoets: [],
       groupedSections: [],
@@ -128,7 +129,12 @@ class PoetList extends Component<Props, State> {
         title: "清朝",
         count: QING_POETS.length,
         data: QING_POETS,
-      }
+      },
+      {
+        title: "近代",
+        count: MODERN_POETS.length,
+        data: MODERN_POETS,
+      },
     ];
     if (this.state.selectedDynasty) {
       if (this.state.selectedDynasty == '先秦') {
@@ -225,6 +231,14 @@ class PoetList extends Component<Props, State> {
             title: "清朝",
             count: QING_POETS.length,
             data: QING_POETS,
+          }
+        ]
+      } else if (this.state.selectedDynasty == '近代') {
+        allPoets = [
+          {
+            title: "近代",
+            count: MODERN_POETS.length,
+            data: MODERN_POETS,
           }
         ]
       }
