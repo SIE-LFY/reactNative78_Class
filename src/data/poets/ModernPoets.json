@@ -1,0 +1,696 @@
+[
+  {
+    "name": "毛泽东",
+    "dynasty": "近代",
+    "courtesyName": "润之",
+    "birthAndDeath": "公元1893年—1976年",
+    "placeOfOrigin": "湖南湘潭",
+    "officialPosition": [
+      "中华人民共和国主席",
+      "中国共产党中央委员会主席"
+    ],
+    "numberOfArticlesAndPoems": "存诗约100余首，正式发表约50余首",
+    "historicalEvaluation": "伟大的政治家、军事家、诗人，其诗词气势磅礴、境界开阔，将古典诗词形式与革命现实主义、浪漫主义完美结合，是20世纪中国诗词创作的巅峰代表",
+    "lifeStory": "毛泽东早年即以诗才闻名，在长沙求学期间创作《沁园春·长沙》等名篇。其诗词创作贯穿中国革命和建设的各个历史时期：井冈山时期的《西江月·井冈山》、长征时期的《七律·长征》《念奴娇·昆仑》、抗日战争时期的《沁园春·雪》、解放战争时期的《七律·人民解放军占领南京》、建国后的《水调歌头·游泳》《卜算子·咏梅》等。其诗词以豪放雄浑为主调，兼有婉约深情之作，充分展现了革命者的壮志豪情和诗人特有的浪漫情怀。",
+    "representativePoetry": [
+      "《沁园春·长沙》",
+      "《沁园春·雪》",
+      "《七律·长征》",
+      "《七律·人民解放军占领南京》",
+      "《水调歌头·游泳》",
+      "《卜算子·咏梅》",
+      "《采桑子·重阳》",
+      "《忆秦娥·娄山关》"
+    ]
+  },
+  {
+    "name": "陈独秀",
+    "dynasty": "近代",
+    "courtesyName": "仲甫",
+    "birthAndDeath": "公元1879年—1942年",
+    "placeOfOrigin": "安徽怀宁",
+    "officialPosition": [
+      "北京大学文科学长"
+    ],
+    "numberOfArticlesAndPoems": "存诗百余篇，著有《独秀文存》",
+    "historicalEvaluation": "新文化运动领袖，中国共产党主要创始人之一，旧体诗创作成就卓著，诗风雄健凌厉",
+    "lifeStory": "陈独秀为五四新文化运动主将，1915年创办《新青年》杂志。其白话诗虽少，但旧体诗创作贯穿终生，传世作品百余篇。代表作《感怀二十首》自陈子昂《感遇》出，《金粉泪》五十六首师法龚自珍《己亥杂诗》，皆为政治咏怀诗，表现担当与关怀，一秉"诗言志"的传统[citation:5]。",
+    "representativePoetry": [
+      "《感怀二十首》",
+      "《金粉泪》",
+      "《本事诗》"
+    ]
+  },
+  {
+    "name": "鲁迅",
+    "dynasty": "近代",
+    "courtesyName": "豫才",
+    "birthAndDeath": "公元1881年—1936年",
+    "placeOfOrigin": "浙江绍兴",
+    "officialPosition": [
+      "教育部佥事"
+    ],
+    "numberOfArticlesAndPoems": "存诗60余首，著有《鲁迅全集》",
+    "historicalEvaluation": "中国现代文学奠基人，旧体诗成就极高，诗风高古沉郁，下笔精悍绝伦",
+    "lifeStory": "鲁迅为现代文学巨匠，其旧体诗数量虽不多（约郁达夫的1/10），但艺术造诣远超同时代人。诗风高古沉郁，下笔精悍绝伦，代表作《自题小像》"我以我血荐轩辕"、《无题》"横眉冷对千夫指"皆为传世名句[citation:5]。",
+    "representativePoetry": [
+      "《自题小像》",
+      "《无题》",
+      "《惯于长夜过春时》"
+    ]
+  },
+  {
+    "name": "郁达夫",
+    "dynasty": "近代",
+    "courtesyName": "达夫",
+    "birthAndDeath": "公元1896年—1945年",
+    "placeOfOrigin": "浙江富阳",
+    "officialPosition": [
+      "创造社发起人"
+    ],
+    "numberOfArticlesAndPoems": "存旧体诗近600篇",
+    "historicalEvaluation": "现代小说家、诗人，创造社代表，旧体诗成就极高，诗风感伤流丽",
+    "lifeStory": "郁达夫为创造社发起人之一，1921年出版短篇小说集《沉沦》。其旧体诗传世近600篇，为新文学家中写旧体诗最多者。诗风感伤流丽，师承晚唐小李杜及清人吴梅村、黄仲则，被郭沫若、刘海粟等推为旧诗成就在新小说之上[citation:5][citation:9]。",
+    "representativePoetry": [
+      "《钓台题壁》",
+      "《过小金井川看樱》",
+      "《毁家诗纪》"
+    ]
+  },
+  {
+    "name": "胡适",
+    "dynasty": "近代",
+    "courtesyName": "适之",
+    "birthAndDeath": "公元1891年—1962年",
+    "placeOfOrigin": "安徽绩溪",
+    "officialPosition": [
+      "北京大学校长"
+    ],
+    "numberOfArticlesAndPoems": "著有《尝试集》",
+    "historicalEvaluation": "新文化运动领袖，中国第一部白话新诗集《尝试集》作者，白话诗开创者",
+    "lifeStory": "胡适1917年发表《文学改良刍议》，1920年出版中国第一部白话新诗集《尝试集》，为新诗开山之作。其旧体诗创作始于1907年，后转向"白话旧体诗"，主张"清楚如话"，反对用典[citation:4][citation:5]。",
+    "representativePoetry": [
+      "《蝴蝶》",
+      "《一念》",
+      "《希望》"
+    ]
+  },
+  {
+    "name": "徐志摩",
+    "dynasty": "近代",
+    "courtesyName": "志摩",
+    "birthAndDeath": "公元1897年—1931年",
+    "placeOfOrigin": "浙江海宁",
+    "officialPosition": [
+      "北京大学教授"
+    ],
+    "numberOfArticlesAndPoems": "著有《志摩的诗》《翡冷翠的一夜》《猛虎集》",
+    "historicalEvaluation": "新月派代表诗人，中国现代诗坛最富盛名的诗人之一，诗风浪漫唯美",
+    "lifeStory": "徐志摩1921年赴英国剑桥大学留学，深受欧美浪漫主义影响。1923年参与发起新月社，为新诗格律化运动核心人物。其诗字句清新、韵律谐和、想象丰富，代表作《再别康桥》为中国现代诗经典[citation:2][citation:4][citation:9]。",
+    "representativePoetry": [
+      "《再别康桥》",
+      "《翡冷翠的一夜》",
+      "《雪花的快乐》"
+    ]
+  },
+  {
+    "name": "闻一多",
+    "dynasty": "近代",
+    "courtesyName": "友三",
+    "birthAndDeath": "公元1899年—1946年",
+    "placeOfOrigin": "湖北浠水",
+    "officialPosition": [
+      "清华大学教授"
+    ],
+    "numberOfArticlesAndPoems": "著有《红烛》《死水》",
+    "historicalEvaluation": "新月派代表诗人，新格律诗倡导者，提出诗歌"三美"原则，爱国诗人",
+    "lifeStory": "闻一多1923年出版诗集《红烛》，1928年出版《死水》。他提出新诗应有"音乐之美、绘画之美、建筑之美"的格律化主张，对中国新诗发展影响深远。1946年因反对内战被暗杀[citation:2][citation:4][citation:7]。",
+    "representativePoetry": [
+      "《死水》",
+      "《红烛》",
+      "《七子之歌》"
+    ]
+  },
+  {
+    "name": "戴望舒",
+    "dynasty": "近代",
+    "courtesyName": "朝安",
+    "birthAndDeath": "公元1905年—1950年",
+    "placeOfOrigin": "浙江杭州",
+    "officialPosition": [
+      "《星岛日报》编辑"
+    ],
+    "numberOfArticlesAndPoems": "著有《我的记忆》《望舒草》《灾难的岁月》",
+    "historicalEvaluation": "现代派象征主义诗人代表，《雨巷》作者，被誉为"雨巷诗人"，诗风融合象征主义与中国古典意境",
+    "lifeStory": "戴望舒1927年发表《雨巷》，一举成名。1932年赴法国留学，研习象征主义文学。其诗作融合西方象征主义与中国古典意象，是现代诗派的开创者之一。抗战期间因宣传抗日被捕，诗风转向悲慨[citation:2][citation:4][citation:9]。",
+    "representativePoetry": [
+      "《雨巷》",
+      "《我的记忆》",
+      "《狱中题壁》"
+    ]
+  },
+  {
+    "name": "郭沫若",
+    "dynasty": "近代",
+    "courtesyName": "鼎堂",
+    "birthAndDeath": "公元1892年—1978年",
+    "placeOfOrigin": "四川乐山",
+    "officialPosition": [
+      "中国科学院院长"
+    ],
+    "numberOfArticlesAndPoems": "著有《女神》《星空》",
+    "historicalEvaluation": "创造社发起人，浪漫主义诗人代表，《女神》开一代诗风，狂飙突进的时代精神",
+    "lifeStory": "郭沫若1921年与郁达夫等发起创造社，同年出版诗集《女神》，以磅礴气势、创造精神开一代诗风，传达五四时代精神，代表中国新诗初期最高成就[citation:4][citation:6]。",
+    "representativePoetry": [
+      "《凤凰涅槃》",
+      "《天狗》",
+      "《炉中煤》"
+    ]
+  },
+  {
+    "name": "艾青",
+    "dynasty": "近代",
+    "courtesyName": "艾青",
+    "birthAndDeath": "公元1910年—1996年",
+    "placeOfOrigin": "浙江金华",
+    "officialPosition": [
+      "中国作协副主席"
+    ],
+    "numberOfArticlesAndPoems": "著有《大堰河》《北方》《向太阳》",
+    "historicalEvaluation": "中国现代诗代表诗人之一，30年代末至40年代被称为"艾青的时代"，诗风深沉雄浑",
+    "lifeStory": "艾青1933年发表《大堰河——我的保姆》成名。抗战爆发后成为最具代表性诗人，其诗贴近现实，充满爱国主义激情，30年代末到40年代中期被诗坛称为"艾青的时代"[citation:2][citation:4][citation:6]。",
+    "representativePoetry": [
+      "《大堰河——我的保姆》",
+      "《北方》",
+      "《向太阳》"
+    ]
+  },
+  {
+    "name": "卞之琳",
+    "dynasty": "近代",
+    "courtesyName": "之琳",
+    "birthAndDeath": "公元1910年—2000年",
+    "placeOfOrigin": "江苏海门",
+    "officialPosition": [
+      "北京大学教授"
+    ],
+    "numberOfArticlesAndPoems": "著有《三秋草》《鱼目集》《十年诗草》",
+    "historicalEvaluation": "现代派诗人，"汉园三诗人"之一，诗风重意象创造，以《断章》闻名于世",
+    "lifeStory": "卞之琳为新月派和现代派代表诗人，其诗重意象创造而省略联络，诗意大多晦涩，充满智慧闪光和哲理趣味。代表作《断章》"你站在桥上看风景"为现代诗经典[citation:2][citation:4]。",
+    "representativePoetry": [
+      "《断章》",
+      "《距离的组织》",
+      "《尺八》"
+    ]
+  },
+  {
+    "name": "穆旦",
+    "dynasty": "近代",
+    "courtesyName": "查良铮",
+    "birthAndDeath": "公元1918年—1977年",
+    "placeOfOrigin": "天津",
+    "officialPosition": [
+      "南开大学教授"
+    ],
+    "numberOfArticlesAndPoems": "著有《探险队》《穆旦诗集》《旗》",
+    "historicalEvaluation": "九叶诗派代表诗人，现代主义诗人，被推为现代诗歌第一人，诗风富于象征寓意和心灵思辨",
+    "lifeStory": "穆旦20世纪40年代即为最受欢迎青年诗人，80年代后许多现代文学专家推其为现代诗歌第一人。其诗富于象征寓意和心灵思辨，代表作《冥想》等[citation:2][citation:6]。",
+    "representativePoetry": [
+      "《赞美》",
+      "《诗八首》",
+      "《冥想》"
+    ]
+  },
+  {
+    "name": "李金发",
+    "dynasty": "近代",
+    "courtesyName": "金发",
+    "birthAndDeath": "公元1900年—1976年",
+    "placeOfOrigin": "广东梅县",
+    "officialPosition": [
+      "广州美术学院院长"
+    ],
+    "numberOfArticlesAndPoems": "著有《微雨》《为幸福而歌》《食客与凶年》",
+    "historicalEvaluation": "中国象征诗派开创者，以"丑、怪、忧郁"为美，对新诗艺术进行有益探索",
+    "lifeStory": "李金发将灰色意象引进诗歌领域，以丑、怪、忧郁为美，为中国新诗开拓者。1925-1927年出版的《微雨》《为幸福而歌》《食客与凶年》是中国早期象征诗派代表作[citation:2][citation:4]。",
+    "representativePoetry": [
+      "《弃妇》",
+      "《有感》"
+    ]
+  },
+  {
+    "name": "朱湘",
+    "dynasty": "近代",
+    "courtesyName": "子沅",
+    "birthAndDeath": "公元1904年—1933年",
+    "placeOfOrigin": "湖南沅陵",
+    "officialPosition": [
+      "安徽大学外文系主任"
+    ],
+    "numberOfArticlesAndPoems": "著有《夏天》《草莽》《石门集》",
+    "historicalEvaluation": "新月派诗人，"清华四子"之一，提倡格律诗，诗风清奇幽婉、沉郁感伤",
+    "lifeStory": "朱湘为新月派重要诗人，1925年出版第一本诗集《夏天》。他提倡格律诗运动，注重诗歌音乐美。因与徐志摩不合而决裂，1933年自沉于南京至上海江轮，年仅29岁[citation:2][citation:3]。",
+    "representativePoetry": [
+      "《采莲曲》",
+      "《葬我》",
+      "《有一座坟墓》"
+    ]
+  },
+  {
+    "name": "林徽因",
+    "dynasty": "近代",
+    "courtesyName": "徽音",
+    "birthAndDeath": "公元1904年—1955年",
+    "placeOfOrigin": "福建闽侯",
+    "officialPosition": [
+      "清华大学教授"
+    ],
+    "numberOfArticlesAndPoems": "著有《林徽因诗集》",
+    "historicalEvaluation": "建筑师、诗人，新月派重要诗人，诗风清丽婉约，《你是人间四月天》传诵至今",
+    "lifeStory": "林徽因建筑学术成就卓著，同时是新月派重要诗人。其诗清丽婉约，代表作《你是人间四月天》广为传诵[citation:2]。",
+    "representativePoetry": [
+      "《你是人间四月天》",
+      "《莲灯》"
+    ]
+  },
+  {
+    "name": "何其芳",
+    "dynasty": "近代",
+    "courtesyName": "永璜",
+    "birthAndDeath": "公元1912年—1977年",
+    "placeOfOrigin": "四川万县",
+    "officialPosition": [
+      "中国社会科学院副院长"
+    ],
+    "numberOfArticlesAndPoems": "著有《预言》《夜歌》",
+    "historicalEvaluation": "现代派诗人，"汉园三诗人"之一，诗风细腻华丽，后期转向革命抒情",
+    "lifeStory": "何其芳创作之初讲究完整形式、严格韵律、谐美节奏，诗风细腻华丽。后期诗风充满时代强音，代表作《我为少男少女们歌唱》[citation:2][citation:4]。",
+    "representativePoetry": [
+      "《预言》",
+      "《我为少男少女们歌唱》",
+      "《生活是多么广阔》"
+    ]
+  },
+  {
+    "name": "冯至",
+    "dynasty": "近代",
+    "courtesyName": "冯承植",
+    "birthAndDeath": "公元1905年—1993年",
+    "placeOfOrigin": "河北涿州",
+    "officialPosition": [
+      "北京大学教授"
+    ],
+    "numberOfArticlesAndPoems": "著有《昨日之歌》《北游及其他》《十四行集》",
+    "historicalEvaluation": "现代诗人，被鲁迅赞为"中国最优秀的抒情诗人"，现代派大家",
+    "lifeStory": "冯至1927年出版《昨日之歌》，1929年出版《北游及其他》，后出版《十四行集》。鲁迅曾赞其为"中国最优秀的抒情诗人"[citation:2]。",
+    "representativePoetry": [
+      "《蛇》",
+      "《十四行集》"
+    ]
+  },
+  {
+    "name": "刘半农",
+    "dynasty": "近代",
+    "courtesyName": "半农",
+    "birthAndDeath": "公元1891年—1934年",
+    "placeOfOrigin": "江苏江阴",
+    "officialPosition": [
+      "北京大学教授"
+    ],
+    "numberOfArticlesAndPoems": "著有《扬鞭集》《瓦釜集》",
+    "historicalEvaluation": "新文化运动先驱，白话诗倡导者，坚持诗歌应展现自我真情实感",
+    "lifeStory": "刘半农为五四新文化运动先驱，主张破坏旧韵、重造新韵，增多诗体、以今语作曲。其白话诗语言质朴，代表作《教我如何不想她》开创"她"字用法[citation:2][citation:4]。",
+    "representativePoetry": [
+      "《教我如何不想她》",
+      "《一个小农家的暮》"
+    ]
+  },
+  {
+    "name": "汪静之",
+    "dynasty": "近代",
+    "courtesyName": "静之",
+    "birthAndDeath": "公元1902年—1996年",
+    "placeOfOrigin": "安徽绩溪",
+    "officialPosition": [
+      "湖畔诗社社长"
+    ],
+    "numberOfArticlesAndPoems": "著有《蕙的风》",
+    "historicalEvaluation": "湖畔诗社代表诗人，1922年《蕙的风》出版在全国掀起巨大反响",
+    "lifeStory": "汪静之为湖畔诗社社长，1922年出版诗集《蕙的风》，在全国掀起巨大反响，为五四时期重要爱情诗人[citation:2]。",
+    "representativePoetry": [
+      "《蕙的风》",
+      "《伊的眼》"
+    ]
+  },
+  {
+    "name": "苏曼殊",
+    "dynasty": "近代",
+    "courtesyName": "子谷",
+    "birthAndDeath": "公元1884年—1918年",
+    "placeOfOrigin": "广东香山",
+    "officialPosition": [
+      "僧人、诗人"
+    ],
+    "numberOfArticlesAndPoems": "存诗百余首，著有《曼殊全集》",
+    "historicalEvaluation": "近代诗人、画家、僧人，南社代表诗人，诗风哀感顽艳，为近代抒情诗名家",
+    "lifeStory": "苏曼殊为近代著名诗僧，早年留学日本，参加南社。其诗哀感顽艳，为近代抒情诗名家，与陈独秀有《本事诗》唱和[citation:5]。",
+    "representativePoetry": [
+      "《本事诗》",
+      "《过若松町有感》"
+    ]
+  },
+  {
+    "name": "王国维",
+    "dynasty": "近代",
+    "courtesyName": "静安",
+    "birthAndDeath": "公元1877年—1927年",
+    "placeOfOrigin": "浙江海宁",
+    "officialPosition": [
+      "清华研究院导师"
+    ],
+    "numberOfArticlesAndPoems": "存词百余首，著有《人间词话》《观堂集林》",
+    "historicalEvaluation": "近代著名学者、词人，《人间词话》为词学经典，词作沉郁悲慨",
+    "lifeStory": "王国维为近代学术巨擘，1927年自沉于颐和园昆明湖。其词学《人间词话》提出"境界说"，影响深远。词作沉郁悲慨，收入《观堂集林》[citation:8]。",
+    "representativePoetry": [
+      "《蝶恋花·阅尽天涯离别苦》",
+      "《浣溪沙·山寺微茫背夕曛》"
+    ]
+  },
+  {
+    "name": "秋瑾",
+    "dynasty": "近代",
+    "courtesyName": "竞雄",
+    "birthAndDeath": "公元1875年—1907年",
+    "placeOfOrigin": "浙江山阴",
+    "officialPosition": [
+      "光复会会员"
+    ],
+    "numberOfArticlesAndPoems": "存诗百余首，著有《秋瑾集》",
+    "historicalEvaluation": "清末女革命家、诗人，诗风慷慨悲壮，充满爱国激情，为近代女性文学代表",
+    "lifeStory": "秋瑾为辛亥革命先驱，1907年因起义事泄被捕就义。其诗多写革命抱负和妇女解放，风格慷慨悲壮、豪迈激昂[citation:8]。",
+    "representativePoetry": [
+      "《对酒》",
+      "《黄海舟中日人索句并见日俄战争地图》"
+    ]
+  },
+  {
+    "name": "柳亚子",
+    "dynasty": "近代",
+    "courtesyName": "亚子",
+    "birthAndDeath": "公元1887年—1958年",
+    "placeOfOrigin": "江苏吴江",
+    "officialPosition": [
+      "南社社长",
+      "中央人民政府委员"
+    ],
+    "numberOfArticlesAndPoems": "存诗7000余首、词200首，数量居近代诗家之冠",
+    "historicalEvaluation": "近代著名诗人，南社领袖，以诗歌为武器的政治诗人，诗风高歌慷慨、声情激越，推崇唐音",
+    "lifeStory": "柳亚子为南社创办人之一，曾任孙中山总统府秘书。其一生以诗歌为武器，诗风豪放，推崇夏完淳、顾炎武、龚自珍三家。1949年出席中国人民政治协商会议第一届全体会议。建国后历任中央人民政府委员、全国人大常委会委员。",
+    "representativePoetry": [
+      "《放歌》",
+      "《吊鉴湖秋女士》",
+      "《自题磨剑室诗词后》"
+    ]
+  },
+  {
+    "name": "黄节",
+    "dynasty": "近代",
+    "courtesyName": "晦闻",
+    "birthAndDeath": "公元1873年—1935年",
+    "placeOfOrigin": "广东顺德",
+    "officialPosition": [
+      "北京大学教授"
+    ],
+    "numberOfArticlesAndPoems": "著有《蒹葭楼诗》",
+    "historicalEvaluation": "近代诗人、学者，南社成员，诗学成就卓著，诗风沉郁苍凉",
+    "lifeStory": "黄节清末在上海与章太炎、马叙伦等创立国学保存会，创办《国粹学报》。民国成立后加入南社，1917年受聘为北京大学文学院教授，专授中国诗学。因对时局不满，拒任北洋政府秘书长。其诗多写故国之思，风格沉郁。",
+    "representativePoetry": [
+      "《岁暮示秋枚》",
+      "《岳坟》"
+    ]
+  },
+  {
+    "name": "陈寅恪",
+    "dynasty": "近代",
+    "courtesyName": "寅恪",
+    "birthAndDeath": "公元1890年—1969年",
+    "placeOfOrigin": "江西修水",
+    "officialPosition": [
+      "清华大学教授",
+      "中山大学教授"
+    ],
+    "numberOfArticlesAndPoems": "著有《寒柳堂集》《陈寅恪诗集》",
+    "historicalEvaluation": "近代史学大师、诗人，诗风沉郁顿挫，多写家国之痛，被誉为"史家之诗"",
+    "lifeStory": "陈寅恪早年留学欧美，1925年受聘清华国学研究院导师。抗战时期南迁，任教于西南联大、香港大学、中山大学。其诗多写故国之思和文化之忧，风格沉郁，有《挽王静安先生》等名篇。",
+    "representativePoetry": [
+      "《挽王静安先生》",
+      "《丙戌春游英归国舟中作》"
+    ]
+  },
+  {
+    "name": "钱锺书",
+    "dynasty": "近代",
+    "courtesyName": "默存",
+    "birthAndDeath": "公元1910年—1998年",
+    "placeOfOrigin": "江苏无锡",
+    "officialPosition": [
+      "中国社会科学院副院长"
+    ],
+    "numberOfArticlesAndPoems": "著有《槐聚诗存》",
+    "historicalEvaluation": "现代学者、作家，旧体诗创作成就卓著，诗风清隽典雅，多有哲理思考",
+    "lifeStory": "钱锺书为著名学者、作家，长篇小说《围城》为其代表作。其旧体诗创作贯穿一生，诗风清隽典雅，多写读书感悟和人生哲理，有《槐聚诗存》传世。",
+    "representativePoetry": [
+      "《秋怀》",
+      "《得石遗先生书》"
+    ]
+  },
+  {
+    "name": "聂绀弩",
+    "dynasty": "近代",
+    "courtesyName": "绀弩",
+    "birthAndDeath": "公元1903年—1986年",
+    "placeOfOrigin": "湖北京山",
+    "officialPosition": [
+      "人民文学出版社副总编辑"
+    ],
+    "numberOfArticlesAndPoems": "著有《散宜生诗》",
+    "historicalEvaluation": "著名杂文家、诗人，诗作新奇而不失韵味、幽默而满含辛酸，被称作"散宜生体"",
+    "lifeStory": "聂绀弩为著名杂文家、诗人，曾任香港《文汇报》总主笔、人民文学出版社副总编辑。其诗作风格独特，用词新奇，真切乐观，夹杂嘲讽，晚年诗作尤为后人称道。",
+    "representativePoetry": [
+      "《伐木赠李锦波》",
+      "《搓草绳》",
+      "《清厕同枚子》"
+    ]
+  },
+  {
+    "name": "溥儒",
+    "dynasty": "近代",
+    "courtesyName": "心畲",
+    "birthAndDeath": "公元1896年—1963年",
+    "placeOfOrigin": "北京",
+    "officialPosition": [
+      "画家、诗人"
+    ],
+    "numberOfArticlesAndPoems": "著有《寒玉堂诗》",
+    "historicalEvaluation": "近代画家、诗人，清皇族后裔，诗画兼擅，诗风清雅淡远",
+    "lifeStory": "溥儒为清恭亲王奕訢之孙，曾留学德国。回国后笃嗜诗文、书画，与张大千有"南张北溥"之誉。解放前夕赴台湾，1963年病故。其诗多写山水之趣和故国之思，风格清雅。",
+    "representativePoetry": [
+      "《渡沈家门》",
+      "《寒玉堂诗》"
+    ]
+  },
+  {
+    "name": "夏承焘",
+    "dynasty": "近代",
+    "courtesyName": "瞿禅",
+    "birthAndDeath": "公元1900年—1986年",
+    "placeOfOrigin": "浙江温州",
+    "officialPosition": [
+      "杭州大学教授"
+    ],
+    "numberOfArticlesAndPoems": "著有《夏承焘词集》《天风阁词集》",
+    "historicalEvaluation": "近代词学大家，既是传统词学总结者，亦是现代词学奠基人，词风奇思壮采、忧时愤世",
+    "lifeStory": "夏承焘为旧学大宗师、词学大家，一生致力于词学研究与创作。其创作"妄意合稼轩、白石、遗山、碧山为一家"，兼收并蓄，再造新体，取精用宏，又能忧时愤世、心系黎民。",
+    "representativePoetry": [
+      "《浪淘沙·过七里泷》",
+      "《水龙吟》"
+    ]
+  },
+  {
+    "name": "沈祖棻",
+    "dynasty": "近代",
+    "courtesyName": "子苾",
+    "birthAndDeath": "公元1909年—1977年",
+    "placeOfOrigin": "江苏苏州",
+    "officialPosition": [
+      "武汉大学教授"
+    ],
+    "numberOfArticlesAndPoems": "著有《沈祖棻诗词集》《涉江词》",
+    "historicalEvaluation": "近代女词人，被称为"当代李清照"，词风轻灵婉丽中透着凝重深沉",
+    "lifeStory": "沈祖棻为近代著名女词人，其词多忧国伤时之作，富有奔放的热情和飞腾的想象。诗人汪东评价其作品："诸作皆风格高华、声韵沉咽，韦冯遗响，如在人间，一千年无此作矣。"",
+    "representativePoetry": [
+      "《浣溪沙》",
+      "《蝶恋花》",
+      "《早早》"
+    ]
+  },
+  {
+    "name": "赵朴初",
+    "dynasty": "近代",
+    "courtesyName": "朴初",
+    "birthAndDeath": "公元1907年—2000年",
+    "placeOfOrigin": "安徽太湖",
+    "officialPosition": [
+      "中国佛教协会会长"
+    ],
+    "numberOfArticlesAndPoems": "著有《滴水集》《片石集》",
+    "historicalEvaluation": "佛教界领袖、诗人，诗作格律工整，朴实无华，情深意切，蕴含禅意",
+    "lifeStory": "赵朴初为著名社会活动家、佛教领袖，一生致力于佛教事业。其诗作格律工整，朴实无华，情深意切，蕴含禅意，有《滴水集》《片石集》传世。",
+    "representativePoetry": [
+      "《水调歌头·喜闻毛主席畅游长江》",
+      "《诉衷情》"
+    ]
+  },
+  {
+    "name": "邓拓",
+    "dynasty": "近代",
+    "courtesyName": "子健",
+    "birthAndDeath": "公元1912年—1966年",
+    "placeOfOrigin": "福建闽侯",
+    "officialPosition": [
+      "《人民日报》总编辑"
+    ],
+    "numberOfArticlesAndPoems": "著有《邓拓诗词选》",
+    "historicalEvaluation": "新闻家、诗人、杂文家，诗风潇洒飘逸、浑厚深沉，一往情深",
+    "lifeStory": "邓拓为著名新闻工作者、诗人，曾任《人民日报》总编辑。其诗词创作数十年，有的潇洒飘逸，有的浑厚深沉，都是一往情深，真挚感人。",
+    "representativePoetry": [
+      "《挽司马军城》",
+      "《留别人民日报诸同志》"
+    ]
+  },
+  {
+    "name": "臧克家",
+    "dynasty": "近代",
+    "courtesyName": "臧克家",
+    "birthAndDeath": "公元1905年—2004年",
+    "placeOfOrigin": "山东诸城",
+    "officialPosition": [
+      "中国作协顾问"
+    ],
+    "numberOfArticlesAndPoems": "著有《烙印》《罪恶的黑手》",
+    "historicalEvaluation": "现代诗人，诗风质朴刚健，代表作《有的人》为传世名篇",
+    "lifeStory": "臧克家1933年出版第一部诗集《烙印》，受到闻一多、茅盾等好评。其诗多写农村生活和底层民众，语言质朴，情感深沉。1949年所作《有的人——纪念鲁迅有感》为传世名篇。",
+    "representativePoetry": [
+      "《有的人》",
+      "《老马》"
+    ]
+  },
+  {
+    "name": "北岛",
+    "dynasty": "近代",
+    "courtesyName": "北岛",
+    "birthAndDeath": "公元1949年—",
+    "placeOfOrigin": "北京",
+    "officialPosition": [
+      "诗人"
+    ],
+    "numberOfArticlesAndPoems": "著有《北岛诗选》《在天涯》",
+    "historicalEvaluation": "朦胧诗派代表诗人，诗风冷峻深沉，代表作《回答》为朦胧诗经典",
+    "lifeStory": "北岛为朦胧诗派代表人物之一，1980年代与芒克等创办《今天》诗刊。其诗充满理性和批判精神，代表作《回答》"卑鄙是卑鄙者的通行证"广为传诵。",
+    "representativePoetry": [
+      "《回答》",
+      "《一切》",
+      "《宣告》"
+    ]
+  },
+  {
+    "name": "舒婷",
+    "dynasty": "近代",
+    "courtesyName": "舒婷",
+    "birthAndDeath": "公元1952年—",
+    "placeOfOrigin": "福建泉州",
+    "officialPosition": [
+      "中国作协主席团委员"
+    ],
+    "numberOfArticlesAndPoems": "著有《双桅船》《会唱歌的鸢尾花》",
+    "historicalEvaluation": "朦胧诗派代表诗人，诗风细腻婉约，以《致橡树》闻名于世",
+    "lifeStory": "舒婷为朦胧诗派代表诗人之一，其诗以细腻的笔触表现女性意识和独立人格。代表作《致橡树》表达平等独立的爱情观，成为新时期女性诗歌的经典。",
+    "representativePoetry": [
+      "《致橡树》",
+      "《神女峰》",
+      "《会唱歌的鸢尾花》"
+    ]
+  },
+  {
+    "name": "顾城",
+    "dynasty": "近代",
+    "courtesyName": "顾城",
+    "birthAndDeath": "公元1956年—1993年",
+    "placeOfOrigin": "北京",
+    "officialPosition": [
+      "诗人"
+    ],
+    "numberOfArticlesAndPoems": "著有《黑眼睛》《顾城诗集》",
+    "historicalEvaluation": "朦胧诗派代表诗人，诗风纯净如童话，被誉为"童话诗人"",
+    "lifeStory": "顾城为朦胧诗派代表诗人之一，其诗充满童真和幻想，语言纯净透明。代表作《一代人》"黑夜给了我黑色的眼睛，我却用它寻找光明"为朦胧诗经典名句。",
+    "representativePoetry": [
+      "《一代人》",
+      "《远和近》",
+      "《我是一个任性的孩子》"
+    ]
+  },
+  {
+    "name": "海子",
+    "dynasty": "近代",
+    "courtesyName": "海子",
+    "birthAndDeath": "公元1964年—1989年",
+    "placeOfOrigin": "安徽怀宁",
+    "officialPosition": [
+      "诗人"
+    ],
+    "numberOfArticlesAndPoems": "著有《海子诗全集》",
+    "historicalEvaluation": "当代天才诗人，诗风浪漫纯粹，代表作《面朝大海，春暖花开》传诵至今",
+    "lifeStory": "海子原名查海生，1980年代北京大学法律系毕业，后任教于中国政法大学。其诗充满对土地、麦田和生命的炽热之爱，1989年卧轨自杀，年仅25岁。其诗作在他去世后获得广泛赞誉。",
+    "representativePoetry": [
+      "《面朝大海，春暖花开》",
+      "《春天，十个海子》",
+      "《日记》"
+    ]
+  },
+  {
+    "name": "余光中",
+    "dynasty": "近代",
+    "courtesyName": "余光中",
+    "birthAndDeath": "公元1928年—2017年",
+    "placeOfOrigin": "江苏南京",
+    "officialPosition": [
+      "台湾大学教授"
+    ],
+    "numberOfArticlesAndPoems": "著有《白玉苦瓜》《乡愁》",
+    "historicalEvaluation": "台湾著名诗人，以《乡愁》闻名，诗风融合古典与现代",
+    "lifeStory": "余光中为台湾诗坛巨匠，其诗融汇中国古典与现代西方，风格多变。代表作《乡愁》以浅白语言写出深沉乡思，传诵两岸。",
+    "representativePoetry": [
+      "《乡愁》",
+      "《白玉苦瓜》",
+      "《寻李白》"
+    ]
+  },
+  {
+    "name": "洛夫",
+    "dynasty": "近代",
+    "courtesyName": "洛夫",
+    "birthAndDeath": "公元1928年—2018年",
+    "placeOfOrigin": "湖南衡阳",
+    "officialPosition": [
+      "诗人"
+    ],
+    "numberOfArticlesAndPoems": "著有《石室之死亡》《漂木》",
+    "historicalEvaluation": "台湾现代诗代表诗人，诗风奇诡深邃，被诗坛誉为"诗魔"",
+    "lifeStory": "洛夫为创世纪诗社创始人之一，其诗风奇诡，意象繁复，语言张力极强。长诗《石室之死亡》是其代表作，晚年在温哥华居住，诗风转向禅意。",
+    "representativePoetry": [
+      "《石室之死亡》",
+      "《烟之外》",
+      "《漂木》"
+    ]
+  }
+]
