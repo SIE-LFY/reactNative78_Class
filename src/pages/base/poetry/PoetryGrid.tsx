@@ -154,35 +154,13 @@ class AncientLiterature extends Component<Props, State>  {
                     breakthrough: '五言诗成熟，文学理论系统化，玄言诗兴起',
                     subcategories: [
                         {
-                            id: 1,
-                            title: '建安文学',
-                            description: '以三曹、七子为代表，风格慷慨悲凉',
-                            count: '约1千篇',
-                            image: require('../../../assets/images/poetry/jiananwenxue.png'),
-                        },
-                        {
                             id: 4,
                             title: '陶渊明诗文',
                             count: '102篇',
                             description: '田园诗派开创者，自然质朴',
                             image: require('../../../assets/images/poetry/taoyuanming.png'),
                             color: '#9CAF88'
-                        },
-                        {
-                            id: 2,
-                            title: '正始文学',
-                            description: '以竹林七贤为代表，玄学色彩浓厚',
-                            count: '约800篇',
-                            image: require('../../../assets/images/poetry/sandufu.png'),
-                            color: '#D4A5A5'
-                        },
-                        {
-                            id: 3,
-                            title: '太康文学',
-                            description: '形式主义文风盛行，追求辞藻华丽',
-                            count: '约1.5千篇',
-                            image: require('../../../assets/images/poetry/sandufu.png')
-                        }, 
+                        }
                     ]
                 },
                 nanBeiDynasty: {

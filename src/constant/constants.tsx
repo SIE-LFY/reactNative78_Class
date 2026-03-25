@@ -163,8 +163,8 @@ export const QIN_ARTICLE: any = require('../data/qin/QinArticle.json');
 // 两汉文章
 export const LIANG_HAN_ARTICLE: any = require('../data/chuHan/LiangHanArticle.json');
 
-// 建安文学
-export const JIAN_AN: any = require('../data/weiJin/Jianan.json');
+// 魏晋文章
+export const WEI_JIN_ARTICLE: any = require('../data/weiJin/WeiJinArticle.json');
 // 陶渊明诗文
 export const TAO_YUAN_MING: any = require('../data/weiJin/Taoyuanming.json');
 

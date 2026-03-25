@@ -24,6 +24,7 @@ import {
   SONG_POETRY,
   QIN_ARTICLE,
   LIANG_HAN_ARTICLE,
+  WEI_JIN_ARTICLE,
 } from '../../../constant/constants';
 
 interface Props {
@@ -53,7 +54,7 @@ class SearchPoetryList extends Component<Props, State> {
   }
 
   componentDidMount() {
-    const poetryData = [...TANG_POETRY, ...TANG_CI, ...SONG_CI, ...SONG_POETRY, ...QIN_ARTICLE, ...CLASSIC_POETRY, ...PRE_QIN_ARTICLE, ...LIANG_HAN_ARTICLE];
+    const poetryData = [...TANG_POETRY, ...TANG_CI, ...SONG_CI, ...SONG_POETRY, ...QIN_ARTICLE, ...CLASSIC_POETRY, ...PRE_QIN_ARTICLE, ...LIANG_HAN_ARTICLE, ...WEI_JIN_ARTICLE,];
     this.setState({
       poetryData: poetryData,
     }, () => {
