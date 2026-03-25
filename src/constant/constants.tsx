@@ -122,64 +122,59 @@ export const THEMES:any = {
 };
 
 //蒙学
-export const SAN_ZI_JING: any = require('../data/mengXue/SanZiJing.json');
-export const QIAN_ZI_WEN: any = require('../data/mengXue/QianZiWen.json');
-export const BAI_JIA_XING: any = require('../data/mengXue/BaiJiaXing.json');
-
+export const SAN_ZI_JING: any = require('../data/poetrySongsAndLiterary/mengXue/SanZiJing.json');
+export const QIAN_ZI_WEN: any = require('../data/poetrySongsAndLiterary/mengXue/QianZiWen.json');
+export const BAI_JIA_XING: any = require('../data/poetrySongsAndLiterary/mengXue/BaiJiaXing.json');
 //先秦散文
 // 诗经
-export const CLASSIC_POETRY: any = require('../data/preQin/Shijing.json');
+export const CLASSIC_POETRY: any = require('../data/poetrySongsAndLiterary/preQin/Shijing.json');
 // 论语
-export const LUN_YU: any = require('../data/preQin/Lunyu.json');
+export const LUN_YU: any = require('../data/poetrySongsAndLiterary/preQin/Lunyu.json');
 // 大学
-export const DA_XUE: any = require('../data/preQin/Daxue.json');
+export const DA_XUE: any = require('../data/poetrySongsAndLiterary/preQin/Daxue.json');
 // 尚书
-export const SHANG_SHU: any = require('../data/preQin/Shangshu.json');
+export const SHANG_SHU: any = require('../data/poetrySongsAndLiterary/preQin/Shangshu.json');
 // 道德经
-export const DAO_DE_JING: any = require('../data/preQin/Daodejing.json');
+export const DAO_DE_JING: any = require('../data/poetrySongsAndLiterary/preQin/Daodejing.json');
 // 离骚
-export const LI_SAO: any = require('../data/chuHan/Lisao.json');
+export const LI_SAO: any = require('../data/poetrySongsAndLiterary/chuHan/Lisao.json');
 // 天问
-export const TIAN_WEN: any = require('../data/chuHan/Tianwen.json');
+export const TIAN_WEN: any = require('../data/poetrySongsAndLiterary/chuHan/Tianwen.json');
 // 九歌
-export const JIU_GE: any = require('../data/chuHan/Jiuge.json');
+export const JIU_GE: any = require('../data/poetrySongsAndLiterary/chuHan/Jiuge.json');
 // 九章
-export const JIU_ZHANG: any = require('../data/chuHan/Jiuzhang.json');
+export const JIU_ZHANG: any = require('../data/poetrySongsAndLiterary/chuHan/Jiuzhang.json');
 // 子虚赋
-export const ZI_XU_FU: any = require('../data/chuHan/Zixufu.json');
+export const ZI_XU_FU: any = require('../data/poetrySongsAndLiterary/chuHan/Zixufu.json');
 // 上林赋
-export const SHANG_LIN_FU: any = require('../data/chuHan/Shanglinfu.json');
+export const SHANG_LIN_FU: any = require('../data/poetrySongsAndLiterary/chuHan/Shanglinfu.json');
 // 两都赋
-export const LIANG_DU_FU: any = require('../data/chuHan/Liangdufu.json');
+export const LIANG_DU_FU: any = require('../data/poetrySongsAndLiterary/chuHan/Liangdufu.json');
 // 两京赋
-export const LIANG_JING_FU: any = require('../data/chuHan/Liangjingfu.json');
+export const LIANG_JING_FU: any = require('../data/poetrySongsAndLiterary/chuHan/Liangjingfu.json');
 // 三都赋
-export const SAN_DU_FU: any = require('../data/chuHan/Sandufu.json');
-
+export const SAN_DU_FU: any = require('../data/poetrySongsAndLiterary/chuHan/Sandufu.json');
 // 先秦文章
-export const PRE_QIN_ARTICLE: any = require('../data/preQin/PreQinArticle.json');
+export const PRE_QIN_ARTICLE: any = require('../data/poetrySongsAndLiterary/preQin/PreQinArticle.json');
 // 秦文章
-export const QIN_ARTICLE: any = require('../data/qin/QinArticle.json');
+export const QIN_ARTICLE: any = require('../data/poetrySongsAndLiterary/qin/QinArticle.json');
 // 两汉文章
-export const LIANG_HAN_ARTICLE: any = require('../data/chuHan/LiangHanArticle.json');
-
+export const LIANG_HAN_ARTICLE: any = require('../data/poetrySongsAndLiterary/chuHan/LiangHanArticle.json');
 // 魏晋文章
-export const WEI_JIN_ARTICLE: any = require('../data/weiJin/WeiJinArticle.json');
+export const WEI_JIN_ARTICLE: any = require('../data/poetrySongsAndLiterary/weiJin/WeiJinArticle.json');
 // 陶渊明诗文
-export const TAO_YUAN_MING: any = require('../data/weiJin/Taoyuanming.json');
-
+export const TAO_YUAN_MING: any = require('../data/poetrySongsAndLiterary/weiJin/Taoyuanming.json');
 // 唐诗
-export const TANG_POETRY: any = require('../data/poetryCi/TangPoetry.json');
+export const TANG_POETRY: any = require('../data/poetrySongsAndLiterary/poetryCi/TangPoetry.json');
 // 宋诗
-export const SONG_POETRY: any = require('../data/poetryCi/SongPoetry.json');
+export const SONG_POETRY: any = require('../data/poetrySongsAndLiterary/poetryCi/SongPoetry.json');
 // 唐词
-export const TANG_CI: any = require('../data/poetryCi/TangCi.json');
+export const TANG_CI: any = require('../data/poetrySongsAndLiterary/poetryCi/TangCi.json');
 // 宋词
-export const SONG_CI: any = require('../data/poetryCi/SongCi.json');
+export const SONG_CI: any = require('../data/poetrySongsAndLiterary/poetryCi/SongCi.json');
 
 // 中国历代年表
 export const DYNASTIES_MAJOR_EVENTS: any = require('../data/DynastiesAndMajorEvents.json');
-
 // 词牌名列表
 export const CI_PAI_LIST: any = require('../data/CiPaiList.json');
 
