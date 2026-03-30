@@ -21,135 +21,161 @@ import IdiomStoryDetail from '../stories/IdiomStoryDetail';
 import FairyTaleList from '../stories/FairyTaleList';
 import FairyTaleDetail from '../stories/FairyTaleDetail';
 
+import PapersList from '../question/PapersList';
+import PaperDetail from '../question/PaperDetail';
+
+import MagicTower from '../games/MagicTower';
+
 const routes = [
-    {
-        name: 'Tabs',
-        getComponent: () => Tabs,
-        options: {
-            headerShown: false
-        }
-    },
-    {
-        name: 'RNWebView',
-        component: RNWebView,
-        options: {
-            headerShown: false,
-        }
-    },
-    {
-        name: 'Login',
-        component: Login,
-        options: {
-            headerShown: false,
-        }
-    },
-    {
-        name: 'MyProfile',
-        component: MyProfile,
-        options: {
-            headerShown: false,
-        }
-    },
-    {
-        name: 'DynastyList',
-        component: DynastyList,
-        options: {
-            headerShown: false,
-        }
-    },
-    {
-        name: 'DynastySong',
-        component: DynastySong,
-        options: {
-            headerShown: false,
-        }
-    },
-    {
-        name: 'LyricPoetryList',
-        component: LyricPoetryList,
-        options: {
-            headerShown: false,
-        }
-    },
-    {
-        name: 'PoetryGrid',
-        component: PoetryGrid,
-        options: {
-            headerShown: false,
-        }
-    },
-    {
-        name: 'PoetryList',
-        component: PoetryList,
-        options: {
-            headerShown: false,
-        }
-    },
-    {
-        name: 'PoetryDetail',
-        component: PoetryDetail,
-        options: {
-            headerShown: false,
-        }
-    },
-    {
-        name: 'SearchPoetryList',
-        component: SearchPoetryList,
-        options: {
-            headerShown: false,
-        }
-    },
-    {
-        name: 'PoetList',
-        component: PoetList,
-        options: {
-            headerShown: false,
-        }
-    },
-    {
-        name: 'PoetDetail',
-        component: PoetDetail,
-        options: {
-            headerShown: false,
-        }
-    },
-    {
-        name: 'StoryList',
-        component: StoryList,
-        options: {
-            headerShown: false,
-        }
-    },
-    {
-        name: 'IdiomStoriesList',
-        component: IdiomStoriesList,
-        options: {
-            headerShown: false,
-        }
-    },
-    {
-        name: 'IdiomStoryDetail',
-        component: IdiomStoryDetail,
-        options: {
-            headerShown: false,
-        }
-    },
-    {
-        name: 'FairyTaleList',
-        component: FairyTaleList,
-        options: {
-            headerShown: false,
-        }
-    },
-    {
-        name: 'FairyTaleDetail',
-        component: FairyTaleDetail,
-        options: {
-            headerShown: false,
-        }
-    },
+  {
+    name: 'Tabs',
+    getComponent: () => Tabs,
+    options: {
+      headerShown: false
+    }
+  },
+  {
+    name: 'RNWebView',
+    component: RNWebView,
+    options: {
+      headerShown: false,
+    }
+  },
+  {
+    name: 'Login',
+    component: Login,
+    options: {
+      headerShown: false,
+    }
+  },
+  {
+    name: 'MyProfile',
+    component: MyProfile,
+    options: {
+      headerShown: false,
+    }
+  },
+  {
+    name: 'DynastyList',
+    component: DynastyList,
+    options: {
+      headerShown: false,
+    }
+  },
+  {
+    name: 'DynastySong',
+    component: DynastySong,
+    options: {
+      headerShown: false,
+    }
+  },
+  {
+    name: 'LyricPoetryList',
+    component: LyricPoetryList,
+    options: {
+      headerShown: false,
+    }
+  },
+  {
+    name: 'PoetryGrid',
+    component: PoetryGrid,
+    options: {
+      headerShown: false,
+    }
+  },
+  {
+    name: 'PoetryList',
+    component: PoetryList,
+    options: {
+      headerShown: false,
+    }
+  },
+  {
+    name: 'PoetryDetail',
+    component: PoetryDetail,
+    options: {
+      headerShown: false,
+    }
+  },
+  {
+    name: 'SearchPoetryList',
+    component: SearchPoetryList,
+    options: {
+      headerShown: false,
+    }
+  },
+  {
+    name: 'PoetList',
+    component: PoetList,
+    options: {
+      headerShown: false,
+    }
+  },
+  {
+    name: 'PoetDetail',
+    component: PoetDetail,
+    options: {
+      headerShown: false,
+    }
+  },
+  {
+    name: 'StoryList',
+    component: StoryList,
+    options: {
+      headerShown: false,
+    }
+  },
+  {
+    name: 'IdiomStoriesList',
+    component: IdiomStoriesList,
+    options: {
+      headerShown: false,
+    }
+  },
+  {
+    name: 'IdiomStoryDetail',
+    component: IdiomStoryDetail,
+    options: {
+      headerShown: false,
+    }
+  },
+  {
+    name: 'FairyTaleList',
+    component: FairyTaleList,
+    options: {
+      headerShown: false,
+    }
+  },
+  {
+    name: 'FairyTaleDetail',
+    component: FairyTaleDetail,
+    options: {
+      headerShown: false,
+    }
+  },
+  {
+    name: 'PapersList',
+    component: PapersList,
+    options: {
+      headerShown: false,
+    }
+  },
+  {
+    name: 'PaperDetail',
+    component: PaperDetail,
+    options: {
+      headerShown: false,
+    }
+  },
+  {
+    name: 'MagicTower',
+    component: MagicTower,
+    options: {
+      headerShown: false,
+    }
+  },
 ]
 
 export default {
-    routes
+  routes
 };

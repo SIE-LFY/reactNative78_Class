@@ -31,5 +31,23 @@ target 'rn78Class' do
       :mac_catalyst_enabled => false,
       # :ccache_enabled => true
     )
+    # 专门处理 fmt 库
+    installer.pods_project.targets.each do |target|
+      if target.name == 'fmt'
+        target.build_configurations.each do |config|
+          # 强制禁用 constexpr 检查
+          config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] ||= ['$(inherited)']
+          config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] << 'FMT_USE_CONSTEXPR=0'
+          config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] << 'FMT_USE_USER_DEFINED_LITERALS=0'
+          
+          # 关键：限制 C++ 标准版本
+          config.build_settings['CLANG_CXX_LANGUAGE_STANDARD'] = 'c++17'
+          config.build_settings['CLANG_CXX_LIBRARY'] = 'libc++'
+          
+          # 禁用新编译器可能引入的严格检查
+          config.build_settings['GCC_NO_COMMON_BLOCKS'] = 'NO'
+        end
+      end
+    end
   end
 end

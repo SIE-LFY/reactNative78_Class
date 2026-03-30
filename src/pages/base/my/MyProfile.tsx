@@ -438,7 +438,7 @@ interface State {
     rotateAnim: any,
 }
 
-class UnloggedPersonalPage extends Component<Props, State> {
+class UnLoggedPersonalPage extends Component<Props, State> {
     constructor(props: Props) {
         super(props);
         this.state = {
@@ -989,4 +989,4 @@ const styles = StyleSheet.create({
     },
 });
 
-export default UnloggedPersonalPage;
+export default UnLoggedPersonalPage;
