@@ -4,491 +4,485 @@ import {
   Text,
   StyleSheet,
   TouchableOpacity,
-  Alert,
+  TextInput,
   ScrollView,
-  Dimensions,
+  Alert,
+  Keyboard,
+  Modal,
+  FlatList,
 } from 'react-native';
-import { Icon, Button, Card, Header } from 'react-native-elements';
+import { Button, Icon, Card, Input } from 'react-native-elements';
 
-// 游戏配置
-const MAP_SIZE = 5;
-const CELL_SIZE = Dimensions.get('window').width / MAP_SIZE - 8;
+// 成语库（示例数据）
+const IDIOMS_DB = [
+  '一心一意', '意气风发', '发奋图强', '强人所难', '难能可贵',
+  '贵耳贱目', '目中无人', '人山人海', '海阔天空', '空穴来风',
+  '风花雪月', '月下老人', '人定胜天', '天马行空', '空谷足音',
+  '音信全无', '无中生有', '有始有终', '终身大事', '事倍功半',
+  '半途而废', '废寝忘食', '食言而肥', '肥头大耳', '耳聪目明',
+  '明察秋毫', '毫不介意', '意味深长', '长命百岁', '岁岁平安',
+  '安步当车', '车水马龙', '龙飞凤舞', '舞文弄墨', '墨守成规',
+  '规行矩步', '步步高升', '升堂入室', '室迩人远', '远走高飞',
+  '飞黄腾达', '达官贵人', '人杰地灵', '灵机一动', '动人心弦',
+];
 
-// 地图元素类型
-const TILE_TYPES = {
-  FLOOR: 0,
-  WALL: 1,
-  HERO: 2,
-  MONSTER: 3,
-  STAIRS: 4,
-  KEY_RED: 5,
-  KEY_BLUE: 6,
-  DOOR_RED: 7,
-  DOOR_BLUE: 8,
-  POTION_HP: 9,
-  SWORD: 10,
-  SHIELD: 11,
-};
-
-// 怪物数据
-const monsters = {
-  [TILE_TYPES.MONSTER]: {
-    name: '绿色史莱姆',
-    hp: 30,
-    attack: 8,
-    defense: 2,
-    exp: 10,
-    gold: 5,
-  },
-};
-
-class MagicTowerGame extends Component {
+class IdiomGame extends Component {
   constructor(props) {
     super(props);
-    // 初始状态
     this.state = {
-      map: [],
-      hero: {
-        x: 0,
-        y: 0,
-        hp: 100,
-        maxHp: 100,
-        attack: 15,
-        defense: 5,
-        exp: 0,
-        level: 1,
-        gold: 0,
-        keys: { red: 0, blue: 0 },
-      },
-      gameMessage: '欢迎来到魔塔！点击移动按钮控制勇士',
-      gameOver: false,
-      victory: false,
+      currentIdiom: '一心一意', // 当前成语
+      usedIdioms: ['一心一意'], // 已使用的成语
+      playerScore: 0,
+      computerScore: 0,
+      currentPlayer: 'player', // 'player' 或 'computer'
+      playerInput: '',
+      gameStatus: 'playing', // 'playing', 'gameover', 'playerWin', 'computerWin'
+      showHint: false,
+      hints: [],
+      message: '游戏开始！请接龙',
+      difficulty: 'medium', // 'easy', 'medium', 'hard'
+      gameMode: 'vsAI', // 'vsAI', 'vsPlayer'
     };
+    this.inputRef = React.createRef();
   }
 
   componentDidMount() {
-    this.initMap();
+    this.generateHints();
   }
 
-  // 初始化地图
-  initMap = () => {
-    // 创建5x5地图，全部填充为地板
-    let newMap = Array(MAP_SIZE)
-      .fill()
-      .map(() => Array(MAP_SIZE).fill(TILE_TYPES.FLOOR));
-
-    // 添加墙壁边界
-    for (let i = 0; i < MAP_SIZE; i++) {
-      newMap[0][i] = TILE_TYPES.WALL;
-      newMap[MAP_SIZE - 1][i] = TILE_TYPES.WALL;
-      newMap[i][0] = TILE_TYPES.WALL;
-      newMap[i][MAP_SIZE - 1] = TILE_TYPES.WALL;
-    }
-
-    // 内部墙壁
-    newMap[2][2] = TILE_TYPES.WALL;
-    newMap[2][3] = TILE_TYPES.WALL;
-
-    // 放置物品
-    newMap[1][1] = TILE_TYPES.KEY_RED;
-    newMap[1][3] = TILE_TYPES.KEY_BLUE;
-    newMap[3][1] = TILE_TYPES.POTION_HP;
-    newMap[3][3] = TILE_TYPES.SWORD;
-    newMap[1][4] = TILE_TYPES.DOOR_RED;
-    newMap[4][1] = TILE_TYPES.DOOR_BLUE;
-
-    // 放置怪物
-    newMap[2][1] = TILE_TYPES.MONSTER;
-    newMap[3][2] = TILE_TYPES.MONSTER;
-    newMap[4][3] = TILE_TYPES.MONSTER;
-
-    // 放置楼梯（胜利条件）
-    newMap[4][4] = TILE_TYPES.STAIRS;
-
-    // 放置英雄 (初始位置)
-    const startX = 1,
-      startY = 1;
-    newMap[startY][startX] = TILE_TYPES.HERO;
-
-    this.setState({
-      map: newMap,
-      hero: {
-        ...this.state.hero,
-        x: startX,
-        y: startY,
-      },
-    });
+  // 获取成语的最后一个字
+  getLastChar = (idiom) => {
+    if (!idiom || idiom.length === 0) return '';
+    return idiom.charAt(idiom.length - 1);
   };
 
-  // 检查是否有对应颜色的钥匙
-  hasKey = (doorType) => {
-    const { keys } = this.state.hero;
-    if (doorType === TILE_TYPES.DOOR_RED) return keys.red > 0;
-    if (doorType === TILE_TYPES.DOOR_BLUE) return keys.blue > 0;
-    return false;
+  // 获取成语的第一个字
+  getFirstChar = (idiom) => {
+    if (!idiom || idiom.length === 0) return '';
+    return idiom.charAt(0);
   };
 
-  // 使用钥匙
-  useKey = (doorType) => {
-    const { keys } = this.state.hero;
-    if (doorType === TILE_TYPES.DOOR_RED && keys.red > 0) {
-      this.setState((prevState) => ({
-        hero: {
-          ...prevState.hero,
-          keys: { ...prevState.hero.keys, red: prevState.hero.keys.red - 1 },
-        },
-      }));
-      return true;
-    }
-    if (doorType === TILE_TYPES.DOOR_BLUE && keys.blue > 0) {
-      this.setState((prevState) => ({
-        hero: {
-          ...prevState.hero,
-          keys: { ...prevState.hero.keys, blue: prevState.hero.keys.blue - 1 },
-        },
-      }));
-      return true;
-    }
-    return false;
+  // 检查成语是否有效
+  isValidIdiom = (idiom) => {
+    // 检查是否在成语库中
+    const exists = IDIOMS_DB.includes(idiom);
+    if (!exists) return false;
+
+    // 检查是否已使用
+    const used = this.state.usedIdioms.includes(idiom);
+    if (used) return false;
+
+    // 检查接龙规则
+    const lastChar = this.getLastChar(this.state.currentIdiom);
+    const firstChar = this.getFirstChar(idiom);
+
+    // 处理同音字（简化处理，实际项目中需要更完善的拼音匹配）
+    return firstChar === lastChar;
   };
 
-  // 战斗逻辑
-  fightMonster = (monsterType) => {
-    const monster = monsters[monsterType];
-    if (!monster) return false;
+  // 玩家接龙
+  playerPlay = () => {
+    const { playerInput, currentIdiom, gameStatus, currentPlayer } = this.state;
 
-    let hero = { ...this.state.hero };
-    let monsterHp = monster.hp;
-    let heroDamage = Math.max(1, hero.attack - monster.defense);
-    let monsterDamage = Math.max(1, monster.attack - hero.defense);
-
-    // 模拟战斗
-    while (hero.hp > 0 && monsterHp > 0) {
-      monsterHp -= heroDamage;
-      if (monsterHp <= 0) break;
-      hero.hp -= monsterDamage;
+    if (gameStatus !== 'playing' || currentPlayer !== 'player') {
+      this.showMessage('现在不是您的回合', 'warning');
+      return;
     }
 
-    if (hero.hp <= 0) {
-      this.setState({ gameOver: true, gameMessage: '战斗失败，游戏结束！' });
-      return false;
+    const idiom = playerInput.trim();
+    if (!idiom) {
+      this.showMessage('请输入成语', 'warning');
+      return;
     }
 
-    // 胜利奖励
-    hero.hp = Math.min(hero.hp, hero.maxHp); // 不超过最大生命
-    hero.exp += monster.exp;
-    hero.gold += monster.gold;
+    if (idiom.length !== 4) {
+      this.showMessage('请输入四字成语', 'warning');
+      return;
+    }
 
-    // 升级逻辑（简单实现）
-    const expNeeded = hero.level * 50;
-    if (hero.exp >= expNeeded) {
-      hero.level++;
-      hero.maxHp += 20;
-      hero.hp = hero.maxHp;
-      hero.attack += 5;
-      hero.defense += 3;
+    if (this.isValidIdiom(idiom)) {
+      // 有效成语
+      const newUsedIdioms = [...this.state.usedIdioms, idiom];
+      const newScore = this.state.playerScore + 10;
+
       this.setState({
-        gameMessage: `升级！当前等级 ${hero.level}，攻击力+5，防御力+3，生命恢复满！`,
+        currentIdiom: idiom,
+        usedIdioms: newUsedIdioms,
+        playerScore: newScore,
+        playerInput: '',
+        currentPlayer: 'computer',
+        message: `玩家接龙成功！当前成语：${idiom}`,
+      }, () => {
+        this.generateHints();
+        this.checkGameOver();
+        if (this.state.gameStatus === 'playing') {
+          setTimeout(() => this.computerPlay(), 1000);
+        }
       });
     } else {
-      this.setState({ gameMessage: `击败${monster.name}！获得${monster.exp}经验，${monster.gold}金币` });
+      this.showMessage('成语无效或已被使用！', 'error');
     }
-
-    this.setState({ hero });
-    return true;
   };
 
-  // 拾取物品
-  pickItem = (itemType) => {
-    let hero = { ...this.state.hero };
-    let message = '';
+  // AI接龙
+  computerPlay = () => {
+    const { currentIdiom, usedIdioms, difficulty, gameStatus, currentPlayer } = this.state;
 
-    switch (itemType) {
-      case TILE_TYPES.KEY_RED:
-        hero.keys.red += 1;
-        message = '获得红钥匙！';
-        break;
-      case TILE_TYPES.KEY_BLUE:
-        hero.keys.blue += 1;
-        message = '获得蓝钥匙！';
-        break;
-      case TILE_TYPES.POTION_HP:
-        hero.hp = Math.min(hero.hp + 30, hero.maxHp);
-        message = '回复30生命值！';
-        break;
-      case TILE_TYPES.SWORD:
-        hero.attack += 5;
-        message = '攻击力+5！';
-        break;
-      case TILE_TYPES.SHIELD:
-        hero.defense += 3;
-        message = '防御力+3！';
-        break;
-      default:
-        return false;
-    }
-    this.setState({ hero, gameMessage: message });
-    return true;
-  };
+    if (gameStatus !== 'playing' || currentPlayer !== 'computer') return;
 
-  // 移动逻辑
-  moveHero = (dx, dy) => {
-    if (this.state.gameOver || this.state.victory) {
-      Alert.alert('游戏已结束', '请刷新页面重新开始');
-      return;
-    }
+    const lastChar = this.getLastChar(currentIdiom);
 
-    const { x, y } = this.state.hero;
-    const newX = x + dx;
-    const newY = y + dy;
+    // 根据难度筛选可用的成语
+    let availableIdioms = IDIOMS_DB.filter(idiom =>
+      !usedIdioms.includes(idiom) &&
+      this.getFirstChar(idiom) === lastChar
+    );
 
-    // 边界检查
-    if (newX < 0 || newX >= MAP_SIZE || newY < 0 || newY >= MAP_SIZE) return;
+    let computerChoice = null;
 
-    const currentTile = this.state.map[newY][newX];
-
-    // 墙壁检查
-    if (currentTile === TILE_TYPES.WALL) {
-      this.setState({ gameMessage: '面前是墙壁，无法通过' });
-      return;
-    }
-
-    // 门检查
-    if (currentTile === TILE_TYPES.DOOR_RED || currentTile === TILE_TYPES.DOOR_BLUE) {
-      if (!this.hasKey(currentTile)) {
-        const color = currentTile === TILE_TYPES.DOOR_RED ? '红' : '蓝';
-        this.setState({ gameMessage: `需要${color}钥匙才能打开门` });
-        return;
+    if (availableIdioms.length > 0) {
+      switch (difficulty) {
+        case 'easy':
+          // 简单：随机选择
+          const randomIndex = Math.floor(Math.random() * availableIdioms.length);
+          computerChoice = availableIdioms[randomIndex];
+          break;
+        case 'medium':
+          // 中等：选择较短接龙链的
+          computerChoice = this.getMediumDifficultyChoice(availableIdioms);
+          break;
+        case 'hard':
+          // 困难：选择最长接龙链的
+          computerChoice = this.getHardDifficultyChoice(availableIdioms);
+          break;
+        default:
+          computerChoice = availableIdioms[0];
       }
-      this.useKey(currentTile);
-      // 开门后继续移动
+
+      const newUsedIdioms = [...usedIdioms, computerChoice];
+      const newScore = this.state.computerScore + 10;
+
+      this.setState({
+        currentIdiom: computerChoice,
+        usedIdioms: newUsedIdioms,
+        computerScore: newScore,
+        currentPlayer: 'player',
+        message: `电脑接龙成功！成语：${computerChoice}`,
+      }, () => {
+        this.generateHints();
+        this.checkGameOver();
+        this.inputRef.current?.focus();
+      });
+    } else {
+      // AI无法接龙，玩家获胜
+      this.setState({
+        gameStatus: 'playerWin',
+        message: '电脑无法接龙！恭喜玩家获胜！',
+      });
+      Alert.alert('游戏结束', '电脑无法接龙！恭喜玩家获胜！', [
+        { text: '新游戏', onPress: () => this.resetGame() }
+      ]);
     }
+  };
 
-    // 战斗检查
-    if (currentTile === TILE_TYPES.MONSTER) {
-      const success = this.fightMonster(currentTile);
-      if (!success) return; // 战斗失败，游戏结束
-      // 战斗胜利后，删除怪物，继续移动
-    }
-
-    // 拾取物品
-    if (
-      currentTile === TILE_TYPES.KEY_RED ||
-      currentTile === TILE_TYPES.KEY_BLUE ||
-      currentTile === TILE_TYPES.POTION_HP ||
-      currentTile === TILE_TYPES.SWORD ||
-      currentTile === TILE_TYPES.SHIELD
-    ) {
-      this.pickItem(currentTile);
-    }
-
-    // 胜利条件：到达楼梯
-    if (currentTile === TILE_TYPES.STAIRS) {
-      this.setState({ victory: true, gameMessage: '恭喜你成功通关魔塔！' });
-      return;
-    }
-
-    // 更新地图：清除原英雄位置，放置新英雄
-    let newMap = [...this.state.map];
-    newMap[y][x] = TILE_TYPES.FLOOR;
-    newMap[newY][newX] = TILE_TYPES.HERO;
-
-    this.setState({
-      map: newMap,
-      hero: {
-        ...this.state.hero,
-        x: newX,
-        y: newY,
-      },
+  // 中等难度策略
+  getMediumDifficultyChoice = (idioms) => {
+    // 优先选择较少后续接龙可能的成语
+    let scores = idioms.map(idiom => {
+      const firstChar = this.getFirstChar(idiom);
+      const nextIdioms = IDIOMS_DB.filter(id =>
+        !this.state.usedIdioms.includes(id) &&
+        this.getFirstChar(id) === firstChar
+      );
+      return { idiom, score: nextIdioms.length };
     });
+
+    scores.sort((a, b) => a.score - b.score);
+    return scores[0]?.idiom || idioms[0];
+  };
+
+  // 困难难度策略
+  getHardDifficultyChoice = (idioms) => {
+    // 优先选择最多后续接龙可能的成语
+    let scores = idioms.map(idiom => {
+      const firstChar = this.getFirstChar(idiom);
+      const nextIdioms = IDIOMS_DB.filter(id =>
+        !this.state.usedIdioms.includes(id) &&
+        this.getFirstChar(id) === firstChar
+      );
+      return { idiom, score: nextIdioms.length };
+    });
+
+    scores.sort((a, b) => b.score - a.score);
+    return scores[0]?.idiom || idioms[0];
+  };
+
+  // 生成提示
+  generateHints = () => {
+    const { currentIdiom, usedIdioms } = this.state;
+    const lastChar = this.getLastChar(currentIdiom);
+
+    const availableHints = IDIOMS_DB.filter(idiom =>
+      !usedIdioms.includes(idiom) &&
+      this.getFirstChar(idiom) === lastChar
+    ).slice(0, 3);
+
+    this.setState({ hints: availableHints });
+  };
+
+  // 检查游戏是否结束
+  checkGameOver = () => {
+    const { currentIdiom, usedIdioms } = this.state;
+    const lastChar = this.getLastChar(currentIdiom);
+
+    const availableIdioms = IDIOMS_DB.filter(idiom =>
+      !usedIdioms.includes(idiom) &&
+      this.getFirstChar(idiom) === lastChar
+    );
+
+    if (availableIdioms.length === 0) {
+      // 当前玩家无法继续，对方获胜
+      const winner = this.state.currentPlayer === 'player' ? 'computer' : 'player';
+      const winnerName = winner === 'player' ? '玩家' : '电脑';
+
+      this.setState({
+        gameStatus: winner === 'player' ? 'playerWin' : 'computerWin',
+        message: `游戏结束！${winnerName}获胜！`,
+      });
+
+      Alert.alert('游戏结束', `${winnerName}获胜！`, [
+        { text: '新游戏', onPress: () => this.resetGame() }
+      ]);
+    }
   };
 
   // 重置游戏
   resetGame = () => {
-    this.setState(
-      {
-        hero: {
-          x: 0,
-          y: 0,
-          hp: 100,
-          maxHp: 100,
-          attack: 15,
-          defense: 5,
-          exp: 0,
-          level: 1,
-          gold: 0,
-          keys: { red: 0, blue: 0 },
-        },
-        gameMessage: '游戏已重置！',
-        gameOver: false,
-        victory: false,
-      },
-      () => {
-        this.initMap();
+    const newIdiom = '一心一意';
+    this.setState({
+      currentIdiom: newIdiom,
+      usedIdioms: [newIdiom],
+      playerScore: 0,
+      computerScore: 0,
+      currentPlayer: 'player',
+      playerInput: '',
+      gameStatus: 'playing',
+      message: '游戏重新开始！请接龙',
+    }, () => {
+      this.generateHints();
+      this.inputRef.current?.focus();
+    });
+  };
+
+  // 显示消息
+  showMessage = (msg, type) => {
+    this.setState({ message: msg });
+    setTimeout(() => {
+      if (this.state.message === msg) {
+        this.setState({ message: type === 'error' ? '请重试' : '继续游戏' });
       }
+    }, 2000);
+  };
+
+  // 使用提示
+  useHint = () => {
+    const { hints, gameStatus, currentPlayer } = this.state;
+    if (gameStatus !== 'playing' || currentPlayer !== 'player') {
+      this.showMessage('现在不能使用提示', 'warning');
+      return;
+    }
+
+    if (hints.length > 0) {
+      this.setState({ playerInput: hints[0] });
+      this.showMessage(`提示：试试"${hints[0]}"`, 'info');
+    } else {
+      this.showMessage('暂时没有提示', 'info');
+    }
+  };
+
+  // 切换难度
+  setDifficulty = (difficulty) => {
+    this.setState({ difficulty });
+    this.resetGame();
+  };
+
+  // 渲染游戏信息
+  renderGameInfo = () => {
+    const { playerScore, computerScore, currentIdiom, currentPlayer, message } = this.state;
+
+    return (
+      <Card containerStyle={styles.infoCard}>
+        <View style={styles.scoreContainer}>
+          <View style={styles.scoreItem}>
+            <Icon name="user" type="font-awesome" color="#4CAF50" size={24} />
+            <Text style={styles.scoreText}>玩家: {playerScore}</Text>
+          </View>
+          <View style={styles.scoreItem}>
+            <Icon name="desktop" type="font-awesome" color="#FF5722" size={24} />
+            <Text style={styles.scoreText}>电脑: {computerScore}</Text>
+          </View>
+        </View>
+
+        <View style={styles.currentIdiomContainer}>
+          <Text style={styles.label}>当前成语：</Text>
+          <View style={styles.idiomBox}>
+            <Text style={styles.currentIdiomText}>{currentIdiom}</Text>
+          </View>
+        </View>
+
+        <View style={styles.turnIndicator}>
+          <Text style={styles.label}>当前回合：</Text>
+          <View style={[
+            styles.turnBadge,
+            currentPlayer === 'player' ? styles.playerTurn : styles.computerTurn
+          ]}>
+            <Text style={styles.turnText}>
+              {currentPlayer === 'player' ? '玩家回合' : '电脑思考中...'}
+            </Text>
+          </View>
+        </View>
+
+        <View style={styles.messageBox}>
+          <Text style={styles.messageText}>{message}</Text>
+        </View>
+      </Card>
     );
   };
 
-  // 渲染单个格子
-  renderTile = (tile, row, col) => {
-    let iconName = '';
-    let iconType = 'material';
-    let color = '#fff';
-    let backgroundColor = '#333';
-
-    switch (tile) {
-      case TILE_TYPES.FLOOR:
-        backgroundColor = '#222';
-        iconName = '';
-        break;
-      case TILE_TYPES.WALL:
-        backgroundColor = '#555';
-        iconName = 'grid';
-        color = '#aaa';
-        break;
-      case TILE_TYPES.HERO:
-        backgroundColor = '#2c3e50';
-        iconName = 'person';
-        color = '#f1c40f';
-        break;
-      case TILE_TYPES.MONSTER:
-        backgroundColor = '#8b0000';
-        iconName = 'bug-report';
-        color = '#fff';
-        break;
-      case TILE_TYPES.STAIRS:
-        backgroundColor = '#2c3e50';
-        iconName = 'stairs';
-        color = '#fff';
-        break;
-      case TILE_TYPES.KEY_RED:
-        backgroundColor = '#c0392b';
-        iconName = 'vpn-key';
-        color = '#fff';
-        break;
-      case TILE_TYPES.KEY_BLUE:
-        backgroundColor = '#2980b9';
-        iconName = 'vpn-key';
-        color = '#fff';
-        break;
-      case TILE_TYPES.DOOR_RED:
-        backgroundColor = '#c0392b';
-        iconName = 'door-front';
-        color = '#fff';
-        break;
-      case TILE_TYPES.DOOR_BLUE:
-        backgroundColor = '#2980b9';
-        iconName = 'door-front';
-        color = '#fff';
-        break;
-      case TILE_TYPES.POTION_HP:
-        backgroundColor = '#27ae60';
-        iconName = 'healing';
-        color = '#fff';
-        break;
-      case TILE_TYPES.SWORD:
-        backgroundColor = '#e67e22';
-        iconName = 'whatshot';
-        color = '#fff';
-        break;
-      default:
-        backgroundColor = '#222';
-    }
+  // 渲染游戏控制
+  renderGameControls = () => {
+    const { playerInput, gameStatus, currentPlayer, hints } = this.state;
 
     return (
-      <TouchableOpacity
-        key={`${row}-${col}`}
-        style={[styles.cell, { backgroundColor }]}
-        disabled={tile !== TILE_TYPES.HERO}
-      >
-        {iconName ? (
-          <Icon name={iconName} type={iconType} size={24} color={color} />
-        ) : null}
-      </TouchableOpacity>
+      <Card containerStyle={styles.controlsCard}>
+        <Text style={styles.label}>请输入四字成语：</Text>
+        <View style={styles.inputContainer}>
+          <Input
+            ref={this.inputRef}
+            value={playerInput}
+            onChangeText={(text) => this.setState({ playerInput: text })}
+            placeholder="例如：马到成功"
+            containerStyle={styles.inputWrapper}
+            inputStyle={styles.input}
+            disabled={gameStatus !== 'playing' || currentPlayer !== 'player'}
+            onSubmitEditing={this.playerPlay}
+          />
+          <Button
+            title="接龙"
+            icon={<Icon name="send" type="material" color="#FFF" size={20} />}
+            buttonStyle={styles.playButton}
+            onPress={this.playerPlay}
+            disabled={gameStatus !== 'playing' || currentPlayer !== 'player'}
+          />
+        </View>
+
+        <View style={styles.hintContainer}>
+          <Button
+            title="提示"
+            icon={<Icon name="lightbulb" type="font-awesome" color="#FFF" size={20} />}
+            buttonStyle={styles.hintButton}
+            onPress={this.useHint}
+            disabled={gameStatus !== 'playing' || currentPlayer !== 'player'}
+          />
+          {hints.length > 0 && (
+            <Text style={styles.hintText}>
+              可用提示：{hints.join('、')}
+            </Text>
+          )}
+        </View>
+      </Card>
+    );
+  };
+
+  // 渲染已使用成语列表
+  renderUsedIdioms = () => {
+    const { usedIdioms } = this.state;
+
+    return (
+      <Card containerStyle={styles.historyCard}>
+        <View style={styles.historyHeader}>
+          <Icon name="history" type="material" color="#2196F3" size={20} />
+          <Text style={styles.historyTitle}>已使用成语（{usedIdioms.length}个）</Text>
+        </View>
+        <ScrollView style={styles.historyList}>
+          <View style={styles.idiomsGrid}>
+            {usedIdioms.map((idiom, index) => (
+              <View key={index} style={styles.idiomChip}>
+                <Text style={styles.idiomChipText}>{idiom}</Text>
+              </View>
+            ))}
+          </View>
+        </ScrollView>
+      </Card>
+    );
+  };
+
+  // 渲染难度选择
+  renderDifficultySelector = () => {
+    const { difficulty } = this.state;
+
+    return (
+      <View style={styles.difficultyContainer}>
+        <Text style={styles.label}>难度选择：</Text>
+        <View style={styles.difficultyButtons}>
+          <TouchableOpacity
+            style={[
+              styles.difficultyButton,
+              difficulty === 'easy' && styles.difficultyActive
+            ]}
+            onPress={() => this.setDifficulty('easy')}
+          >
+            <Text style={styles.difficultyText}>简单</Text>
+          </TouchableOpacity>
+          <TouchableOpacity
+            style={[
+              styles.difficultyButton,
+              difficulty === 'medium' && styles.difficultyActive
+            ]}
+            onPress={() => this.setDifficulty('medium')}
+          >
+            <Text style={styles.difficultyText}>中等</Text>
+          </TouchableOpacity>
+          <TouchableOpacity
+            style={[
+              styles.difficultyButton,
+              difficulty === 'hard' && styles.difficultyActive
+            ]}
+            onPress={() => this.setDifficulty('hard')}
+          >
+            <Text style={styles.difficultyText}>困难</Text>
+          </TouchableOpacity>
+        </View>
+      </View>
     );
   };
 
   render() {
-    const { hero, gameMessage, gameOver, victory, map } = this.state;
-    const { hp, maxHp, attack, defense, level, exp, gold, keys } = hero;
-
     return (
       <View style={styles.container}>
-        <Header
-          centerComponent={{
-            text: '魔塔小游戏',
-            style: { color: '#fff', fontSize: 20, fontWeight: 'bold' },
-          }}
-          containerStyle={{ backgroundColor: '#1e272e' }}
-        />
-
-        <ScrollView>
-          {/* 状态面板 */}
-          <Card containerStyle={styles.statusCard}>
-            <View style={styles.statsRow}>
-              <Text style={styles.statText}>❤️ {hp}/{maxHp}</Text>
-              <Text style={styles.statText}>⚔️ {attack}</Text>
-              <Text style={styles.statText}>🛡️ {defense}</Text>
-              <Text style={styles.statText}>⭐ Lv.{level}</Text>
-            </View>
-            <View style={styles.statsRow}>
-              <Text style={styles.statText}>✨ EXP: {exp}</Text>
-              <Text style={styles.statText}>💰 GOLD: {gold}</Text>
-              <Text style={styles.statText}>🔑 红:{keys.red} 蓝:{keys.blue}</Text>
-            </View>
-            <Text style={styles.messageText}>{gameMessage}</Text>
-          </Card>
-
-          {/* 地图 */}
-          <View style={styles.mapContainer}>
-            {map.map((row, rowIndex) => (
-              <View key={rowIndex} style={styles.row}>
-                {row.map((tile, colIndex) => this.renderTile(tile, rowIndex, colIndex))}
-              </View>
-            ))}
+        <ScrollView
+          contentContainerStyle={styles.scrollContent}
+          showsVerticalScrollIndicator={false}
+        >
+          <View style={styles.header}>
+            <Icon name="language" type="material" color="#FFF" size={40} />
+            <Text style={styles.title}>成语接龙</Text>
+            <Text style={styles.subtitle}>挑战你的成语储备</Text>
           </View>
 
-          {/* 控制按钮 */}
-          <View style={styles.controls}>
-            <View style={styles.dpadRow}>
-              <Button
-                icon={<Icon name="arrow-up" type="material" color="white" />}
-                buttonStyle={styles.dpadButton}
-                onPress={() => this.moveHero(0, -1)}
-              />
-            </View>
-            <View style={styles.dpadRow}>
-              <Button
-                icon={<Icon name="arrow-left" type="material" color="white" />}
-                buttonStyle={styles.dpadButton}
-                onPress={() => this.moveHero(-1, 0)}
-              />
-              <Button
-                icon={<Icon name="arrow-down" type="material" color="white" />}
-                buttonStyle={styles.dpadButton}
-                onPress={() => this.moveHero(0, 1)}
-              />
-              <Button
-                icon={<Icon name="arrow-right" type="material" color="white" />}
-                buttonStyle={styles.dpadButton}
-                onPress={() => this.moveHero(1, 0)}
-              />
-            </View>
+          {this.renderGameInfo()}
+          {this.renderDifficultySelector()}
+          {this.renderGameControls()}
+          {this.renderUsedIdioms()}
+
+          <View style={styles.footerButtons}>
+            <Button
+              title="重新开始"
+              icon={<Icon name="refresh" type="material" color="#FFF" size={20} />}
+              buttonStyle={styles.resetButton}
+              onPress={this.resetGame}
+            />
           </View>
-
-          {/* 重置按钮 */}
-          <Button
-            title="重置游戏"
-            buttonStyle={styles.resetButton}
-            titleStyle={{ color: '#fff' }}
-            onPress={this.resetGame}
-          />
-
-          {(gameOver || victory) && (
-            <Text style={[styles.endText, victory && styles.victoryText]}>
-              {victory ? '🎉 胜利！ 🎉' : '💀 游戏结束 💀'}
-            </Text>
-          )}
         </ScrollView>
       </View>
     );
@@ -498,78 +492,225 @@ class MagicTowerGame extends Component {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#1e1e2f',
+    backgroundColor: '#f5f5f5',
   },
-  statusCard: {
-    borderRadius: 10,
-    backgroundColor: '#2d2d3a',
-    margin: 10,
-    padding: 10,
+  scrollContent: {
+    paddingBottom: 20,
   },
-  statsRow: {
+  header: {
+    backgroundColor: '#2196F3',
+    paddingVertical: 30,
+    alignItems: 'center',
+    borderBottomLeftRadius: 20,
+    borderBottomRightRadius: 20,
+  },
+  title: {
+    fontSize: 32,
+    fontWeight: 'bold',
+    color: '#FFF',
+    marginTop: 10,
+  },
+  subtitle: {
+    fontSize: 14,
+    color: '#FFF',
+    marginTop: 5,
+    opacity: 0.9,
+  },
+  infoCard: {
+    borderRadius: 12,
+    marginTop: 20,
+    marginHorizontal: 15,
+    padding: 15,
+  },
+  scoreContainer: {
     flexDirection: 'row',
     justifyContent: 'space-around',
-    marginVertical: 5,
+    marginBottom: 20,
   },
-  statText: {
-    color: '#fff',
-    fontSize: 16,
+  scoreItem: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: '#F5F5F5',
+    paddingHorizontal: 15,
+    paddingVertical: 8,
+    borderRadius: 20,
+  },
+  scoreText: {
+    fontSize: 18,
     fontWeight: 'bold',
+    marginLeft: 8,
+    color: '#333',
   },
-  messageText: {
-    color: '#ffd966',
-    textAlign: 'center',
-    marginTop: 8,
+  currentIdiomContainer: {
+    alignItems: 'center',
+    marginBottom: 20,
+  },
+  label: {
+    fontSize: 14,
+    color: '#666',
+    marginBottom: 5,
+  },
+  idiomBox: {
+    backgroundColor: '#E8F5E9',
+    paddingHorizontal: 20,
+    paddingVertical: 15,
+    borderRadius: 12,
+    borderWidth: 2,
+    borderColor: '#4CAF50',
+  },
+  currentIdiomText: {
+    fontSize: 28,
+    fontWeight: 'bold',
+    color: '#4CAF50',
+    letterSpacing: 4,
+  },
+  turnIndicator: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginBottom: 15,
+  },
+  turnBadge: {
+    paddingHorizontal: 15,
+    paddingVertical: 5,
+    borderRadius: 20,
+    marginLeft: 10,
+  },
+  playerTurn: {
+    backgroundColor: '#4CAF50',
+  },
+  computerTurn: {
+    backgroundColor: '#FF9800',
+  },
+  turnText: {
+    color: '#FFF',
+    fontWeight: 'bold',
     fontSize: 14,
   },
-  mapContainer: {
+  messageBox: {
+    backgroundColor: '#F5F5F5',
+    padding: 10,
+    borderRadius: 8,
     alignItems: 'center',
-    marginVertical: 20,
   },
-  row: {
+  messageText: {
+    fontSize: 14,
+    color: '#666',
+  },
+  controlsCard: {
+    borderRadius: 12,
+    marginHorizontal: 15,
+    marginTop: 10,
+    padding: 15,
+  },
+  inputContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginTop: 10,
+  },
+  inputWrapper: {
+    flex: 1,
+    marginRight: 10,
+  },
+  input: {
+    fontSize: 16,
+  },
+  playButton: {
+    backgroundColor: '#4CAF50',
+    borderRadius: 8,
+    paddingHorizontal: 20,
+    height: 40,
+  },
+  hintContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginTop: 15,
+  },
+  hintButton: {
+    backgroundColor: '#FF9800',
+    borderRadius: 8,
+    paddingHorizontal: 20,
+    marginRight: 10,
+  },
+  hintText: {
+    flex: 1,
+    fontSize: 12,
+    color: '#999',
+  },
+  difficultyContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    marginHorizontal: 15,
+    marginTop: 10,
+    paddingHorizontal: 15,
+    paddingVertical: 10,
+    backgroundColor: '#FFF',
+    borderRadius: 12,
+  },
+  difficultyButtons: {
     flexDirection: 'row',
   },
-  cell: {
-    width: CELL_SIZE,
-    height: CELL_SIZE,
-    justifyContent: 'center',
-    alignItems: 'center',
-    borderWidth: 0.5,
-    borderColor: '#444',
+  difficultyButton: {
+    paddingHorizontal: 15,
+    paddingVertical: 6,
+    borderRadius: 20,
+    marginLeft: 10,
+    backgroundColor: '#E0E0E0',
   },
-  controls: {
-    alignItems: 'center',
-    marginVertical: 15,
+  difficultyActive: {
+    backgroundColor: '#2196F3',
   },
-  dpadRow: {
+  difficultyText: {
+    fontSize: 14,
+    color: '#FFF',
+    fontWeight: '500',
+  },
+  historyCard: {
+    borderRadius: 12,
+    marginHorizontal: 15,
+    marginTop: 10,
+    padding: 15,
+    maxHeight: 200,
+  },
+  historyHeader: {
     flexDirection: 'row',
-    justifyContent: 'center',
-    marginVertical: 5,
+    alignItems: 'center',
+    marginBottom: 10,
   },
-  dpadButton: {
-    backgroundColor: '#4a69bd',
-    width: 70,
-    height: 70,
-    borderRadius: 35,
-    marginHorizontal: 10,
+  historyTitle: {
+    fontSize: 16,
+    fontWeight: 'bold',
+    marginLeft: 8,
+    color: '#2196F3',
+  },
+  historyList: {
+    maxHeight: 150,
+  },
+  idiomsGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+  },
+  idiomChip: {
+    backgroundColor: '#E3F2FD',
+    paddingHorizontal: 12,
+    paddingVertical: 6,
+    borderRadius: 16,
+    margin: 4,
+  },
+  idiomChipText: {
+    fontSize: 12,
+    color: '#1976D2',
+  },
+  footerButtons: {
+    marginTop: 10,
+    marginHorizontal: 15,
   },
   resetButton: {
-    backgroundColor: '#e55039',
-    marginHorizontal: 20,
-    marginVertical: 10,
+    backgroundColor: '#FF5722',
     borderRadius: 25,
     paddingVertical: 12,
   },
-  endText: {
-    textAlign: 'center',
-    fontSize: 28,
-    fontWeight: 'bold',
-    color: '#e74c3c',
-    marginVertical: 20,
-  },
-  victoryText: {
-    color: '#2ecc71',
-  },
 });
 
-export default MagicTowerGame;
+export default IdiomGame;
