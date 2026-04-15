@@ -1,4 +1,3 @@
-
 ---
 name: json-deduplication
 description: JSON数据去重工具，支持根据不同字段对多个文件夹的JSON文件进行原地去重
